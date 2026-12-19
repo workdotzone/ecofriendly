@@ -1220,4 +1220,174 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Do you cover both Badlapur East and Badlapur West?", answer: "Yes. We take bookings on both sides of the station. For a farm plot or a bungalow outside the town, send your location first so we can confirm the visit." },
     ],
   },
+
+  mumbra: {
+    metaTitle: "Pest Control in Mumbra & Kausa | Free Inspection",
+    metaDescription: "Pest control in Mumbra and Kausa for flats, shops, eateries and buildings. Rat, cockroach, bed bug and mosquito treatment with a fixed price in writing.",
+    h1: "Pest Control in Mumbra & Kausa",
+    quickAnswer: "Eco-Friendly Pests takes pest control bookings in Mumbra and Kausa for flats, shops, eateries and whole buildings. The main treatments are for rats, cockroaches, bed bugs, mosquitoes and termites. We inspect first at no charge, tell you what’s needed, and write down the price before starting.",
+    intro: [
+      "In Mumbra, homes are close together and families are often large. A two-room flat may have grandparents, parents, children and a full kitchen running from early morning until late at night. Any treatment has to fit around that, not the other way round.",
+      "It also has to respect the budget. So this page starts with what one family can do, then what a whole building can do, because some jobs are only worth paying for when neighbours join in.",
+    ],
+    localHeading: "Between Parsik hill and the creek",
+    localParagraphs: [
+      "Mumbra sits on a narrow strip of land, with Parsik hill rising on one side and Thane creek on the other. Rain runs down the slope fast, carries rubbish into the drains and blocks them. Rats and cockroaches then come up wherever a cover is loose.",
+      "Many families store water in drums and rooftop tanks. If the lid doesn’t fit well, that clean, still water is exactly what dengue-carrying mosquitoes prefer. Checking every container once a week protects the whole floor, not just one home.",
+    ],
+    signsHeading: "Signs that shouldn’t wait in a Mumbra home",
+    signs: [
+      "A rat seen in the kitchen, or food packets opened overnight",
+      "Cockroaches in the fridge door seal or the gas stove burners",
+      "A child scratching at night, with red marks in a line",
+      "Tiny wriggling larvae in a drum, bucket or cooler",
+    ],
+    sections: [
+      {
+        heading: "One flat: which treatment should come first?",
+        body: "If you can’t do everything at once, go in this order:\n\n1. **Rats.** They spoil food and can chew electrical wires, which is a fire risk. See [rodent control](/services/rodent-control).\n2. **Bed bugs.** They spread from cot to cot every week you wait. See [bed bug treatment](/services/bed-bugs-control).\n3. **Cockroaches.** Gel can be applied while the family is at home, in one short visit. See [cockroach control](/services/cockroach-control).\n4. **Termites.** The damage is slower, but don’t put off a [termite check](/services/termite-control) for more than a few months.\n\nMosquitoes are the exception. Emptying and covering water costs nothing, so start today.",
+      },
+      {
+        heading: "Whole building: sharing the work and the cost",
+        body: "Treating one kitchen in a building of forty only moves the cockroaches about. When more families join, everyone’s result lasts longer.\n\nStart with the person who collects the maintenance money. Ask them to list the flats that want treatment, then book the garbage area, the drain chambers and the staircase together with those flats. We can give one written quote that the building can put on its notice board, so there’s no confusion about who pays for what.",
+      },
+      {
+        heading: "Bakeries, eateries and provision shops in Mumbra and Kausa",
+        body: "Food shops here work long hours, and some stay open very late. Pests know the quiet time better than anyone.\n\n- Choose the hour when the shutters are actually down, and tell us in advance.\n- Wipe away oil and flour dust first, as gel won’t stick to it.\n- Lift sacks on to a wooden or metal stand.\n- Never place loose rat poison near dough, rice or meat. Use closed bait points or traps instead.\n\nFor regular visits with a written report, see [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Low-cost steps for Mumbra families",
+    prevention: [
+      "Tie a cloth under the lid of each water drum so there’s no gap.",
+      "Block rat holes with steel wool and cement, not with paper.",
+      "Put leftover food in the fridge or a steel box at night.",
+      "Sun the mattress and check its seams once a month.",
+    ],
+    costHeading: "Pest control price in Mumbra",
+    cost: [
+      "The price depends on the pest, the number of rooms and the number of visits. If money is tight, tell us. The technician can explain which part is urgent and which part can wait, so you aren’t paying for everything on one day.",
+      "When several flats in a building book together, ask for a group quote. The price is always given in writing first, and you can say no without paying for the inspection.",
+    ],
+    faqs: [
+      { question: "Do you come to Kausa and other parts of Mumbra?", answer: "Yes. We take bookings in Mumbra and Kausa for homes, shops and buildings. Share a well-known landmark near you, as many lanes are narrow and hard to find on a map." },
+      { question: "We are a large family. Do we all have to leave for pest control?", answer: "Not for gel treatment. If spray is needed, it can be done one room at a time, with everyone staying out of that room for 2–3 hours." },
+      { question: "How do I stop mosquitoes breeding in stored water?", answer: "Cover drums tightly, empty and scrub them once a week, and check the rooftop tank lid. Mosquitoes can go from egg to adult in about a week, so a weekly routine breaks the cycle." },
+    ],
+  },
+
+  kothrud: {
+    metaTitle: "Pest Control in Kothrud, Pune | Free Inspection",
+    metaDescription: "Pest control in Kothrud, Pune for bungalows, older societies and student flats. Termite, wood borer, cockroach and herbal options with a written quote.",
+    h1: "Pest Control in Kothrud, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Kothrud, Pune, for bungalows, housing societies, student flats and shops. We treat termites, wood borers, cockroaches, ants, rats and bed bugs, and offer herbal options for lighter problems. Book a free inspection to get the plan and price in writing.",
+    intro: [
+      "Kothrud still has something many parts of Pune have lost: bungalows with mango trees, teak doors and gardens that three generations have looked after. Next door there may be a brand-new building where an identical bungalow stood two years ago.",
+      "If you own one of those older homes, the wood is worth more than any other thing pests can damage. If you live in one of the newer ones, you’ll have a different list. Both are covered here.",
+    ],
+    localHeading: "Old gardens, hill slopes and new buildings",
+    localParagraphs: [
+      "The hills behind Kothrud and the mature trees in its colonies keep the ground rich in insects. Subterranean termites travel through garden soil, along old roots and under the plinth. They can reach a door frame without ever being seen outside.",
+      "Pune’s dry months are longer than Mumbai’s, and that changes the timing. From February to May, ants and cockroaches come indoors for water. Wood borers show up as powder in the same season. From June, attention turns to termites and, along the slopes, to rats moving downhill.",
+    ],
+    signsHeading: "What to check in a Kothrud bungalow or flat",
+    signs: [
+      "Pin-sized round holes in a teak chair, cot or window frame",
+      "A door that has grown light, or sounds hollow when you knock",
+      "Ants around the kitchen tap and fridge tray in April",
+      "Mud-covered lines on a tree trunk close to the house",
+    ],
+    sections: [
+      {
+        heading: "Looking after teak, old furniture and wooden doors",
+        body: "Teak resists insects better than most timber, but its pale outer wood doesn’t, and neither does the ply or softwood used in repairs.\n\n- **Fresh powder under a hole** means borers are active. Old, dark holes with no powder may be history.\n- **Injecting each hole** and treating the bare wood is the usual method. See [wood borer control](/services/wood-borer-control).\n- **Don’t polish first.** Polish seals the surface and can keep the treatment out. Treat, wait, then polish.\n- **Antique or valuable pieces:** tell the technician before anything is applied, so a hidden spot can be tested.",
+      },
+      {
+        heading: "Termites and the garden: do you have to cut down the tree?",
+        body: "Usually not. A healthy tree isn’t the problem. The soil path from the tree to your house is.\n\nA termite treatment creates a barrier around the house by treating the soil next to the walls and the joint where the floor meets them. Mulch, dead roots and stacked flowerpots should be kept away from that line. If you’re adding a room or relaying the paving, call first, because open ground is the easiest to treat. See [termite control](/services/termite-control).",
+      },
+      {
+        heading: "Student flats, societies and herbal pest control in Kothrud",
+        body: "**Student flats:** with colleges close by, rooms change hands every year. Check cots and cupboards at handover, and share the cost of one [general treatment](/services/general-pest-control) rather than living with cockroaches until exams are over.\n\n**Housing societies:** older buildings along Karve Road and Paud Road have shared ducts and drain chambers that should be treated together with the flats.\n\n**Herbal treatment:** it’s a fair choice for a few ants or light cockroach activity, and popular with families who garden or have older parents at home. It isn’t suitable for termites or borers. Read about [herbal pest control](/herbal-pest-control).",
+      },
+    ],
+    preventionHeading: "Care tips for Kothrud homes",
+    prevention: [
+      "Keep garden soil a hand’s width below the damp-proof line.",
+      "Look behind heavy wooden furniture once every season.",
+      "Dry the fridge tray and sink in summer, when ants want water.",
+      "Remove dead stumps and roots near the foundation.",
+    ],
+    costHeading: "Pest control charges in Kothrud",
+    cost: [
+      "A bungalow is quoted on the length of wall, the number of wooden fittings and the garden edge. A flat is quoted on its rooms and the pest. Furniture treatment is counted by the piece, so make a list before the visit.",
+      "There’s no charge for the inspection. You’ll receive one written quote, and you can choose to do the urgent part first.",
+    ],
+    faqs: [
+      { question: "Do you offer herbal pest control in Kothrud?", answer: "Yes, for light ant and cockroach problems. Termites, wood borers, bed bugs and rats need their own treatment, and the technician will explain why after the inspection." },
+      { question: "Can termites damage teak doors?", answer: "Mature teak heartwood resists termites well, but the pale sapwood, the frame packing and any plywood nearby can be eaten. Have the frame checked if you see mud lines or hear a hollow sound." },
+      { question: "Do you also cover Karve Nagar, Warje and Bavdhan?", answer: "Yes, we take bookings in those areas too. Share your address when you call so the visit can be planned with others nearby." },
+    ],
+  },
+
+  pune: {
+    metaTitle: "Pest Control in Pune | Sinhagad Road to Talegaon",
+    metaDescription: "Eco-friendly pest control in Pune for homes, societies and offices, including Sinhagad Road, Wakad, Viman Nagar and Talegaon Dabhade. Free inspection.",
+    h1: "Pest Control Services in Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Pune, from Sinhagad Road and Kothrud to Wakad, Viman Nagar, Pimpri-Chinchwad and Talegaon Dabhade. We treat termites, cockroaches, bed bugs, rats, mosquitoes and ants in homes, societies and offices. Inspections are free and every price is in writing.",
+    intro: [
+      "Pune is spread out, and so are its pest problems. A wada in the peths, a bungalow plot in Talegaon and a tenth-floor flat near a Wakad tech park are an hour or more apart, with different soil, water and building methods.",
+      "That’s why this page works as a guide to the city. Find your part of Pune, see what usually matters there, and follow the link if your area has its own page.",
+    ],
+    localHeading: "What sets Pune apart from Mumbai",
+    localParagraphs: [
+      "Pune is higher, drier and cooler. Cockroaches slow down a little in winter, while ants become a bigger nuisance in the long dry summer. The black soil found in much of the region swells in the rains and cracks in the heat, and those cracks open a path for termites under floors and compound walls.",
+      "The Mula, Mutha and Pavana rivers add a second pattern. When water is released from the dams in a heavy monsoon, low-lying societies near the banks can flood within hours. Afterwards, they have to deal with rats, mosquitoes and damp woodwork all at once.",
+    ],
+    signsHeading: "Seasonal signs to watch for in Pune",
+    signs: [
+      "February to May: ants in a steady line to taps, coolers and pet bowls",
+      "June: winged termites indoors, with shed wings near a window",
+      "July to October: mosquitoes after rain or high river levels",
+      "November to January: rats moving into warm lofts and parked cars",
+    ],
+    sections: [
+      {
+        heading: "Pest control on Sinhagad Road",
+        body: "Sinhagad Road runs beside the Mutha river and canal, from Anand Nagar and Vadgaon towards Dhayari and Khadakwasla. The societies nearest the river have faced flooding in recent monsoons, so parking areas, lift pits and ground-floor flats need checking each year.\n\n- **Before June:** clear the chambers and fix bait points along the river side. See [rodent control](/services/rodent-control).\n- **After high water:** drain the basement, then treat for [mosquitoes](/services/mosquito-control).\n- **Towards Dhayari:** newer buildings stand on open, recently dug land, so ask for a [termite](/services/termite-control) inspection in the first two years.",
+      },
+      {
+        heading: "Pest control in Talegaon Dabhade",
+        body: "Talegaon Dabhade has a cooler climate, plenty of bungalow plots and a growing industrial belt. Many homes are used at weekends or rented to people working in the MIDC.\n\n- **Bungalows and second homes:** plan one treatment before the rains and one after. Check the roof timbers, store room and water tank each time you open the house.\n- **Flats near the station:** [cockroach gel](/services/cockroach-control) and ant treatment usually cover the basics.\n- **Factories and warehouses:** regular bait checks and written reports matter more than a one-time spray. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Other parts of Pune we cover",
+        body: "These areas have their own pages, with more detail for each:\n\n- [Kothrud](/pest-control-kothrud): old bungalows, teak and gardens\n- [Baner](/pest-control-baner) and [Aundh](/pest-control-aundh)\n- [Hinjewadi](/pest-control-hinjewadi), for the IT park side\n- [Pimpri-Chinchwad](/pest-control-pimpri-chinchwad)\n- [Kharadi](/pest-control-kharadi) and [Hadapsar](/pest-control-hadapsar), in the east\n\nWe also take bookings in Wakad, Viman Nagar, Kondhwa, Warje, Karve Nagar and Bavdhan.",
+      },
+      {
+        heading: "Termite pest control in Pune: what a proper job looks like",
+        body: "Ask any company to explain these four steps before you agree to a price:\n\n1. **Mapping.** Every mud line, hollow frame and damp patch is marked, along with the likely entry point.\n2. **Drilling.** Small holes are made at regular gaps along the wall and floor joint.\n3. **Filling and sealing.** Termiticide goes into each hole, which is then closed neatly.\n4. **Wood treatment.** Affected frames and the backs of cupboards are treated separately.\n\nIf the plan is only to spray the mud lines, the termites will be back. Read more on [termite control](/services/termite-control).",
+      },
+      {
+        heading: "What does eco-friendly pest control mean?",
+        body: "It doesn’t mean “no chemicals at all”. In practice, it means using the smallest amount of the right product, in the right place. That includes gel in a hinge instead of spray across the kitchen, traps and bait stations instead of loose poison, and sealing a gap so treatment isn’t needed again next month.\n\nFor light problems, you can also ask for a [herbal option](/herbal-pest-control). For termites or bed bugs, we’ll tell you honestly that herbal products aren’t strong enough.",
+      },
+    ],
+    preventionHeading: "Four habits that suit Pune’s climate",
+    prevention: [
+      "Fill soil cracks along the compound wall before the first rain.",
+      "Clean and cover desert coolers as soon as summer ends.",
+      "Open and air a weekend home at least once a month.",
+      "Check under the car bonnet in winter if you park outdoors.",
+    ],
+    costHeading: "How much does pest control cost in Pune?",
+    cost: [
+      "Four things shape the quote: the pest, the size of the property, the number of visits and the distance. A flat in the city and a bungalow plot in Talegaon are priced differently, even for the same pest.",
+      "To save time, send your area, property type and a photo of the problem on WhatsApp. We’ll confirm the visit, inspect free of charge and give you a fixed price in writing.",
+    ],
+    faqs: [
+      { question: "Which areas of Pune do you cover for pest control?", answer: "We take bookings across Pune, including Sinhagad Road, Kothrud, Baner, Aundh, Wakad, Hinjewadi, Viman Nagar, Kharadi, Hadapsar, Pimpri-Chinchwad and Talegaon Dabhade." },
+      { question: "Do you provide termite treatment in Pune?", answer: "Yes. After an inspection, we drill, fill and seal along the affected walls and treat the wood separately. For a new building, soil treatment can be done at the foundation stage." },
+      { question: "Is eco-friendly pest control strong enough for a Pune flat?", answer: "For most cockroach and ant problems, yes, because gel and bait reach the nest with very little product. Termites, bed bugs and rats need specialised treatment, which can still be done in a targeted way." },
+    ],
+  },
 };
