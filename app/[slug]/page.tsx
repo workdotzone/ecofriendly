@@ -236,7 +236,7 @@ export default async function LegacyPage({ params }: Props) {
               </p>
               <h2 id="local-heading" className="text-2xl font-bold text-gray-900 sm:text-3xl">{model.localHeading}</h2>
               <div className="mt-4 space-y-4 text-[15px] leading-relaxed text-gray-700 sm:text-base">
-                {model.localParagraphs.map((p) => <p key={p}>{p}</p>)}
+                <Markdown source={model.localParagraphs.join("\n\n")} />
               </div>
             </section>
           )}
@@ -319,7 +319,7 @@ export default async function LegacyPage({ params }: Props) {
             <section id="cost" aria-labelledby="cost-h" className="scroll-mt-32">
               <h2 id="cost-h" className="text-2xl font-bold text-gray-900 sm:text-3xl">{model.costHeading}</h2>
               <div className="mt-4 space-y-4 text-[15px] leading-relaxed text-gray-700 sm:text-base">
-                {model.cost.map((p) => <p key={p}>{p}</p>)}
+                <Markdown source={model.cost.join("\n\n")} />
               </div>
             </section>
           )}
