@@ -568,4 +568,222 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Do you cover Mulund East, Mulund West and Nahur?", answer: "Yes, all three. Share your building name and nearest road when you book." },
     ],
   },
+
+  "mira-road": {
+    metaTitle: "Pest Control in Mira Road East | Free Inspection",
+    metaDescription: "Pest control services in Mira Road: Shanti Nagar, Naya Nagar, Kanakia and Kashimira. Herbal and low-odour options, free inspection and a written quote.",
+    h1: "Pest Control Services in Mira Road",
+    quickAnswer: "Eco-Friendly Pests offers pest control services in Mira Road, including Shanti Nagar, Naya Nagar, Shanti Park, Kanakia and Kashimira. We treat cockroaches, bed bugs, termites, rats, ants and mosquitoes, with herbal and low-odour options for lighter problems. Inspection is free and prices are given in writing.",
+    intro: [
+      "Most of Mira Road went up quickly, as rows of similar buildings with shops below and flats above. Many of those buildings are now a few decades old. Pipes leak a little, drain covers have gone missing, and wooden door frames have been through a lot of monsoons.",
+      "None of that means you have to live with pests. It does mean a spray across the floor won’t solve much, because the weak points are in the building itself.",
+    ],
+    localHeading: "Ageing buildings beside salt pans and creek",
+    localParagraphs: [
+      "In the older sectors of Shanti Nagar and in Naya Nagar, kitchens back on to narrow shafts where waste pipes run. A single slow leak there gives cockroaches water all year. If several families in your wing complain at the same time, the shaft is the first place to look.",
+      "Mira Road also lies low, with salt pans, mangroves and creek close by. Rain drains away slowly, so mosquitoes last well past the monsoon. Towards Kashimira and the highway, warehouses, hotels and open land bring more rats.",
+    ],
+    signsHeading: "Signs your Mira Road flat has a pest problem",
+    signs: [
+      "A musty, oily smell inside kitchen cabinets that cleaning doesn’t remove",
+      "Cockroach egg cases, like tiny brown capsules, behind drawers",
+      "Bathroom door frames that crumble or sound hollow near the floor",
+      "Mosquitoes gathering in the stairwell or lift lobby in the evening",
+    ],
+    sections: [
+      {
+        heading: "Which pest control service do you need in Mira Road?",
+        body: "Match the problem to the treatment before you ask for a price:\n\n- **Cockroaches in the kitchen only:** [gel treatment](/services/cockroach-control). No smell, and no need to leave home.\n- **Cockroaches, ants and spiders around the house:** [general pest control](/services/general-pest-control), as one visit or a yearly plan.\n- **Bites at night:** [bed bug treatment](/services/bed-bugs-control), planned over more than one visit.\n- **Damaged door frames or wall units:** [termite control](/services/termite-control) with drilling, not surface spray.\n- **Rats in the compound or shop:** [rodent control](/services/rodent-control), with follow-up checks.",
+      },
+      {
+        heading: "Is herbal pest control a good choice for your home?",
+        body: "It can be. Herbal pest control suits families who want very little smell, and homes with a light cockroach or ant problem. Its effect is gentler, so it may need repeating sooner.\n\nIt isn’t the right tool for termites in a wall, bed bugs in a cot or a kitchen that is already overrun. In those cases, a carefully placed gel or a targeted treatment uses a small amount of product exactly where it’s needed. Tell us if you have a baby, an asthma patient or pets, and the technician will plan around them. Read more on our [herbal pest control](/herbal-pest-control) page.",
+      },
+      {
+        heading: "How can you tell a good pest control company from a poor one?",
+        body: "Anyone can print a leaflet. Before you book any company in Mira Road, including us, ask these five questions:\n\n1. Will someone look at the problem before quoting?\n2. What product will you use, and is it registered for this pest?\n3. How many visits does the price include?\n4. What happens if the pests come back?\n5. Will I get a report and warranty in writing?\n\nClear answers matter more than the lowest price. Be wary of “lifetime” guarantees on cockroaches, since new ones can always walk in.",
+      },
+    ],
+    preventionHeading: "Cheap fixes that work in older Mira Road buildings",
+    prevention: [
+      "Get the dripping pipe under the sink repaired before treatment day.",
+      "Replace broken jaali covers on bathroom and balcony outlets.",
+      "Fill the gap where cabinets meet the wall with sealant.",
+      "Ask the society to clean the pipe shaft once a year.",
+    ],
+    costHeading: "What will pest control cost in Mira Road?",
+    cost: [
+      "Three answers settle most of the price: which pest, how many rooms, and how long it has been going on. A new cockroach problem in a 1 BHK is a short job. The same problem after a year of neglect needs more product and a second look.",
+      "Shops, restaurants and hotels near the highway are priced by area and by how often we visit. You’ll have the full figure in writing before anything is treated.",
+    ],
+    faqs: [
+      { question: "Which is the best pest control service in Mira Road?", answer: "The best one for you inspects first, names the product, states the number of visits and gives a written warranty. Ask every company these questions, compare the written quotes, and read recent customer reviews." },
+      { question: "Do you do herbal pest control in Mira Road?", answer: "Yes, for light cockroach and ant problems. After the inspection, the technician will tell you if a herbal option is enough or if gel or another treatment would work better." },
+      { question: "Which parts of Mira Road do you cover?", answer: "We take bookings across Mira Road, including Shanti Nagar, Naya Nagar, Shanti Park, Kanakia, Silver Park and Kashimira." },
+    ],
+  },
+
+  andheri: {
+    metaTitle: "Pest Control in Andheri East & West | Free Inspection",
+    metaDescription: "Pest control services in Andheri East and West for homes, offices, hotels and restaurants, from Lokhandwala to Marol. Free inspection and a written quote.",
+    h1: "Pest Control in Andheri East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Andheri West, including Lokhandwala, Versova and Oshiwara, and in Andheri East, including Marol, Chakala and Saki Naka. We treat homes, offices, hotels and restaurants. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Andheri never really closes. Offices, hotels, kitchens, studios and homes run side by side on different clocks, and deliveries arrive at all hours. For pests, that means steady food, warmth and plenty of ways in.",
+      "For you, it means the timing and planning of a treatment matter as much as the product. Below, we’ve kept advice for homes and for businesses separate, because they need different things.",
+    ],
+    localHeading: "Why the two sides of Andheri differ",
+    localParagraphs: [
+      "**Andheri East** is a working district. Around MIDC, SEEPZ, Marol and the airport road, there are offices with pantries, hotels, canteens and small factories, with older housing colonies in between. Rats and cockroaches spread from loading areas, shared drains and food waste.",
+      "**Andheri West** is mostly homes, cafés and shops. Near Versova, the sea air and the fishing village bring damp, flies and rats. Lokhandwala and Oshiwara have large complexes where pests move through ducts and basements, and busy restaurant streets just outside the gate.",
+    ],
+    signsHeading: "Spot the problem early in Andheri",
+    signs: [
+      "Cockroaches in the office pantry, coffee machine or cable trunking",
+      "Chewed data cables or droppings above ceiling tiles",
+      "Bites soon after a sofa or mattress is delivered",
+      "Small flies hovering over floor drains and bar counters",
+    ],
+    sections: [
+      {
+        heading: "Pest control in Andheri West: homes in Lokhandwala, Versova and Oshiwara",
+        body: "**In a family flat,** start with the kitchen. [Cockroach gel](/services/cockroach-control) can be applied during the day while you carry on with your routine, and it’s the simplest choice if you work from home.\n\n**Near Versova,** salt and moisture are hard on wooden fittings, and drains attract small flies. Ask for the bathroom outlets and balcony to be checked as well. See [fly control](/services/fly-control).\n\n**Setting up home?** Andheri West and Oshiwara are popular places to buy furniture, both new and second-hand. Check the seams, joints and undersides of anything used before it goes upstairs. [Bed bugs](/services/bed-bugs-control) and [wood borers](/services/wood-borer-control) are very hard to spot once a piece is in place.",
+      },
+      {
+        heading: "Pest control in Andheri East: offices, hotels and factories",
+        body: "For a business, a pest seen by a client or guest is a reputation problem, so prevention matters more than a quick fix. A workable plan usually includes:\n\n- **A site map** that shows every bait point, so nothing is missed on the next visit.\n- **Visits outside working hours** where possible, with notice to your admin team.\n- **Separate treatment for the pantry,** where gel is used instead of spray.\n- **Written service reports** for audits and building management.\n\nHotels should add a routine check of mattresses and headboards between guests. See [commercial pest control](/services/commercial-pest-control). If you live in one of the colonies nearby, the advice for homes above applies to you too.",
+      },
+      {
+        heading: "Restaurants, cloud kitchens and cafés in Andheri",
+        body: "Food businesses need a routine, not a rescue. The points that usually fail are the gap behind the cooking range, the grease trap, the dry store and the back door left open for deliveries.\n\nClean the grease first, because gel and bait don’t hold on an oily surface. Then treat the kitchen after the last order and leave time for a full wipe-down before opening. Keep the report on site in case an inspector asks for it. [Rodent control](/services/rodent-control) at the back entrance should be checked on every visit.",
+      },
+    ],
+    preventionHeading: "Keeping an Andheri home or office pest-free",
+    prevention: [
+      "Finish the day with an empty pantry sink and a closed bin.",
+      "Open deliveries near the entrance, not in the kitchen.",
+      "Pour hot water down rarely used floor drains once a week.",
+      "Ask for a pest check before you sign a new lease.",
+    ],
+    costHeading: "Pest control cost in Andheri for homes and businesses",
+    cost: [
+      "**Homes** are priced by size and pest. **Offices** depend on carpet area, the number of pantries and washrooms, and how many visits you want. **Restaurants and hotels** depend on the kitchen, stores and rooms covered, along with timing, since night work has to be scheduled.",
+      "We’ll look at the place first, then send one written quote. For companies, it can list the number of visits and reports, so your accounts or admin team has what it needs.",
+    ],
+    faqs: [
+      { question: "Can you treat an office in Andheri East after working hours?", answer: "Where possible, yes. Tell us your closing time and the building’s rules for evening entry when you book, so the visit can be scheduled and the entry permission arranged." },
+      { question: "Do you use herbal treatment for cockroaches in Andheri?", answer: "Herbal and odourless gel options are available for cockroaches. For a light problem in a home, they’re a good starting point. A heavy infestation in a commercial kitchen needs a stronger, planned treatment." },
+      { question: "Which areas of Andheri West do you serve?", answer: "We take bookings across Andheri West, including Lokhandwala, Versova, Oshiwara, Four Bungalows, DN Nagar and Amboli." },
+    ],
+  },
+
+  virar: {
+    metaTitle: "Pest Control in Virar West & East | Free Inspection",
+    metaDescription: "Pest control in Virar West and East for new towers, older flats and village homes. See how the price is worked out, then book a free inspection.",
+    h1: "Pest Control in Virar West & East",
+    quickAnswer: "Eco-Friendly Pests takes pest control bookings in Virar West and Virar East, for flats, independent houses, shops and societies. Common jobs are cockroach gel, termite treatment, rat control, bed bug treatment and mosquito control. A free inspection comes first, followed by a fixed price in writing.",
+    intro: [
+      "Many people in Virar leave home before seven and return after dark. That’s when pests are most active, and it’s also why small problems get missed until they’re big ones.",
+      "So this page keeps things practical: what to check on a Sunday, what you can handle yourself, and when it’s worth calling a professional.",
+    ],
+    localHeading: "New towers, old villages and the hill",
+    localParagraphs: [
+      "Virar West is growing fast, with tall new buildings around Global City and Bolinj. Beyond them are the older villages of Agashi and Arnala, with wells, orchards and family houses. A new tower next to open land often gets field rats, ants and snails at first, until the landscaping settles.",
+      "Virar East is denser, with low-rise buildings and chawls spreading towards Jivdani hill. Homes near the slope collect run-off in the rains, so walls stay damp and termites stay active. In both parts of town, families often store water at home, and uncovered drums are one of the easiest places for mosquitoes to breed.",
+    ],
+    signsHeading: "A ten-minute Sunday check for Virar homes",
+    signs: [
+      "Shine a torch behind the fridge and gas cylinder: look for pepper-like specks",
+      "Press the bottom of each door frame: soft wood can mean termites",
+      "Look into stored water: moving threads are mosquito larvae",
+      "Lift the mattress corners: check the seams for dark stains",
+    ],
+    sections: [
+      {
+        heading: "Pest control in Virar West: Global City, Bolinj, Agashi and Arnala",
+        body: "**New flats:** if you’ve just taken possession, get treatment done before the furniture arrives. An empty flat takes less time, and gaps around pipes and windows can be pointed out to the builder while repairs are still their job.\n\n**Occupied towers:** cockroaches often arrive with the movers. [Gel treatment](/services/cockroach-control) in the first few months stops them settling into the building.\n\n**Village houses:** wooden roofs, firewood stacks and wells need their own plan. Ask for a [termite](/services/termite-control) check of the roof and door frames before the monsoon.",
+      },
+      {
+        heading: "Pest control in Virar East: flats, chawls and homes near the hill",
+        body: "In smaller homes, every item has to live somewhere, and storage is where pests hide. Before we come, clear the space under the bed and the kitchen platform if you can. It makes the treatment far more effective.\n\n- **Rats:** they usually enter through the bathroom outlet or a gap near the roof sheet. [Rodent control](/services/rodent-control) works best when these are closed the same week.\n- **Ants and termites after rain:** check the wall that faces the slope first.\n- **Bed bugs in a shared building:** speak to your neighbours early. It’s common and nothing to be embarrassed about. See [bed bug treatment](/services/bed-bugs-control).",
+      },
+      {
+        heading: "What can you do yourself, and when should you call?",
+        body: "**Do it yourself:** a few ants, one or two cockroaches, fruit flies, and mosquitoes from a drum you can empty. Cleaning, covering and sealing often fix these.\n\n**Call a professional:** termites of any kind, bed bugs, rats that avoid your trap, or cockroaches that return within two weeks of spraying.\n\n**Please don’t:** mix different sprays, use loose rat poison where children or pets can reach it, or burn chemicals in a closed room. Every year people are harmed by the cure and not the pest.",
+      },
+    ],
+    preventionHeading: "Quick habits for busy Virar families",
+    prevention: [
+      "Empty and scrub one water drum each Sunday, in turn.",
+      "Wash dinner plates at night, even when you’re tired.",
+      "Hang a torch near the kitchen and check once a week.",
+      "Keep school bags and tiffins off the bed.",
+    ],
+    costHeading: "Pest control price list for Virar West and East",
+    cost: [
+      "We don’t publish one rate for everyone, because two homes of the same size can need very different work. Here is how a quote is worked out:",
+      "- **Step 1, the pest:** gel for cockroaches is a shorter job than termite drilling.\n- **Step 2, the size:** 1 RK, 1 BHK, 2 BHK or an independent house.\n- **Step 3, the visits:** one time, a follow-up, or a yearly plan.\n- **Step 4, the condition:** how long the problem has been there.",
+      "Have these four answers ready when you call or WhatsApp. The final price is written down after the free inspection, and you decide after seeing it.",
+    ],
+    faqs: [
+      { question: "What is the price of pest control in Virar West?", answer: "It depends on the pest, the size of your home, the number of visits and how long the problem has been there. The inspection is free, and you get a fixed price in writing before you decide." },
+      { question: "I’m at work all week. Can I book a weekend visit in Virar?", answer: "We work Monday to Saturday, 9 am to 9 pm, so a Saturday or an evening visit is usually the best fit. Book a few days ahead to get the time you want." },
+      { question: "Do you cover Virar East and Virar West?", answer: "Yes, both, including Global City, Bolinj, Agashi and Arnala. Share your location on WhatsApp if your building is new and hard to find on a map." },
+    ],
+  },
+
+  goregaon: {
+    metaTitle: "Pest Control in Goregaon West & East | Free Inspection",
+    metaDescription: "Pest control in Goregaon West and East for old colonies, towers near Aarey and offices. Termite, rat, cockroach and mosquito treatment, quoted in writing.",
+    h1: "Pest Control in Goregaon West & East",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Goregaon West, including Motilal Nagar, Bangur Nagar and Jawahar Nagar, and in Goregaon East, including Gokuldham and homes near Aarey. We treat flats, row houses, societies and offices. The visit to inspect is free, and you receive a fixed written quote.",
+    intro: [
+      "Goregaon has the city’s largest green patch on one side and some of its oldest housing colonies on the other. The treatment that suits a tower beside Aarey is not the one that suits a ground-floor home in Motilal Nagar.",
+      "The month matters too. What you should watch for in April is different from what you should watch for in August, so we’ve included a simple calendar below.",
+    ],
+    localHeading: "From Aarey to Motilal Nagar",
+    localParagraphs: [
+      "**Goregaon East** borders the trees and grassland of Aarey Colony. Homes in Gokuldham and nearby towers get moths, beetles, ants and spiders on the lower and garden-facing floors, and rats where cattle feed, garbage or open drains are close by.",
+      "**Goregaon West** has long-settled colonies with ground-floor and row-style homes, lofts built over the years, and shared walls. Termites and rats are the problems to take seriously there. Further west, the creek side stays marshy, which is good for mosquitoes.",
+    ],
+    signsHeading: "Warning signs in Goregaon homes",
+    signs: [
+      "A loft beam or wooden partition that has started to sag",
+      "Scurrying between a false roof and the sheet above it",
+      "Small piles of sand-like pellets below a window frame or cupboard",
+      "Moth larvae or webbing in stored flour, rice or dal",
+    ],
+    sections: [
+      {
+        heading: "Pest control in Goregaon West: Motilal Nagar, Bangur Nagar and Jawahar Nagar",
+        body: "Homes that have been extended over the years have hidden corners: a boxed-in drain, a covered gap behind a partition, a loft nobody opens. Pests use all of them.\n\n- Open the loft and any locked cupboard before the inspection.\n- Tell the technician where new walls were added, as [termites](/services/termite-control) like the joint between old and new work.\n- Treat row-style homes as a group for [rodent control](/services/rodent-control). Rats run along the shared roof line.\n\n**Waiting for redevelopment?** Many families put off repairs, which is fair. Low-cost steps such as gel, bait and sealing are still worthwhile, and they stop you taking pests along to your next home.",
+      },
+      {
+        heading: "Pest control in Goregaon East: Gokuldham, Dindoshi and homes near Aarey",
+        body: "You can’t treat a forest, but you can make your building a poor place to enter. For lower floors and garden-facing flats, ask for treatment along balcony edges, window channels and the podium garden wall.\n\nInside, [ant control](/services/ant-control) with bait works better than spraying a trail, and [spider control](/services/spider-control) lasts longer once outdoor lights attract fewer insects. Offices and exhibition spaces along the highway can ask for [commercial pest control](/services/commercial-pest-control) planned around events and working hours.",
+      },
+      {
+        heading: "A month-by-month pest calendar for Goregaon",
+        body: "- **March to May:** ants look for water and cockroaches breed faster in the heat. Book kitchen treatment now.\n- **June to July:** winged termites appear and rats move indoors. Check wood, drains and the compound wall.\n- **August to October:** mosquito season. Empty standing water every week. See [mosquito control](/services/mosquito-control).\n- **November to February:** the quiet months, and a good time for wood borer checks, sealing work and society contracts.\n\nIf you only do two treatments a year, choose May and October.",
+      },
+    ],
+    preventionHeading: "Simple upkeep for Goregaon homes",
+    prevention: [
+      "Keep the loft light: old cartons and cloth are nesting material.",
+      "Store flour and pulses in airtight jars, and buy smaller packs in the monsoon.",
+      "Clean window channels, where damp dust collects and insects hide.",
+      "Don’t leave food out for strays near the building entrance at night.",
+    ],
+    costHeading: "Pest control price list for Goregaon West and East",
+    cost: [
+      "What you pay depends on the kind of home as well as its size:",
+      "- **Flat in a tower:** rooms and pest, with an extra look at balconies if you face greenery.\n- **Row-style or ground-floor home:** rooms, loft, outer walls and drains.\n- **Society:** wings, common areas and visits in a year.\n- **Office:** floor area, pantry and timing.",
+      "If you’re comparing quotes, make sure each one covers the same rooms and the same number of visits. Ours is fixed in writing after a free inspection.",
+    ],
+    faqs: [
+      { question: "Is there a price list for pest control in Goregaon West?", answer: "Prices are set per job, because a tower flat and a ground-floor home with a loft need different work. After a free inspection, you get a fixed written price that shows what is included." },
+      { question: "How do I stop insects coming in from Aarey?", answer: "Fit fine window nets, use warm-coloured bulbs on the balcony, and have window channels and balcony edges treated. That cuts down the numbers, although some outdoor insects are normal near so much greenery." },
+      { question: "My building is going for redevelopment. Is pest control still worth it?", answer: "Yes, but keep it simple. Gel, bait and sealing cost less than structural treatment and keep you comfortable until you move. Have furniture checked before shifting, so termites or bed bugs don’t move with you." },
+    ],
+  },
 };
