@@ -297,4 +297,275 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Can a Chembur society get rodent control before redevelopment starts next door?", answer: "Yes, and that is the best time. We can inspect the compound, place bait stations along the boundary and list the gaps to seal before demolition pushes rats out." },
     ],
   },
+
+  kandivali: {
+    metaTitle: "Pest Control in Kandivali West & East | Free Inspection",
+    metaDescription: "Pest control in Kandivali West and East, from Charkop row houses to Thakur Village towers. Cockroach, termite, rat and bed bug treatment, quoted in writing.",
+    h1: "Pest Control in Kandivali West & East",
+    quickAnswer: "Eco-Friendly Pests takes pest control bookings in Kandivali West, including Charkop and Mahavir Nagar, and in Kandivali East, including Thakur Village and Samta Nagar. The technician inspects your home free of charge, tells you which pest you have, and gives a written price before treating anything.",
+    intro: [
+      "A Charkop row house and a twentieth-floor flat in Thakur Village are only a few kilometres apart, but they share almost none of the same pest problems. One sits on soil with its own drain outside the door. The other is joined to a hundred kitchens by the same set of pipes.",
+      "Find your type of home below. It will tell you what to look for and which treatment makes sense, so you don’t pay for one you don’t need.",
+    ],
+    localHeading: "Two sides of Kandivali, two sets of pests",
+    localParagraphs: [
+      "**On the West side,** much of Charkop was laid out in sectors, with small plots, row houses and low buildings close together. Homes touch the ground and each other, so ants, termites and rats move easily between neighbours. The creek and mangroves beyond add mosquitoes in the evenings.",
+      "**On the East side,** large complexes stand between the highway and the edge of Sanjay Gandhi National Park. Flats here deal mainly with cockroaches from ducts, while gardens, podiums and lower floors also get ants, spiders and termites from the green cover. The Poisar river and its feeder nallahs give rats a route through the suburb.",
+    ],
+    signsHeading: "What Kandivali residents should look for",
+    signs: [
+      "Soil pushed up between floor tiles or along the outer wall of a row house",
+      "Winged insects around tube lights just after the first rains, with wings left on the sill",
+      "Cockroaches appearing at the same time in flats above and below yours",
+      "Burrow holes beside a nallah wall, garden bed or parking edge",
+    ],
+    sections: [
+      {
+        heading: "Pest control in Kandivali West: Charkop, Mahavir Nagar and nearby",
+        body: "For a row house or ground-floor home, the outside matters as much as the inside. A useful visit covers the plinth, the drain chamber, the gap under the door and the loft, as well as the kitchen.\n\n- **Termites in the door frame?** Replacing the frame without treating the wall only feeds them again. Treat first, then repair. See [termite control](/services/termite-control).\n- **Ants every summer?** Wiping the trail removes the ants you see. Bait that they carry home deals with the nest. See [ant control](/services/ant-control).\n- **Buildings in Mahavir Nagar** with shops or eateries downstairs do better when the [rodent control](/services/rodent-control) covers the whole plot.",
+      },
+      {
+        heading: "Pest control in Kandivali East: Thakur Village, Thakur Complex and Samta Nagar",
+        body: "In a tower, ask one question first: is it only my flat? If the neighbours above and below see cockroaches too, the source is the shared duct.\n\n1. Treat the flats on that pipe line with gel, as close together as possible.\n2. Have the duct and the chamber at the bottom treated in the same week.\n3. Close the gaps around pipes under each sink.\n\nFor a single flat, [cockroach gel treatment](/services/cockroach-control) is quick and has no smell. Homes facing the park or a garden may want [spider control](/services/spider-control) around windows and balconies too.",
+      },
+      {
+        heading: "Winged termites after the first rain: should you worry?",
+        body: "Often, yes. Termites send out winged adults to start new colonies, usually on humid evenings early in the monsoon. A few that flew in from outside are harmless and die quickly. If they came **out of** a wall, skirting or wooden frame, there is a colony inside the building. Keep one in a small bag or take a photo, note the exact spot, and show the technician.",
+      },
+    ],
+    preventionHeading: "Small jobs that make a difference in Kandivali",
+    prevention: [
+      "Fix a rubber strip under doors that open to a lane or garden.",
+      "Keep flower beds and potted soil off the outer wall.",
+      "Switch off balcony lights on swarming evenings in June.",
+      "Check the loft twice a year, above all if it holds old paper or wood.",
+    ],
+    costHeading: "Pest control price in Kandivali West and East",
+    cost: [
+      "For a flat, the number of rooms and the pest decide the price. For a row house, the technician also has to count the outer walls, the drain chambers and any upper floor, which is why two homes with the same carpet area can get different quotes.",
+      "Ask for both options when you call: a one-time visit, and a yearly contract with regular visits. If you only have one pest, the one-time visit may be all you need. Either way, the price is written down before work begins.",
+    ],
+    faqs: [
+      { question: "What is the pest control price in Kandivali West?", answer: "It depends on the pest, the number of rooms and whether the home is a flat or a row house. The inspection is free, and you get a written price before any treatment starts." },
+      { question: "Which parts of Kandivali East do you cover?", answer: "We take bookings across Kandivali East, including Thakur Village, Thakur Complex and Samta Nagar, as well as Kandivali West." },
+      { question: "My neighbour has cockroaches. Will treating only my flat work?", answer: "It will reduce them in your flat, but they can return through shared pipes. Seal the gaps around your kitchen and bathroom pipes, and ask the society to treat the duct and the flats on the same line." },
+    ],
+  },
+
+  borivali: {
+    metaTitle: "Pest Control in Borivali West & East | Free Inspection",
+    metaDescription: "Pest control services in Borivali West and East: IC Colony, Gorai, Shimpoli and homes near the National Park. Free inspection, then a fixed written quote.",
+    h1: "Pest Control in Borivali West & East",
+    quickAnswer: "Eco-Friendly Pests offers pest control services in Borivali West and Borivali East for flats, bungalows, shops and societies. We treat cockroaches, ants, termites, rats, mosquitoes, bed bugs and spiders. Book a free inspection and you’ll get the treatment plan and the price in writing.",
+    intro: [
+      "Borivali sits between a forest and a creek. To the east is Sanjay Gandhi National Park; to the west are the mangroves at Gorai. Few suburbs have that much nature on both sides, and it shows in the insects that turn up at home.",
+      "Most of them are a nuisance, not a danger. The skill is in knowing which ones need treatment, which ones only need a closed window, and which ones are quietly eating your furniture.",
+    ],
+    localHeading: "Between the National Park and the creek",
+    localParagraphs: [
+      "Homes near the park boundary see more spiders, ants, beetles and other outdoor insects, especially when the weather changes. They come for light, water and shelter, so treatment works best at the edges of the home: windows, balconies, door sills and the garden side.",
+      "Towards Gorai and the creek, humidity is the bigger issue. Damp walls and wardrobes suit silverfish and booklice, and tidal, marshy ground keeps mosquitoes around for longer than in drier parts of the suburb.",
+    ],
+    signsHeading: "Tell-tale signs in Borivali homes",
+    signs: [
+      "Tiny silver insects in bookshelves, files or a damp wardrobe",
+      "Webs back within days on balcony grilles and ceiling corners",
+      "Rustling in a false ceiling or storeroom after dark",
+      "A bee or wasp nest starting under a chajja or window ledge",
+    ],
+    sections: [
+      {
+        heading: "Pest control services in Borivali West",
+        body: "Borivali West ranges from the bungalows and smaller buildings of IC Colony to the closely packed societies around Shimpoli, Chikuwadi and Gorai.\n\n- **Bungalows:** have the garden, compound wall and servant or store rooms checked together with the house. [Termites](/services/termite-control) usually start from outside.\n- **Older societies:** kitchens and bathrooms stacked on one drain line let cockroaches travel. A [general pest control](/services/general-pest-control) plan on a fixed schedule keeps numbers low.\n- **Damp flats near the creek:** deal with the moisture as well as the insects. Our [silverfish control](/services/silverfish-control) page explains how.",
+      },
+      {
+        heading: "Pest control in Borivali East, close to the National Park",
+        body: "If your windows face the greenery, full-house spraying every month isn’t the answer, because new insects keep arriving from outside. A better plan has three parts:\n\n1. A residual treatment around window frames, balcony edges and entry doors.\n2. Net repairs and warm-coloured bulbs outside, which attract fewer insects.\n3. A check of wooden fittings once a year.\n\n**A note on wildlife:** snakes are protected and should never be handled or killed. Keep your distance and call the forest department. Removing rats does help, as rats are what draw snakes towards buildings.",
+      },
+      {
+        heading: "Found a beehive on your building?",
+        body: "Don’t throw water, smoke it out or let anyone burn it. Disturbed bees sting in large numbers, and people on other floors are at risk as well. Close the windows nearest to the hive, warn your neighbours and keep children indoors. Then arrange a planned removal, usually when most bees are inside and the compound is quiet. See [honey bee control](/honey-bee-control).",
+      },
+    ],
+    preventionHeading: "Living near the green belt: what helps",
+    prevention: [
+      "Repair torn window nets before October, when many insects move indoors.",
+      "Air out wardrobes and bookshelves on dry days.",
+      "Keep pet food bowls inside and empty at night.",
+      "Cut back creepers that touch the building.",
+    ],
+    costHeading: "How much does pest control cost in Borivali?",
+    cost: [
+      "There are three common jobs, and each is priced in its own way. A **flat** is priced by size and pest. A **bungalow** includes the compound and outbuildings, so it needs a visit before we can give a figure. A **society** is priced on the number of flats, the common areas and how many visits it wants in a year.",
+      "The inspection costs nothing, and there is no charge added on the day beyond the written quote.",
+    ],
+    faqs: [
+      { question: "Do you provide pest control services in both Borivali West and East?", answer: "Yes. We take bookings on both sides, including IC Colony, Shimpoli, Gorai and the areas near Sanjay Gandhi National Park." },
+      { question: "How much is pest control for a flat in Borivali West?", answer: "The price depends on the size of the flat, the pest and whether you want one visit or a yearly plan. You get a fixed price in writing after the free inspection." },
+      { question: "Why do I get so many spiders and insects near the National Park?", answer: "Lights attract flying insects at night, and spiders follow the insects. Treating window frames and balconies, repairing nets and using warm-coloured outdoor bulbs reduces both." },
+    ],
+  },
+
+  panvel: {
+    metaTitle: "Pest Control in Panvel & New Panvel | Free Inspection",
+    metaDescription: "Pest control services in Panvel, New Panvel and Khandeshwar for flats, old houses, farmhouses and offices. Know what affects the price before you book.",
+    h1: "Pest Control in Panvel & New Panvel",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Panvel, New Panvel and Khandeshwar. We treat flats, independent houses, farmhouses, shops and offices for termites, cockroaches, rats, mosquitoes and bed bugs. Every job starts with a free inspection and a written price.",
+    intro: [
+      "Panvel is an old market town with a planned city built around it. In the old town you’ll find houses, shops and lanes that have been there for generations. In New Panvel and Khandeshwar you’ll find numbered sectors and apartment blocks. On the outskirts there are farmhouses and plots still being built on.",
+      "That mix means there’s no standard Panvel treatment. Here is how the job differs for each kind of property.",
+    ],
+    localHeading: "What Panvel’s growth means for pests",
+    localParagraphs: [
+      "Panvel is one of the fastest-growing parts of the region, and fresh construction disturbs soil that was farmland until recently. Termites living in that soil don’t leave when a building goes up. They feed on whatever wood comes next, which is usually somebody’s new door frame or modular kitchen.",
+      "Water is the other factor. The Gadhi river and the town’s old lakes are close to homes, and low areas can flood in a heavy monsoon. After high water, expect more mosquitoes within a week or two and rats looking for dry shelter.",
+    ],
+    signsHeading: "Problems worth checking in Panvel",
+    signs: [
+      "Mud trails on the wall of a flat that is only a year or two old",
+      "Holes in grain sacks or chewed packaging in a shop or godown",
+      "A farmhouse that smells musty or has powder under the cots when you open it up",
+      "Mosquitoes in the daytime, which often means clean water standing nearby",
+    ],
+    sections: [
+      {
+        heading: "New flats and plots: stop termites before they start",
+        body: "The cheapest time to deal with termites is before you can see them.\n\n- **Building a house?** Ask your contractor to include anti-termite soil treatment at the foundation and plinth stages, and keep the certificate.\n- **Buying a new flat?** Ask the builder if this was done. If nobody can show a record, have the flat inspected before you order furniture.\n- **Already have mud lines?** The wall can still be treated by drilling and sealing. See [termite control](/services/termite-control).",
+      },
+      {
+        heading: "Old Panvel: houses, shops and godowns",
+        body: "In the market area, food shops, stores and homes often share one building. Rats feed downstairs and nest upstairs, so treating one floor just moves them.\n\n- Shops should keep stock on racks, off the floor and away from the wall, so that bait points can be reached and checked.\n- Families living above a shop should book [rodent control](/services/rodent-control) together with the shopkeeper.\n- Old wooden beams, shutters and cupboards need a look for [wood borers](/services/wood-borer-control).",
+      },
+      {
+        heading: "Farmhouses and weekend homes around Panvel",
+        body: "A house that stays locked for weeks is ideal for pests: it’s dark, quiet and undisturbed. Before you visit with family, have it opened, aired and inspected.\n\nA sensible routine is one full treatment before the monsoon and one after it, with extra attention to the kitchen, mattresses, water tanks and garden. If you keep dogs on the property, ask about [tick and flea control](/services/tick-flea-control) for the kennel and lawn at the same time. Tell us in advance who will have the keys.",
+      },
+    ],
+    preventionHeading: "Good habits for Panvel homes and shops",
+    prevention: [
+      "Don’t store leftover plywood or shuttering timber against the house.",
+      "After heavy rain, tip out water from tyres, buckets and tarpaulins.",
+      "Run the taps and flush drains when you reopen a locked home.",
+      "Rotate shop stock so no carton sits in one place for months.",
+    ],
+    costHeading: "Pest control price in Panvel: flats, houses and farmhouses",
+    cost: [
+      "For a **flat in New Panvel or Khandeshwar**, the price follows the number of rooms and the pest. For an **independent house or farmhouse**, the built-up area, garden and distance from the main road all count. For **termite treatment**, what matters is the length of wall to be drilled, or the plot area if the building hasn’t been constructed yet.",
+      "Tell us which of these you have when you call, along with the sector or nearest landmark. The free inspection gives you the exact written figure.",
+    ],
+    faqs: [
+      { question: "What does pest control cost in Panvel?", answer: "It depends on the type of property, its size and the pest. A flat, a shop and a farmhouse are each quoted differently. You get the exact price in writing after a free inspection." },
+      { question: "Do you cover New Panvel, Khandeshwar and Old Panvel?", answer: "Yes. We take bookings in the old town, the New Panvel sectors and Khandeshwar. For a farmhouse outside the town, share the location first so we can confirm the visit." },
+      { question: "Can a brand-new flat have termites?", answer: "Yes. Termites can come up from untreated soil or arrive in plywood and packing wood. Check door frames and the backs of cupboards during the first two years." },
+    ],
+  },
+
+  kalyan: {
+    metaTitle: "Pest Control in Kalyan West & East | Free Inspection",
+    metaDescription: "Pest control in Kalyan West and East for flats, shops and societies. Understand the price list, what each treatment includes, and book a free inspection.",
+    h1: "Pest Control in Kalyan West & East",
+    quickAnswer: "Eco-Friendly Pests serves Kalyan West and Kalyan East with treatment for cockroaches, bed bugs, termites, rats, mosquitoes and ants. You get a free inspection first, then a written quote that lists the treatment, the number of visits and the warranty period.",
+    intro: [
+      "Kalyan is a railway junction and a trading town, and people, parcels and goods pass through it day and night. Pests travel the same way. Bed bugs ride in luggage, cockroaches hide in cartons, and rats follow the grain and vegetables.",
+      "If your home or shop has a problem that keeps coming back, the reason is usually a route that nobody has closed. Finding that route is the first job of the inspection.",
+    ],
+    localHeading: "Junction, market and riverside",
+    localParagraphs: [
+      "Around the station and the wholesale market, there is food waste at all hours and buildings are tightly packed. Rats and cockroaches have no reason to leave. Homes above or beside shops carry the heaviest load.",
+      "Away from the centre, Kalyan West has spread towards Khadakpada and the river with newer complexes, while Kalyan East has denser, older housing around Kolsewadi. The Ulhas river has flooded low-lying parts of the area in past monsoons, so ground-floor homes should prepare for rats and mosquitoes every year.",
+    ],
+    signsHeading: "Clues that your Kalyan home needs treatment",
+    signs: [
+      "New bites after a train journey, a hostel stay or a visit from guests",
+      "Live cockroaches in daylight, which means the hiding places are already full",
+      "Grease marks along the base of a wall, left by rats using the same path",
+      "Potatoes, onions or grain with fresh bite marks in the morning",
+    ],
+    sections: [
+      {
+        heading: "Pest control in Kalyan West",
+        body: "**In the newer complexes,** most requests should be simple: gel for cockroaches, bait for ants and a check of the wooden fittings. A yearly [general pest control](/services/general-pest-control) plan is enough for many families.\n\n**Near the station and market,** plan for regular [rodent control](/services/rodent-control), not a one-off visit. Rats from the street will test the same gaps again, so bait points have to be checked and refilled. Restaurants, lodges and food shops should ask for a [commercial contract](/services/commercial-pest-control) with reports after each visit.",
+      },
+      {
+        heading: "Pest control in Kalyan East",
+        body: "In older buildings and chawls, rooms are small and families can’t always move out for the day. That makes the choice of method important.\n\n- **Cockroach gel** can be used while you stay at home, and utensils don’t have to be removed from every shelf.\n- **Bed bug treatment** needs the room to be empty for a few hours, so plan it for a working day. Share a date with the next room if both are affected.\n- **Mosquitoes** breed in stored water. Cover drums and tanks first, then treat the dark corners. See [mosquito control](/services/mosquito-control).",
+      },
+      {
+        heading: "How to avoid bringing bed bugs home from a journey",
+        body: "Keep your bag off the bed in a hotel or lodge, and look along the mattress seam before you lie down. When you get home, open the bag near the door or in the bathroom, not on your bed. Wash the clothes in hot water or leave them in strong sun, and vacuum the bag’s seams. If you still wake up with bites, act within days. A small [bed bug problem](/services/bed-bugs-control) in one cot is far easier to treat than one that has reached every room.",
+      },
+    ],
+    preventionHeading: "Daily habits that keep pests away in Kalyan",
+    prevention: [
+      "Store onions, potatoes and grain in closed, hard containers.",
+      "Pull the cot a few inches away from the wall.",
+      "Cover the gap below a shop shutter at closing time.",
+      "Move important items off the floor before the peak monsoon weeks.",
+    ],
+    costHeading: "Pest control in Kalyan West and East: price list explained",
+    cost: [
+      "A price list only helps if you know what each line includes. When you compare quotes in Kalyan, check these points:",
+      "- **Cockroach gel:** does it cover the bathrooms, or only the kitchen?\n- **Bed bugs:** how many visits are included?\n- **Termites:** is drilling included, or just a spray?\n- **Rats:** who comes back to check the bait, and how often?\n- **Warranty:** is it written on the bill or report?",
+      "Our quote answers all of these in writing. Call or WhatsApp us your flat size and the pest, and we’ll arrange the free inspection.",
+    ],
+    faqs: [
+      { question: "Do you have a price list for pest control in Kalyan West?", answer: "The price is set for each job, based on the pest, the size of the home and the number of visits. After a free inspection you get a written quote that shows exactly what is included." },
+      { question: "Do you come to Kalyan East as well?", answer: "Yes. We take bookings in Kalyan East and Kalyan West for homes, shops, lodges and housing societies." },
+      { question: "Rats keep coming back to my shop in Kalyan. What am I missing?", answer: "Usually an open entry point. Check the shutter gap, the drain, the cable hole and the shared wall with the next shop. Bait lowers the numbers, but closing these gaps is what keeps new rats out." },
+    ],
+  },
+
+  mulund: {
+    metaTitle: "Pest Control in Mulund West & East | Free Inspection",
+    metaDescription: "Pest control in Mulund West and East for societies, towers and older flats, with herbal and low-odour options. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Mulund West & East",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Mulund West, Mulund East and Nahur for flats, housing societies, shops and offices. Low-odour gel and herbal options are available for homes with children, older people or pets. The inspection is free and the price is confirmed in writing.",
+    intro: [
+      "Mulund is a suburb of housing societies, and that is an advantage. Pests don’t stop at your front door, so a building that plans its treatment together gets a better result than twenty flats each calling a different company.",
+      "This page is for both readers: the resident with a problem today, and the committee member who has been asked to sort it out for the whole building.",
+    ],
+    localHeading: "Hills on one side, salt pans on the other",
+    localParagraphs: [
+      "Mulund West climbs towards the Yogi hills and the edge of Sanjay Gandhi National Park. Societies close to the slope get more ants, termites and spiders, and rainwater running off the hill keeps the soil around their foundations damp. Along LBS Marg, old factory plots have turned into tall towers and malls.",
+      "Mulund East is flatter, quieter and closer to the salt pans and Thane creek. Many of its cooperative societies are older buildings with mature trees, and their original plumbing and woodwork need closer attention.",
+    ],
+    signsHeading: "Signs to report to your Mulund society",
+    signs: [
+      "Ant hills or mud tubes on the stilt parking pillars",
+      "Cockroaches around the drain chamber covers after dark",
+      "Damaged cable covers in the lift room, meter room or intercom box",
+      "Mosquito larvae wriggling in the fire tank, a terrace puddle or a disused fountain",
+    ],
+    sections: [
+      {
+        heading: "A pest control plan for Mulund housing societies",
+        body: "A good society plan covers the shared areas first, then the flats.\n\n1. **Walk round the building** with the technician: compound, chambers, garbage point, ducts, terrace, pump room and lift room.\n2. **Agree the schedule.** [Rodent bait stations](/services/rodent-control) and drains need regular visits. Termite checks can be yearly.\n3. **Offer the flats a common date,** so each pipe line is treated together.\n4. **Keep the service reports** in the society file. The next committee will need them.\n\nAsk for one written quote that separates common areas from individual flats. It makes approval at the meeting much easier.",
+      },
+      {
+        heading: "Pest control in Mulund West and Nahur",
+        body: "**Near the hill slope,** the priority is the soil line. Termites can reach ground and first-floor flats through the smallest crack, so damp skirting or a swollen door frame should be checked soon. See [termite control](/services/termite-control).\n\n**In the towers along LBS Marg,** the basement, garbage room and ducts drive most problems. If your flat is on a low floor above a garbage room, [cockroach control](/services/cockroach-control) inside the flat should go along with cleaning and treatment below.",
+      },
+      {
+        heading: "Pest control in Mulund East, and is herbal treatment enough?",
+        body: "Many families here ask for herbal treatment, often because older parents or small children are at home. It’s a fair request, and the honest answer depends on the pest.\n\n- **Light cockroach or ant activity:** herbal and gel-based options are a reasonable first choice. See [herbal pest control](/herbal-pest-control).\n- **Mosquitoes indoors:** herbal products may keep them away for a short time, but removing standing water does more.\n- **Termites, bed bugs or a heavy infestation:** these need specialised treatment. We’ll tell you so, and explain how long to stay out of the room.",
+      },
+    ],
+    preventionHeading: "For residents and committees in Mulund",
+    prevention: [
+      "Level the spots on the terrace where water collects.",
+      "Keep tree branches clear of windows and the terrace wall.",
+      "Put tight covers on every drain chamber in the compound.",
+      "Report a leaking pipe in the duct before it becomes a cockroach nest.",
+    ],
+    costHeading: "What does pest control cost in Mulund?",
+    cost: [
+      "**For one flat,** the pest and the number of rooms decide the price. **For a society,** the main items are the number of wings, the size of the compound, the number of bait stations and how many visits you want each year.",
+      "Committees often need more than one quote for approval. Ours comes in writing, with the scope and the number of visits listed, so you can compare it fairly with others.",
+    ],
+    faqs: [
+      { question: "Do you offer herbal pest control in Mulund?", answer: "Yes. Herbal and low-odour gel options suit light cockroach and ant problems. Termites, bed bugs and heavy infestations need specialised treatment, and the technician will tell you which applies after the inspection." },
+      { question: "Can our Mulund society get one quote for all flats and common areas?", answer: "Yes. The technician inspects the building with a committee member and prepares one written quote, with common areas and flats shown separately if you ask for that." },
+      { question: "Do you cover Mulund East, Mulund West and Nahur?", answer: "Yes, all three. Share your building name and nearest road when you book." },
+    ],
+  },
 };
