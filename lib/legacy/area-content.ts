@@ -1003,4 +1003,221 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Which sectors of Ulwe do you cover?", answer: "We take bookings from all sectors of Ulwe. Some new buildings don’t show up on maps yet, so please send your live location or a nearby landmark on WhatsApp." },
     ],
   },
+
+  vashi: {
+    metaTitle: "Pest Control in Vashi, Navi Mumbai | Homes & Shops",
+    metaDescription: "Pest control services in Vashi, Navi Mumbai for older CIDCO flats, shops, godowns and offices. Rat, cockroach, termite and grain pest help, quoted in writing.",
+    h1: "Pest Control in Vashi, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Vashi, Navi Mumbai, for flats, shops, godowns, offices and restaurants. We handle cockroaches, rats, termites, bed bugs, mosquitoes and ants. You’ll get a free inspection, a clear explanation of the problem and one fixed price in writing.",
+    intro: [
+      "Vashi was the first part of Navi Mumbai to be settled, and it still does the heavy lifting. The wholesale market feeds the whole region, Sector 17 is full of offices and eateries, and thousands of families live in buildings put up when the city was new.",
+      "So the question here is rarely “why do I have pests?” It’s usually “which of my neighbours are they coming from?” Once you know that, the fix is much simpler.",
+    ],
+    localHeading: "A market city with ageing buildings",
+    localParagraphs: [
+      "Grain, spices, fruit and vegetables move through the market area by the truckload. That supports a large number of rats, and it also spreads smaller travellers: weevils, beetles and moths that live inside sacks and end up in kitchen jars.",
+      "Many of Vashi’s early buildings have old concrete, patched plumbing and additions made by several owners. Cracks in slabs and open pipe sleeves let cockroaches and ants move between floors. Near the creek and the mini seashore, salty, damp air adds swollen wood and evening mosquitoes.",
+    ],
+    signsHeading: "Is it a pest problem? Check your Vashi home or shop",
+    signs: [
+      "Tiny holes in wheat or chana, or fine dust at the bottom of the tin",
+      "Gnaw marks on shutters, cartons or the corner of a wooden counter",
+      "Cockroaches running out when you switch on the bathroom light",
+      "A cupboard door that suddenly sticks or sounds papery",
+    ],
+    sections: [
+      {
+        heading: "Shops, godowns and traders in Vashi",
+        body: "If you store food, the stock is the first thing to protect. Spraying over open sacks is never the answer.\n\n- **Rats:** set up [rodent control](/services/rodent-control) outside the store as well as inside, and log what each bait point shows.\n- **Grain insects:** isolate the affected sacks, sweep up every spill, and sell older stock first. Ask the technician which treatment is allowed near food.\n- **Cockroaches:** empty one rack at a time so the joints behind it can be treated.\n- **Paperwork:** keep each service report, since buyers and inspectors may ask for it.\n\nA fixed monthly or fortnightly visit suits most food businesses. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Flats and row houses in Vashi’s older sectors",
+        body: "With an older flat, look at what has been changed. Every renovation leaves a gap somewhere: behind a new platform, above a false ceiling or around an AC pipe. Show the technician what was altered and when.\n\nFor the kitchen and bathrooms, [cockroach gel](/services/cockroach-control) deals with what’s inside, while closing those gaps stops the next batch. If door frames or skirting are damaged, get a [termite](/services/termite-control) check before you repaint. Fresh paint hides mud lines for a few months and lets the damage carry on.",
+      },
+      {
+        heading: "Insects in your rice, flour or spices?",
+        body: "This is common near a wholesale market, and you can often solve it without a visit:\n\n1. Throw away badly affected food in a sealed bag, outside the house.\n2. Empty the shelf and vacuum the corners and screw holes.\n3. Freeze new flour or grain for a few days to kill any eggs.\n4. Store it in airtight jars, not in the shop’s packet.\n\nCall us if the insects keep turning up after that, or if you see moths flying in several rooms. It usually means there’s a forgotten packet or a hidden source.",
+      },
+    ],
+    preventionHeading: "Good housekeeping for Vashi homes and shops",
+    prevention: [
+      "Shake out and inspect market bags before they enter the kitchen.",
+      "Buy a month’s grain at a time, not a year’s.",
+      "Keep a torch-width gap between shop racks and the wall.",
+      "Seal AC pipe holes with putty after every service.",
+    ],
+    costHeading: "How we price pest control in Vashi",
+    cost: [
+      "For a flat, we look at size, pest and the number of visits. For a shop or godown, the figure depends on floor area, what you store and how often it should be checked. A small grocery that gets a monthly visit and a large store that needs weekly checks can’t share one rate.",
+      "The inspection is free for both. You’ll see the full price, visits and warranty in writing, and work begins after you say yes.",
+    ],
+    faqs: [
+      { question: "Do you provide pest control for shops and godowns in Vashi?", answer: "Yes. We take one-time and contract bookings for shops, godowns, offices and restaurants in Vashi. Tell us what you store, because that affects which products can be used." },
+      { question: "Which sectors of Vashi do you cover?", answer: "We take bookings from all sectors of Vashi, and from nearby Turbhe and Sanpada. Share your sector, building and flat number when you call." },
+      { question: "Rats keep coming into our building from the market side. What can we do?", answer: "Treat it as a building job. Close drain covers and pipe gaps on the ground floor, keep the garbage area shut at night, and place bait stations on the side the rats come from, with regular checks." },
+    ],
+  },
+
+  nerul: {
+    metaTitle: "Pest Control in Nerul, Navi Mumbai | Free Inspection",
+    metaDescription: "Pest control in Nerul, Navi Mumbai for flats, row houses, hostels and Palm Beach Road towers. Find out what is biting you and get a fixed written quote.",
+    h1: "Pest Control in Nerul, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Nerul, Navi Mumbai, on both the East and West sides, for homes, row houses, hostels, paying-guest rooms and offices. We treat bed bugs, mosquitoes, cockroaches, ants, termites and rats. The inspection is free and the price is agreed in writing.",
+    intro: [
+      "Nerul is a comfortable place to live, with parks, colleges, hospitals and a long stretch of Palm Beach Road. It also has a large number of students and young professionals in hostels and shared rooms, plus families who’ve been in the same flat for twenty years.",
+      "The most common question we’d expect from either group is a simple one: “Something is biting me. What is it?” There’s a short guide to that below.",
+    ],
+    localHeading: "Parks, wetlands and shared rooms",
+    localParagraphs: [
+      "The western edge of Nerul faces wetlands and the creek. Flamingos love it, and so do mosquitoes. Towers along Palm Beach Road catch them on the breeze, especially on lower floors and in flats with water features or crowded planters.",
+      "Inside the node, frequent moves are the bigger factor. Beds, bags and second-hand furniture change hands every term, which is how bed bugs get around. Near Shiravane and the railway line, older homes and food stalls bring the more familiar mix of cockroaches and rats.",
+    ],
+    signsHeading: "Clues to look for in a Nerul home or hostel",
+    signs: [
+      "Bites only on the skin that was uncovered while you slept",
+      "Pinhead-sized black dots on a wooden cot or behind a wall poster",
+      "A line of ants heading for a power socket or a pet’s bowl",
+      "Wet, dark soil at the foot of a garden-side wall all year round",
+    ],
+    sections: [
+      {
+        heading: "What’s biting me? A quick guide for Nerul residents",
+        body: "- **Mosquito:** single, puffy, itchy spots that appear within minutes, often on ankles and arms. You may hear it. Start with [mosquito control](/services/mosquito-control).\n- **Bed bug:** several marks close together or in a row, noticed in the morning. Look for stains on the cot. Start with [bed bug treatment](/services/bed-bugs-control).\n- **Flea:** small red dots around the feet and lower legs, usually where there’s a pet or stray cats. Start with [tick and flea control](/services/tick-flea-control).\n- **No insect found?** It may be an allergy, heat rash or a reaction to detergent.\n\nBite marks alone can’t prove which insect it was, so look for the insect or its stains before paying for treatment. See a doctor if you have fever, swelling or marks that spread.",
+      },
+      {
+        heading: "Hostels, PG rooms and shared flats in Nerul",
+        body: "One infested bed in a hostel can reach a whole floor, and blaming a student only makes others hide the problem. What works is a routine:\n\n1. Inspect each cot and mattress whenever a bed is vacated.\n2. Treat the affected room **and** the rooms on either side.\n3. Replace cracked wooden cots with metal ones when the budget allows.\n4. Hold the follow-up visit even if the bites have stopped.\n\nWardens and PG owners can ask for one quote for all the rooms, with visits planned for holidays or between terms.",
+      },
+      {
+        heading: "Palm Beach Road towers, row houses and family homes",
+        body: "**Towers:** balcony planters, water features and podium drains are the first places to check for larvae, followed by ducts for [cockroaches](/services/cockroach-control).\n\n**Row houses:** the garden side needs a yearly [termite](/services/termite-control) inspection. If you’re relaying floor tiles, that’s a rare chance to treat the soil underneath, so call before the mason starts.\n\n**Long-time residents:** if you’ve lived in the flat for decades, wardrobes and lofts are worth a look. Old woollens, books and wooden trunks attract [silverfish](/services/silverfish-control) and borers.",
+      },
+    ],
+    preventionHeading: "Better sleep, fewer bites: tips for Nerul",
+    prevention: [
+      "Use a zipped mattress cover if you rent a furnished room.",
+      "Keep suitcases on a stand or in the loft, not under the bed.",
+      "Run a fan at night, as mosquitoes struggle to fly in moving air.",
+      "Refresh birdbaths and lotus pots every three days.",
+    ],
+    costHeading: "Pest control charges in Nerul",
+    cost: [
+      "For a family flat, the charge depends on its size and the pest. For a hostel or PG, it depends on the number of beds and rooms, plus the follow-up. For a row house, the garden and any upper floors are added.",
+      "If you aren’t sure which insect you have, don’t guess and pay for the wrong treatment. The free inspection settles that first, and the written quote follows.",
+    ],
+    faqs: [
+      { question: "How can I tell whether I have bed bugs or mosquitoes?", answer: "Mosquito bites tend to be single and appear quickly. Bed bug marks are often in groups and noticed on waking. Check the cot joints and mattress seams for dark stains, because bites alone can’t confirm it." },
+      { question: "Do you cover both Nerul East and Nerul West?", answer: "Yes. We take bookings on both sides of the railway line, along Palm Beach Road and in Shiravane." },
+      { question: "Can a PG or hostel in Nerul be treated without moving everyone out?", answer: "Often, yes. Rooms can be treated in batches, so residents move out of a few rooms at a time and return after the drying and airing period the technician gives you." },
+    ],
+  },
+
+  kamothe: {
+    metaTitle: "Pest Control in Kamothe, Navi Mumbai | Book a Visit",
+    metaDescription: "Pest control service in Kamothe, Navi Mumbai for 1 and 2 BHK flats, shops and societies. See what happens on treatment day and get a fixed price in writing.",
+    h1: "Pest Control in Kamothe, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests offers pest control service in every sector of Kamothe, Navi Mumbai. A general treatment for a 1–3 BHK flat takes about 45–90 minutes, and gel work for cockroaches doesn’t require you to leave. Call, book a free inspection, and get a fixed price in writing before we start.",
+    intro: [
+      "Kamothe packs a lot into a small space. Most homes are compact flats in mid-rise buildings, with shops on the ground floor and the highway or the station only minutes away.",
+      "In a compact flat, the worry is less about the size of the job and more about the disruption. Will you have to empty the kitchen? Where will the children go? How soon can you cook? This page answers exactly that.",
+    ],
+    localHeading: "Why pests do well in a compact node",
+    localParagraphs: [
+      "Buildings in Kamothe stand close together and share boundary drains. When one society cleans its chambers, rats and cockroaches shift to the next plot. Ground-floor eateries and grocery shops give them a reason to stay.",
+      "The node is also low and flat, with holding ponds and creek channels around it. Water can stand in the open drains after rain, so mosquitoes stay troublesome from July until November.",
+    ],
+    signsHeading: "When a Kamothe flat needs attention",
+    signs: [
+      "Baby cockroaches in the kitchen, which means they are breeding indoors",
+      "Droppings like black rice grains behind the washing machine",
+      "Ants in the sugar tin within a day of cleaning it",
+      "Buzzing around your ears every night, even with the windows shut",
+    ],
+    sections: [
+      {
+        heading: "What happens on treatment day in a 1 or 2 BHK?",
+        body: "1. **Before we arrive:** wash up, clear the counter and empty the space under the sink. You can leave the other shelves as they are for gel work.\n2. **First few minutes:** the technician looks at the kitchen, bathrooms, bedroom corners and main door, and confirms the plan with you.\n3. **Treatment:** gel goes into hinges and cracks. If spray is needed, it goes along skirting, drains and gaps.\n4. **Waiting time:** for gel, none. For spray, keep out of those rooms for 2–3 hours, then open the windows.\n5. **Afterwards:** don’t mop the treated edges for a week. You may notice more insects for a few days as they leave their hiding places.\n\nFor regular upkeep, see [general pest control](/services/general-pest-control).",
+      },
+      {
+        heading: "Night-shift workers, babies and older parents at home",
+        body: "Kamothe has many hospital staff and shift workers who sleep in the daytime. If that’s you, mention it when you book, and choose a time that comes **after** your rest, not in the middle of it.\n\nWith a newborn or an older parent at home, start with [cockroach gel](/services/cockroach-control), as it has no smell and stays inside cracks. If someone has asthma or a breathing problem, say so before the visit. The technician can leave out the spray, or plan it for a day when that person is away.",
+      },
+      {
+        heading: "Societies and ground-floor shops: solve it together",
+        body: "The shop blames the flats, the flats blame the shop, and the rats enjoy both. One joint visit usually does more than months of arguing.\n\nAsk for the shops, the garbage point, the drain chambers and the first-floor flats to be covered within the same week. Add [rodent control](/services/rodent-control) along the boundary, and ask the next-door society to clean its side too. The cost can then be shared between the members.",
+      },
+    ],
+    preventionHeading: "Small-flat habits that really help",
+    prevention: [
+      "Dry the kitchen platform before bed; cockroaches need water more than food.",
+      "Keep the washing machine outlet pipe capped around the edges.",
+      "Hang brooms and mops to dry instead of leaving them in a bucket.",
+      "Switch to clear boxes, so you notice insects early.",
+    ],
+    costHeading: "Pest control price in Kamothe",
+    cost: [
+      "For a compact flat, the main question is which pest you have. Cockroach gel and general treatment are short jobs. Bed bugs need more visits, and termites need drilling, so those cost more.",
+      "Tell us your sector, whether it’s a 1 RK, 1 BHK or 2 BHK, and what you’ve seen. We’ll arrange the free inspection and give you the final price in writing. If your neighbours want treatment too, ask for the same day.",
+    ],
+    faqs: [
+      { question: "Do I have to empty my kitchen for pest control in Kamothe?", answer: "Not for gel treatment. Clear the counter and the space under the sink, and keep food covered. If a spray is needed in the kitchen, the technician will tell you beforehand what to move." },
+      { question: "Do you cover all sectors of Kamothe?", answer: "Yes, we take bookings from every sector of Kamothe, as well as nearby Kalamboli, Khandeshwar and Kharghar." },
+      { question: "How soon can I cook after the treatment?", answer: "Right away after gel. If spray was used in the kitchen, wait 2–3 hours, open the windows and wipe the counter before you cook." },
+    ],
+  },
+
+  badlapur: {
+    metaTitle: "Pest Control in Badlapur East & West | Price & Contact",
+    metaDescription: "Pest control in Badlapur East and West for flats, bungalows and farm plots. What decides the price, how to contact us, and what to do after river flooding.",
+    h1: "Pest Control in Badlapur East & West",
+    quickAnswer: "Eco-Friendly Pests takes pest control bookings in Badlapur East and Badlapur West. To reach us, call or WhatsApp +91-94533 94533, Monday to Saturday, 9 am to 9 pm. We treat termites, rats, cockroaches, mosquitoes, ants and bed bugs, with a free inspection and a fixed written price.",
+    intro: [
+      "Badlapur gives you what the city can’t: open skies, hills on the horizon and a home you can afford. It also gives you neighbours from the fields. Rats, ants, beetles, spiders and the occasional snake were here long before the new buildings.",
+      "Living well here is about drawing a clear line between outdoors and indoors. Most of the advice on this page is about that line, and what to do once something has crossed it.",
+    ],
+    localHeading: "Fields, hills and the Ulhas river",
+    localParagraphs: [
+      "The Ulhas river runs past the town and has flooded low-lying parts of Badlapur in heavy monsoons. Families near the river know the drill: lift the fridge, move the papers, watch the water. Pests respond to the same signal, and ground-floor homes are the first dry place they find.",
+      "Farther out, new buildings stand beside farmland and grass plots. When a field is cut or cleared, field rats move. In the dry months, ants come indoors to look for water. After the first rain, winged termites fill the air around every street light.",
+    ],
+    signsHeading: "What Badlapur homeowners should watch for",
+    signs: [
+      "Burrows along the compound wall after a nearby field is harvested",
+      "Mud packed into the corner of a window or gate frame",
+      "A damp smell and tiny insects behind furniture after a flood",
+      "Black ants carrying white eggs up the wall before heavy rain",
+    ],
+    sections: [
+      {
+        heading: "After the flood: a pest plan for ground-floor homes",
+        body: "Once it’s safe to go back in, work in this order:\n\n1. **Clean first.** Remove the mud, wash hard surfaces with disinfectant, and wear gloves and boots.\n2. **Throw out** soaked cardboard, mattresses and any food the water has touched.\n3. **Dry the house.** Open everything and run fans for several days. Damp plywood left in place invites termites and mould.\n4. **Empty standing water** from pots, tyres and the underground tank chamber, as mosquitoes can hatch within about a week.\n5. **Then call us.** [Rodent](/services/rodent-control) and [mosquito](/services/mosquito-control) treatment works once the place is clean and dry.\n\nLook out for snakes in wet corners. Don’t try to catch one. Keep away and call the forest department or a trained rescuer.",
+      },
+      {
+        heading: "Bungalows, plots and homes beside fields",
+        body: "Outdoor space needs a boundary plan, not a bigger spray.\n\n- Keep a clear strip, about two feet wide, between the grass and your wall.\n- Store firewood, feed and building material on a raised stand.\n- Ask for a [termite](/services/termite-control) inspection yearly. If you’re about to build, have the soil treated at the foundation stage.\n- For lawns and kennels, see [tick and flea control](/services/tick-flea-control).\n- Found a hive in a tree near the house? Leave it alone and read about [honey bee control](/honey-bee-control).",
+      },
+      {
+        heading: "Flats in Badlapur East and West",
+        body: "In the apartment blocks on both sides of the station, the list is shorter: cockroaches, ants, mosquitoes and the odd rat in the parking area. A flat that’s new and near open land does well with a treatment before you move in, and another after the first monsoon.\n\nIf you commute to Mumbai, mornings can be hard to manage. Ask for a Saturday, or an evening slot, and have someone at home to show the technician around. See [general pest control](/services/general-pest-control) for what one visit covers.",
+      },
+    ],
+    preventionHeading: "Drawing the line between field and home",
+    prevention: [
+      "Fit a metal strip at the bottom of wooden doors that face open land.",
+      "Feed pets and hens in the morning, and clear leftovers before dark.",
+      "Move lamps away from the front door on rainy evenings.",
+      "Keep important papers and grain above last year’s water mark.",
+    ],
+    costHeading: "Pest control price list for Badlapur East and West",
+    cost: [
+      "Here’s what each price depends on, so you can compare quotes properly:",
+      "- **Flat, cockroach or general treatment:** number of rooms and visits.\n- **Bungalow:** built-up area, number of floors and the open plot around it.\n- **Termites:** metres of wall to be drilled, or foundation area for a new building.\n- **Bed bugs:** beds, sofas and follow-up visits.\n- **Society or shop:** area covered and how often we come.",
+      "For your own figure, call or WhatsApp +91-94533 94533 with your area and the pest. The inspection is free, and the final price is confirmed in writing.",
+    ],
+    faqs: [
+      { question: "What is your pest control contact number for Badlapur?", answer: "Call or WhatsApp +91-94533 94533, Monday to Saturday, 9 am to 9 pm. You can also book a free inspection online from this page." },
+      { question: "How much does pest control cost in Badlapur?", answer: "It depends on the pest, the size of the flat or bungalow and the number of visits. You’ll get a fixed price in writing after a free inspection, before any treatment." },
+      { question: "Do you cover both Badlapur East and Badlapur West?", answer: "Yes. We take bookings on both sides of the station. For a farm plot or a bungalow outside the town, send your location first so we can confirm the visit." },
+    ],
+  },
 };
