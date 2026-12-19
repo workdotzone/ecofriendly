@@ -14,12 +14,15 @@ export default function Services({
   heading,
   intro,
   viewAllHref,
+  belowFold = false,
 }: {
   services: PublicService[];
   headingLevel?: "h1" | "h2";
   heading?: React.ReactNode;
   intro?: string;
   viewAllHref?: string;
+  /** Set when the section sits far down the page, so no card image loads early. */
+  belowFold?: boolean;
 }) {
   const Heading = headingLevel;
   return (
@@ -45,7 +48,7 @@ export default function Services({
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                     // First row may be near the fold on desktop; everything else lazy-loads.
-                    loading={index < 3 ? "eager" : "lazy"}
+                    loading={!belowFold && index < 3 ? "eager" : "lazy"}
                     className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                   />
                 </Link>

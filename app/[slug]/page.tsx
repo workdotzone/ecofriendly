@@ -9,7 +9,8 @@ import SmartImage from "@/components/ui/SmartImage";
 import FaqAccordion, { JsonLd, faqPageSchema } from "@/components/faq/FaqAccordion";
 import ReviewsSection, { Stars } from "@/components/reviews/ReviewsSection";
 import Clients from "@/components/home/Clients";
-import { getClients, getReviews } from "@/lib/data";
+import Services from "@/components/home/Services";
+import { getClients, getReviews, getServices } from "@/lib/data";
 import { getFaqsForLocation } from "@/lib/faqs";
 import { buildFaqList } from "@/lib/content/generic";
 import { Markdown } from "@/lib/markdown";
@@ -77,9 +78,10 @@ export default async function LegacyPage({ params }: Props) {
   if (!model) notFound();
 
   const url = pageUrl(model.sourcePath);
-  const [reviewData, clients, dbFaqs] = await Promise.all([
+  const [reviewData, clients, services, dbFaqs] = await Promise.all([
     getReviews({ limit: 6, service: model.reviewService }),
     getClients(),
+    getServices(),
     model.locality ? getFaqsForLocation(model.locality.slug.replace(/\s+/g, "-")) : Promise.resolve([]),
   ]);
   // Location FAQs written in the admin come first; the page always shows exactly 12.
@@ -364,6 +366,15 @@ export default async function LegacyPage({ params }: Props) {
           )}
         </aside>
       </div>
+
+      {model.kind !== "html-sitemap" && (
+        <Services
+          services={services}
+          heading={<>Our <span className="text-green-600">Pest Control Services</span> in {loc?.name ?? "Mumbai"}</>}
+          intro={loc ? `Choose the pest you are dealing with in ${loc.name}. Every treatment starts with a free inspection and a fixed written quote.` : undefined}
+          belowFold
+        />
+      )}
 
       {model.bigList && (
         <section id="areas" aria-labelledby="areas-h" className="scroll-mt-32 bg-white py-14">
