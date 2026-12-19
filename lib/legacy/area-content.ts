@@ -786,4 +786,221 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "My building is going for redevelopment. Is pest control still worth it?", answer: "Yes, but keep it simple. Gel, bait and sealing cost less than structural treatment and keep you comfortable until you move. Have furniture checked before shifting, so termites or bed bugs don’t move with you." },
     ],
   },
+
+  thane: {
+    metaTitle: "Pest Control in Thane West & East | Herbal Options",
+    metaDescription: "Pest control services in Thane, from Naupada to Ghodbunder Road. Herbal and low-odour options, free inspection and a fixed written quote for homes and offices.",
+    h1: "Pest Control Services in Thane",
+    quickAnswer: "Eco-Friendly Pests offers pest control services in Thane West and Thane East, including Naupada, Wagle Estate and Ghodbunder Road. Herbal and odourless gel options suit light cockroach and ant problems. Termites, bed bugs and rats get their own treatment. Inspection is free and the quote is in writing.",
+    intro: [
+      "Thane is a city of lakes, hills and very tall buildings. A family in an old Naupada building, a couple on the thirtieth floor off Ghodbunder Road and a workshop owner in Wagle Estate may all search for the same words, yet each needs something different.",
+      "Many of you also ask for herbal treatment. We think that deserves a straight answer, so there’s a full section on it here, including the cases where it won’t be enough.",
+    ],
+    localHeading: "How lakes, hills and towers shape pests in Thane",
+    localParagraphs: [
+      "**Old Thane,** around Naupada and the station, has older buildings, busy food streets and drains that have served several generations. Rats and cockroaches are well established there, and treating one flat in isolation gives short relief.",
+      "**The Ghodbunder Road belt** runs between the Yeoor hills and the creek. Tower complexes there get hillside insects on one side and creek mosquitoes on the other, with building work in between that keeps rats on the move. Homes near Upvan and the other lakes should check for still water around the building, since that’s where most house mosquitoes breed.",
+    ],
+    signsHeading: "Common warning signs in Thane homes",
+    signs: [
+      "Cockroaches that come back within a month of a shop-bought spray",
+      "Rat holes beside tree roots or the society’s garden beds",
+      "Paint on a lower wall that blisters although there’s no water leak",
+      "Children waking up with small, itchy red marks on arms or legs",
+    ],
+    sections: [
+      {
+        heading: "Herbal pest control in Thane: when it works and when it doesn’t",
+        body: "Herbal products use plant-based ingredients and have a mild smell. They can be a sensible first step, as long as the job is small.\n\n- **Good fit:** a few ants, early cockroach activity, or a home where someone is sensitive to smells.\n- **Possible, with repeats:** regular upkeep in a clean flat that has already been treated once.\n- **Poor fit:** termites in a wall, bed bugs, rats, or a kitchen with cockroaches visible in daytime.\n\n“Herbal” doesn’t mean you can ignore the instructions. Keep children and pets away until surfaces are dry, as you would with any product. If herbal isn’t right for your problem, we’ll say so before you pay. See [herbal pest control](/herbal-pest-control).",
+      },
+      {
+        heading: "Pest control in Thane West: Naupada, Wagle Estate and Ghodbunder Road",
+        body: "- **Naupada and nearby:** plan [rodent control](/services/rodent-control) and drain treatment for the building, and gel inside the flats.\n- **Wagle Estate:** offices, workshops and stores need bait points that don’t get in the way of machines or stock, with a report after each visit. See [commercial pest control](/services/commercial-pest-control).\n- **Ghodbunder Road complexes:** ask for ducts, podium and basement to be included. In the flat itself, [cockroach gel](/services/cockroach-control) is normally enough.\n- **Bungalows towards Yeoor:** check for [termites](/services/termite-control) each year, because the soil stays moist under tree cover.",
+      },
+      {
+        heading: "Reading “top 10” lists and reviews before you choose",
+        body: "Plenty of people in Thane search for a top-10 list first. Be aware that many such lists are paid listings, so the order may say little about the work.\n\nReviews tell you more if you read them properly. Look for ones that name the pest, say whether the problem stayed away, and describe how the company dealt with a complaint. Ten detailed reviews are worth more than a hundred that only say “good service”. Then ask for an inspection and compare what’s written in the quotes, not only the totals.",
+      },
+    ],
+    preventionHeading: "Prevention that suits Thane’s weather",
+    prevention: [
+      "Have terrace drains cleared in May, before the first heavy rain.",
+      "Keep a gap between tall shrubs and ground-floor windows.",
+      "Change the water in vases and plant cuttings twice a week.",
+      "Use a lidded bin on the balcony, never an open bag.",
+    ],
+    costHeading: "How pest control is priced in Thane",
+    cost: [
+      "A flat is priced on its size, the pest and the number of visits. A herbal treatment may look cheaper for one visit, but if it has to be repeated more often, compare the cost over a full year.",
+      "For offices and workshops, floor area and visit frequency decide the figure. For a tower or a complex, we need to see the common areas first. In every case you’ll have a written quote to approve before we begin.",
+    ],
+    faqs: [
+      { question: "Is herbal pest control in Thane safe for babies and pets?", answer: "It is a milder option, but the usual care still applies. Keep babies and pets out of treated rooms until surfaces are dry, and cover food and fish tanks. Tell us about allergies when you book." },
+      { question: "Do you cover Ghodbunder Road and Thane East?", answer: "Yes. We take bookings along Ghodbunder Road, in Naupada, Wagle Estate and other parts of Thane West, and in Thane East." },
+      { question: "How do I check if a pest control company in Thane is reliable?", answer: "Ask for an inspection, the product name, the number of visits and a written warranty. Then read reviews that mention your pest and say how the result held up over time." },
+    ],
+  },
+
+  kharghar: {
+    metaTitle: "Pest Control in Kharghar, Navi Mumbai | All Sectors",
+    metaDescription: "Pest control in Kharghar for flats, row houses and shops in every sector. See how prices are set, what each treatment covers, and book a free inspection.",
+    h1: "Pest Control in Kharghar, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control services across the sectors of Kharghar, Navi Mumbai, for flats, row houses, shops and institutions. We treat termites, cockroaches, ants, rats, mosquitoes and bed bugs. Give us your sector and building name, get a free inspection, and receive a fixed price in writing.",
+    intro: [
+      "Kharghar has wide roads, parks and a wall of green hills behind it. It’s one of the reasons people move here. It’s also why the first monsoon in a new Kharghar home can be a surprise, when the insects from those hills and open plots come looking for somewhere dry.",
+      "A little planning takes care of most of it. Here’s what to expect by type of home, and what a fair quote should include.",
+    ],
+    localHeading: "Hills behind, open plots between",
+    localParagraphs: [
+      "The slopes near Pandavkada send streams down through the node in the rains. Sectors closest to the hills get damp ground, snails, millipedes, ants and the odd field rat. Most are harmless and fade once the rain eases, but damp soil against a wall is also how termites reach a house.",
+      "Elsewhere, empty plots sit between finished buildings. Tall grass, dumped debris and rainwater on those plots feed rats and mosquitoes that then visit the neighbours. If there’s one beside you, a joint request from your society to have it cleared is worth making every May.",
+    ],
+    signsHeading: "Kharghar residents: look out for these",
+    signs: [
+      "Millipedes or snails climbing the outer wall after heavy rain",
+      "Soil-coloured streaks behind the shoe rack or staircase of a row house",
+      "Chewed wiring under the bonnet of a parked car",
+      "Ants nesting in switchboards or behind electrical plates",
+    ],
+    sections: [
+      {
+        heading: "Row houses and bungalows in Kharghar",
+        body: "A row house has a garden, a staircase void, a terrace and a shared wall on each side. That gives pests many more choices than a flat does.\n\nAsk for these to be checked in one visit:\n\n- The joint between the garden soil and the outer wall, for [termites](/services/termite-control).\n- The space under the stairs, where stored cartons hide [rodents](/services/rodent-control).\n- Terrace tanks and drains, for mosquito larvae.\n- Lawns and kennels, if you keep pets, for [ticks and fleas](/services/tick-flea-control).\n\nIf the next house has termites, have yours inspected too. The wall you share is not a barrier.",
+      },
+      {
+        heading: "Apartments and societies, sector by sector",
+        body: "Older Kharghar societies have mature gardens and ageing pipes, so cockroaches and ants are routine. Newer sectors have the opposite problem: buildings that are sound but surrounded by construction.\n\nFor an older society, a yearly [general pest control](/services/general-pest-control) contract with common areas included is usually the better value. For a new one, start with the boundary: bait points, covered chambers and no standing water. Individual flats can then be treated only when they need it.",
+      },
+      {
+        heading: "Who offers the best pest control in Kharghar?",
+        body: "We’d like to say us, but you should judge by the work. Here’s a simple test for any company that visits you:\n\n- Did the technician open cabinets and look behind things, or quote from the doorway?\n- Did they tell you which pest it is, and show you the evidence?\n- Did they mention anything you could fix yourself for free?\n- Is the number of visits written down?\n\nFour yes answers mean you’re dealing with a professional, whoever it is.",
+      },
+    ],
+    preventionHeading: "Before and during the monsoon in Kharghar",
+    prevention: [
+      "Sprinkle coarse salt away from plants to stop snails at the doorstep.",
+      "Clear leaves from the channel between the garden and the house.",
+      "Park on the paved area, not beside tall grass.",
+      "Raise cartons stored under the staircase on to a shelf.",
+    ],
+    costHeading: "Pest control price list in Kharghar: how it’s worked out",
+    cost: [
+      "Expect a different basis for each kind of property:",
+      "- **1, 2 or 3 BHK flat:** size, pest and number of visits.\n- **Row house or bungalow:** built-up area on all floors, plus garden and terrace.\n- **Shop or clinic:** area, opening hours and whether you need regular service.\n- **School, hostel or society:** a site visit, then a yearly schedule.",
+      "Give us your sector number, building name and the pest by phone or WhatsApp. After the free inspection, you’ll have one written price that doesn’t change on the day.",
+    ],
+    faqs: [
+      { question: "Do you cover every sector of Kharghar?", answer: "Yes, we take bookings from all sectors of Kharghar. Share the sector number, building or row house number and a landmark so the technician can find you easily." },
+      { question: "Can I get a pest control price list for Kharghar?", answer: "Prices are worked out for each property, since a 1 BHK flat and a three-level row house need very different work. You’ll get a fixed written price after the free inspection." },
+      { question: "Are millipedes and snails in my Kharghar home dangerous?", answer: "They’re mostly a nuisance and don’t damage the house. Keep walls and channels dry, seal gaps under doors and remove leaf litter. Wash your hands after touching snails, and keep small children away from them." },
+    ],
+  },
+
+  airoli: {
+    metaTitle: "Pest Control in Airoli, Navi Mumbai | Free Inspection",
+    metaDescription: "Pest control services in Airoli for flats, row houses, shared homes and IT offices. Cockroach, bed bug, rat and mosquito treatment with a written quote.",
+    h1: "Pest Control in Airoli, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Airoli and Rabale for flats, row houses, rented homes and offices. We treat cockroaches, bed bugs, mosquitoes, rats, ants and termites. Visits run Monday to Saturday, 9 am to 9 pm, starting with a free inspection and a written quote.",
+    intro: [
+      "Airoli works in shifts. With IT parks at one end and settled residential sectors at the other, somebody on your floor is always coming home, ordering food or moving out. Shared flats change tenants often, and each move can bring a new pest along with the luggage.",
+      "If you rent, own or manage property here, this page covers what to check, who should pay attention to what, and how to get a visit that fits around your work.",
+    ],
+    localHeading: "Creek on one side, industry on the other",
+    localParagraphs: [
+      "Thane creek and its mangroves run along Airoli’s western edge. It’s a lovely place for birds and an easy one for mosquitoes, which drift into the nearer sectors at dusk. Nets and covered water help more than anything else.",
+      "On the eastern side lie the railway line, the MIDC belt and Rabale. Canteens, food stalls and warehouses there support rats, which follow the big drains into residential sectors. The older row houses, with small yards and shared walls, tend to notice them first.",
+    ],
+    signsHeading: "What to look for in an Airoli flat or office",
+    signs: [
+      "Blood spots on the bedsheet, or a sweetish smell in a closed bedroom",
+      "Cockroaches inside a food delivery bag or an old microwave",
+      "Shredded paper or foam in the back of a desk drawer",
+      "Mosquitoes hiding under desks or behind a water dispenser",
+    ],
+    sections: [
+      {
+        heading: "Moving into a rented or shared flat in Airoli",
+        body: "Do a quick check before you hand over the deposit:\n\n1. Use your phone torch on the cot joints and mattress piping, and look for [bed bug](/services/bed-bugs-control) stains.\n2. Open the cabinet under the sink, and the one above the stove.\n3. Look at the bathroom outlet. Is there a cover?\n4. Ask the owner when the flat was last treated, and for the bill.\n\nIf something is wrong, ask for treatment **before** you move in. An empty flat is easier to treat, and there’s no argument later about who brought the pests.",
+      },
+      {
+        heading: "Offices and IT parks in Airoli",
+        body: "Desks with snacks, warm servers and a busy cafeteria attract the same pests as a home kitchen, only on a bigger scale. Good office treatment is almost invisible: gel in pantry hinges, bait boxes in service areas, and a check above the ceiling tiles.\n\nTell us about entry passes, floor access and the hours when your teams are away. If you have round-the-clock shifts, the work can be planned in zones so that people only need to move a few desks away. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Row houses and older sectors in Airoli",
+        body: "Many row houses here have been extended to the edge of the plot, often covering the old drain. If a smell or cockroaches persist, that covered chamber is a likely reason, and it needs to be opened and treated.\n\n- **Rats:** close the gap where the waste pipe leaves the kitchen, then set up [rodent control](/services/rodent-control).\n- **Termites:** look at the back door and the bathroom frame first. See [termite control](/services/termite-control).\n- **Mosquitoes:** check the sump, the terrace tank and the AC outlet. See [mosquito control](/services/mosquito-control).",
+      },
+    ],
+    preventionHeading: "Easy routines for busy Airoli homes",
+    prevention: [
+      "Close windows at sunset for an hour, when creek mosquitoes are most active.",
+      "Throw out takeaway boxes before you go to sleep.",
+      "Agree a weekly kitchen rota if you share a flat.",
+      "Vacuum the mattress when a flatmate moves out.",
+    ],
+    costHeading: "What you’ll pay for pest control in Airoli",
+    cost: [
+      "The size of the flat and the pest set the base. Bed bug work also depends on how many beds and sofas are involved, which is why we ask about furniture when you call. In a shared flat, treating every bedroom together is better value than paying for one room at a time.",
+      "Offices get a quote by area and frequency. Owners with several rented flats can ask for them to be quoted together. Nothing starts until you’ve seen the price in writing.",
+    ],
+    faqs: [
+      { question: "Can I book an evening visit in Airoli after work?", answer: "Visits run Monday to Saturday, 9 am to 9 pm, so evening slots are possible. They fill up first, so book a few days ahead and tell us about any gate or parking rules." },
+      { question: "Who should pay for pest control in a rented flat, the owner or the tenant?", answer: "It depends on your agreement. As a common-sense approach, the owner covers termites and problems that were there before you moved in, and the tenant covers routine upkeep. Put it in the agreement to avoid a dispute." },
+      { question: "Do you also serve Rabale?", answer: "Yes. We take bookings in Airoli and Rabale, for homes as well as offices, canteens and industrial units." },
+    ],
+  },
+
+  ulwe: {
+    metaTitle: "Pest Control in Ulwe, Navi Mumbai | Free Inspection",
+    metaDescription: "Pest control in Ulwe, Navi Mumbai for new flats, rented homes and societies. Possession-day checks, termite and cockroach treatment, and a written quote.",
+    h1: "Pest Control in Ulwe, Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control services in Ulwe, Navi Mumbai, for newly built flats, rented homes, shops and societies. The usual jobs are termite checks, cockroach gel, mosquito control and rodent control near construction. Share your sector and building name to book a free inspection and get a written quote.",
+    intro: [
+      "Ulwe is still being built. With the Navi Mumbai airport next door and Atal Setu close by, buildings have come up faster than the parks, drains and shops around them. You may be living in a finished tower with a foundation pit on either side.",
+      "That’s a special stage in the life of a neighbourhood. The flats are new and easy to protect, but the surroundings are at their worst. Dealing with pests now, while the building is young, saves trouble for years.",
+    ],
+    localHeading: "Living next to a construction site",
+    localParagraphs: [
+      "Digging drives rats out of the ground. Open pits collect rain and breed mosquitoes. Stacks of shuttering timber bring termites and wood borers. Labour camps and food stalls add waste. None of it is your fault, and all of it is close to your compound wall.",
+      "Ulwe was also built on and around low-lying creek land, with villages and wetlands nearby. The ground holds water after rain, so basements, lift pits and stilt parking need checking after every heavy spell.",
+    ],
+    signsHeading: "Early signs in a new Ulwe building",
+    signs: [
+      "Water standing in the lift pit, basement corner or fire tank chamber",
+      "Fine dust below a brand-new cupboard, which may be borer powder",
+      "Rats crossing the compound in the daytime while digging is going on",
+      "Cockroaches in a flat that has been locked since possession",
+    ],
+    sections: [
+      {
+        heading: "Just got possession? A pest checklist for your new flat",
+        body: "Go through this before the carpenter and the movers arrive:\n\n1. **Ask the builder** for the anti-termite treatment certificate, and keep a copy.\n2. **Check every pipe hole** in the kitchen, bathrooms and dry balcony. Have open ones filled while the builder’s team is on site.\n3. **Look at the door frames** from bottom to top for mud, holes or soft spots.\n4. **Treat the plywood** before the laminate goes on. See [termite control](/services/termite-control) and [wood borer control](/services/wood-borer-control).\n5. **Book one full treatment** after the carpenter leaves and before you shift. Sawdust and glue boxes attract insects.",
+      },
+      {
+        heading: "Flats that are locked or rented out",
+        body: "Many flats in Ulwe belong to people who live elsewhere. In a locked flat, floor traps dry out and lose the water seal that keeps sewer cockroaches and smells from coming up.\n\n- Ask someone to run every tap and flush for a minute each fortnight.\n- Cover the floor traps when the flat is empty.\n- Get [cockroach treatment](/services/cockroach-control) done between tenants, when there’s no furniture in the way.\n- Owners abroad or in another city can arrange keys through the society office or an agent, and receive the report by phone.",
+      },
+      {
+        heading: "What an Ulwe society should ask for",
+        body: "A young society can set things up properly from the first year. Begin with the boundary, where most pests enter. Fix [rodent bait stations](/services/rodent-control) along the sides that face construction, and have them checked often while digging continues.\n\nNext, deal with water. Lift pits, basement sumps and unfinished planters all need to be drained or treated for [mosquito](/services/mosquito-control) larvae. Finally, speak to the developer next door. A polite written request to cover pits and clear food waste helps everyone, and your local civic office can step in if it’s ignored.",
+      },
+    ],
+    preventionHeading: "Good first-year habits in Ulwe",
+    prevention: [
+      "Don’t keep the carpenter’s leftover ply on the balcony.",
+      "Pour a mug of water into unused floor traps every week.",
+      "Keep main doors shut while debris is being moved outside.",
+      "Photograph any gap or crack and send it to the builder within the defect period.",
+    ],
+    costHeading: "Pest control cost in Ulwe",
+    cost: [
+      "New flats are often simpler jobs, because there’s no old infestation and little furniture. The price then depends mainly on the flat’s size and on whether you want termite protection for the woodwork too.",
+      "For an occupied flat, the pest and number of visits matter more. For a society, we’ll walk the boundary, basement and terrace before quoting. You’ll get one written figure, and you’re free to compare it with others.",
+    ],
+    faqs: [
+      { question: "Should I do pest control before moving into a new flat in Ulwe?", answer: "Yes, it’s the easiest time. With no furniture, the technician can reach every corner, pipe gap and door frame. Plan it after the carpentry is finished and a day or two before you shift." },
+      { question: "There is construction next to my building. Will pest control still help?", answer: "Yes. Bait stations along the boundary, closed pipe gaps and regular mosquito checks reduce the problem a lot. Expect to need more frequent visits until the digging is over." },
+      { question: "Which sectors of Ulwe do you cover?", answer: "We take bookings from all sectors of Ulwe. Some new buildings don’t show up on maps yet, so please send your live location or a nearby landmark on WhatsApp." },
+    ],
+  },
 };
