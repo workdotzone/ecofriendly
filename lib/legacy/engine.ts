@@ -113,7 +113,17 @@ const LABELS: Record<string, string> = {
 
 export const FAMILIES = new Map<string, Family>();
 for (const c of SERVICE_CONTENT) FAMILIES.set(c.slug, { ...c, label: LABELS[c.slug] ?? c.title, servicePage: `/services/${c.slug}` });
-for (const c of EXTRA_FAMILIES) FAMILIES.set(c.slug, { ...c, label: LABELS[c.slug] ?? c.title });
+/**
+ * Pests that also have a page in Admin → Services. The old root page (/fly-pest-control …) redirects there, so one
+ * page ranks instead of two. If you delete one of these services in the admin, remove its line here as well.
+ */
+const ADMIN_SERVICE_PAGES: Record<string, string> = {
+  "fly-pest-control": "/services/fly-control",
+  "spider-pest-control": "/services/spider-control",
+  "commercial-pest-control": "/services/commercial-pest-control",
+  "dog-ticks-control": "/services/tick-flea-control",
+};
+for (const c of EXTRA_FAMILIES) FAMILIES.set(c.slug, { ...c, label: LABELS[c.slug] ?? c.title, servicePage: ADMIN_SERVICE_PAGES[c.slug] });
 
 /** URL prefix in the original sitemap → family key */
 const PREFIXES: [string, string][] = [
@@ -320,11 +330,9 @@ const SERVICE_TWINS: Record<string, string> = {
   "residential-pest-control": "home-pest-control",
   "pest-control-herbal": "herbal-pest-control",
   "honey-bee-pest-control": "honey-bee-control",
-  "dog-ticks-pest-control": "dog-ticks-control",
 };
 const FAMILY_ROOT: Record<string, string> = {
   "honey-bee-control": "honey-bee-control",
-  "dog-ticks-control": "dog-ticks-control",
   "wildlife-control": "services",
   "pest-control": "services",
 };
@@ -348,6 +356,8 @@ type Routing = {
   areaMain: Map<string, string>;
   /** area key → display name of that page, e.g. "Andheri" */
   areaName: Map<string, string>;
+  /** area key → locality slugs whose old pages were merged into it, e.g. andheri → lokhandwala, marol… */
+  localities: Map<string, string[]>;
 };
 let ROUTING: Routing | null = null;
 
@@ -420,7 +430,8 @@ export function legacyRouting(): Routing {
     const to = areaMain.get(areaOf(c.localitySlug));
     if (to !== undefined) target.set(lower, to);
   }
-  ROUTING = { published, target, areaMain, areaName };
+  const localities = new Map([...groups].map(([key, list]) => [key, [...new Set(list.map((c) => cleanSlug(c.localitySlug!)))]]));
+  ROUTING = { published, target, areaMain, areaName, localities };
   return ROUTING;
 }
 
@@ -437,6 +448,42 @@ export function areaPageFor(localitySlug: string): { href: string; name: string 
   const key = areaOf(localitySlug);
   const main = areaMain.get(key);
   return main !== undefined ? { href: `/${main}`, name: areaName.get(key) ?? prettyLocality(key) } : null;
+}
+
+/** Old slugs that are not useful place names: highways, landmarks, the city itself and misspellings of another entry. */
+const COVERAGE_SKIP = new RegExp(
+  "hospital|mall|station|survey|plot|highway|expressway|slum|church|mosque|temple|caves|junction|depot|pipeline|residential-zone|runwals|s-e-c-t-o-r|^sector-|-sector-|" +
+    "nerulsea|nerulseawood|^shahbaz|^sion-trombay|^additional|syndicate|shilottar|" +
+    "^(mumbai.*|pune-?city.*|curry-road|lal-baug|king-circle|jui-nagar|kanjur-marg|vidhyavihar|vidya-vihar|vileparle|seawood|seawood-darave|seawoods-darave|koparkhairne|kopar-khairne|mira-bhayandar|sri-krishna-nagar.*|hinjawadi.*|ghod-bunder-road|new-tilak-nagar|mahul-village|dadar-central|dadar-east-west)$",
+);
+/**
+ * "We cover…" sentences for an area page, built from the localities whose old pages were merged into it. This is the
+ * part that makes area pages different from each other, and it keeps the names people search for on the page.
+ */
+function coverageText(localitySlug: string, areaLabel: string): string[] {
+  const key = areaOf(localitySlug);
+  const slugs = (legacyRouting().localities.get(key) ?? []).filter((s) => s !== key && s !== cleanSlug(localitySlug));
+  const sectors = new Set<string>();
+  const places = new Set<string>();
+  for (const slug of slugs) {
+    const sector = slug.match(/^sector-(\d+)/);
+    if (sector) { if (key !== "navi-mumbai") sectors.add(String(Number(sector[1]))); continue; }
+    if (COVERAGE_SKIP.test(slug)) continue;
+    // "marol-andheri-east" → "Marol"; "andheri-east" stays as it is.
+    const short = slug.replace(new RegExp(`-${key}(-(east|west))?$`), "");
+    const name = prettyLocality(short === key || short.length < 4 || short === "upper" ? slug : short).replace(/\bIi\b/, "II");
+    if (name.toLowerCase() !== areaLabel.toLowerCase()) places.add(name);
+  }
+  // Short names first: those are neighbourhoods; long ones are single societies.
+  const names = [...places].sort((a, b) => a.split(" ").length - b.split(" ").length || a.localeCompare(b)).slice(0, 18);
+  const and = (list: string[]) => (list.length > 1 ? `${list.slice(0, -1).join(", ")} and ${list[list.length - 1]}` : list[0]);
+  const out: string[] = [];
+  if (names.length) out.push(`In and around ${areaLabel}, we take bookings from homes, societies and shops in ${and(names)}.`);
+  if (sectors.size) {
+    const list = [...sectors].sort((a, b) => Number(a) - Number(b));
+    out.push(`We cover ${list.length > 1 ? "sectors" : "sector"} ${and(list)} in ${areaLabel}.`);
+  }
+  return out;
 }
 
 /** Source paths of all published legacy pages (no redirected ones). */
@@ -705,6 +752,7 @@ function buildLocal(c: Classified): LegacyModel {
   const localParagraphs = [
     fill(pick(r, TYPE_COPY[type]), v),
     `${pick(r, region.context)} ${sample(r, region.pressure, 2).join(" ")}`,
+    ...coverageText(locSlug, loc),
   ];
   if (sameArea.length) {
     const others = [...new Set(sameArea.map((e) => FAMILIES.get(e.family)?.label.toLowerCase()).filter(Boolean))].slice(0, 4) as string[];

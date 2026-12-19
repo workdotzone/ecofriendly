@@ -9,7 +9,7 @@ import { getClients, getReviews } from "@/lib/data";
 import { BUSINESS_ID, SITE, absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Customer Reviews — Pest Control in Mumbai",
+  title: "Customer Reviews & Ratings",
   description: "Read published customer reviews of Eco-Friendly Pests' termite, cockroach, bed bug, rodent and mosquito control across Mumbai, Thane and Navi Mumbai.",
   alternates: { canonical: absoluteUrl("/testimonials") },
   openGraph: { url: absoluteUrl("/testimonials"), title: "Customer Reviews | Eco-Friendly Pests", images: [{ url: SITE.defaultOgImage, width: 1200, height: 630 }] },

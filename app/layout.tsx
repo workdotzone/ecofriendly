@@ -38,6 +38,8 @@ export const metadata: Metadata = {
   description: SITE.description,
   applicationName: SITE.name,
   category: "Pest control services",
+  // Google Search Console ownership. Removing this un-verifies the site.
+  verification: { google: "6sct6IM2lZgo3ODXBztEmhl9Jc1ctck2exdZe4nzx1o" },
   creator: SITE.name,
   publisher: SITE.name,
   formatDetection: { telephone: true, email: true, address: true },
@@ -75,7 +77,14 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   const pageLinks: NavLink[] = menu
     .filter((m) => m.category === "Page" && !["/", "/about", "/contact", "/book-now", "/services"].includes(m.href))
     .map((m) => ({ name: m.name, href: m.href }));
-  const allServiceLinks = [...serviceLinks, ...extraServiceLinks];
+  // Service pages that are not in Admin → Services: without these links nothing on the site points to them.
+  const legacyServiceLinks: NavLink[] = [
+    { name: "Home Pest Control", href: "/home-pest-control" },
+    { name: "Herbal Pest Control", href: "/herbal-pest-control" },
+    { name: "Honey Bee Removal", href: "/honey-bee-control" },
+    { name: "Lizard Control", href: "/lizard-pest-control" },
+  ].filter((l) => !extraServiceLinks.some((s) => s.href === l.href));
+  const allServiceLinks = [...serviceLinks, ...extraServiceLinks, ...legacyServiceLinks];
 
   const { stats } = reviewData;
   const schema = {
