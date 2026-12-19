@@ -30,6 +30,9 @@ const quickLinks: NavLink[] = [
   { name: "Service areas", href: "/service-locations" },
   { name: "Customer reviews", href: "/testimonials" },
   { name: "Our clients", href: "/clients" },
+  { name: "Pest control guides", href: "/pest-control-guides" },
+  { name: "Pest control FAQ", href: "/pest-faq" },
+  { name: "Preparation checklist", href: "/pest-control-preparation-checklist" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
 ];
@@ -100,7 +103,7 @@ export default async function Footer({ services, locations }: { services: NavLin
           <nav aria-label="Our services">
             <h3 className="mb-6 text-sm font-bold uppercase tracking-wider text-white">Our services</h3>
             <ul className="space-y-3">
-              {services.slice(0, 10).map((service) => (
+              {services.slice(0, 24).map((service) => (
                 <li key={service.href}>
                   <Link href={service.href} className="group flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-green-400">
                     <ChevronRight size={14} className="text-gray-600 group-hover:text-green-500" aria-hidden="true" /> {service.name}

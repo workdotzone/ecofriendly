@@ -10,12 +10,12 @@ import { absoluteUrl } from "@/lib/site";
 
 // 🚀 SEO METADATA FOR CLIENTS PAGE
 export const metadata: Metadata = {
-  title: "Our Clients — Commercial Pest Control in Mumbai",
+  title: "Commercial Pest Control Clients, Mumbai",
   alternates: { canonical: absoluteUrl("/clients") },
   description: "Commercial and residential clients of Eco-Friendly Pests in Mumbai, Thane, Navi Mumbai and Pune: hospitals, schools, offices, restaurants and housing societies.",
   keywords: ["Pest control clients Mumbai", "Commercial pest control portfolio", "Top pest control companies Mumbai", "Hospitality pest control", "Corporate pest management"],
   openGraph: {
-    title: "Our Pest Control Clients in Mumbai, Thane &amp; Pune | Eco-Friendly Pests",
+    title: "Our Pest Control Clients in Mumbai, Thane & Pune | Eco-Friendly Pests",
     description: "Trusted by top brands, hospitals, schools, and housing societies across Maharashtra for safe, low-odour pest control.",
     images: [{ url: "/og/default.jpg", width: 1200, height: 630, alt: "Our Clients - Eco Friendly Pests" }],
   }
