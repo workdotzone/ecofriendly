@@ -13,6 +13,7 @@
 import legacySlugs from "@/app/legacy-pages.json";
 import { SERVICE_CONTENT } from "@/lib/content/services";
 import type { FaqItem, ServiceContent, ServiceFact, ServiceSection, ServiceStep } from "@/lib/content/types";
+import { AREA_CONTENT } from "./area-content";
 import { EXTRA_FAMILIES } from "./families-extra";
 import { GUIDE_BY_SLUG, GUIDES, type GuideConfig } from "./guides";
 import { REGIONS, TYPE_COPY, findLocalityType, findRegion, type LocalityType, type Region } from "./regions";
@@ -783,7 +784,7 @@ function buildLocal(c: Classified): LegacyModel {
   if (sameArea.length) linkGroups.push({ heading: `Other pest control services in ${loc}`, links: sameArea.map((e) => ({ label: `${FAMILIES.get(e.family)?.label ?? "Pest Control"} in ${loc}`, href: legacyHref(e.sourcePath) })) });
   if (nearby.length) linkGroups.push({ heading: `${v.Svc} in nearby areas`, links: nearby.map((e) => ({ label: `${v.Svc} in ${e.name}`, href: legacyHref(e.sourcePath) })) });
 
-  return {
+  const model: LegacyModel = {
     kind: "local",
     sourcePath: c.sourcePath,
     metaTitle: trimTitle(occurrence ? `${h1} | Eco-Friendly Pests` : `${v.Svc} in ${loc} | Eco-Friendly Pests`),
@@ -824,6 +825,18 @@ function buildLocal(c: Classified): LegacyModel {
     servicePage: servicePageLink(family),
     schemaType: "Service",
     reviewService: { slug: family.slug, title: family.title, pest: family.pest },
+  };
+
+  // Priority areas have hand-written text that replaces the shared template.
+  const custom = c.family === "pest-control" ? AREA_CONTENT[cleanSlug(locSlug)] : undefined;
+  if (!custom) return model;
+  const { faqs: areaFaqs, ...text } = custom;
+  const asked = new Set(areaFaqs.map((f) => faqTopic(f.question)).filter(Boolean));
+  return {
+    ...model,
+    ...text,
+    localParagraphs: [...text.localParagraphs, ...coverageText(locSlug, loc)],
+    faqs: dedupe([...areaFaqs, ...faqs.filter((f) => !asked.has(faqTopic(f.question)))]).slice(0, 12),
   };
 }
 
