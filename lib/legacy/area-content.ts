@@ -1563,4 +1563,172 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Which parts of Kurla do you serve?", answer: "We cover Kurla West, including LBS Marg and the area around the station, and Kurla East, including Nehru Nagar and the area near the Kurla depot, along with Shanti Nagar, Shiv Srushti and Shiv Shakti Nagar." },
     ],
   },
+
+  worli: {
+    metaTitle: "Pest Control in Worli & Upper Worli | Free Inspection",
+    metaDescription: "Pest control in Worli, Upper Worli, Worli Sea Face and Koliwada for flats, towers, offices and restaurants. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Worli & Upper Worli",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Worli, including Worli Sea Face, Upper Worli, Worli Koliwada and the BDD Chawl area. We treat flats in towers and older buildings, offices, restaurants and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Worli changes from one street to the next. On one side of a road there may be a new residential tower, on the other an old chawl, a fishing village or an office complex built on former mill land. Pests move between all of them.",
+      "When you book, tell us the type of building, the floor and whether there are rules about entry times. Many towers and offices in Worli only allow contractors in at set hours.",
+    ],
+    localHeading: "What drives pest problems in Worli",
+    localParagraphs: [
+      "**The sea.** Worli Sea Face and Worli Koliwada face the sea on three sides. Salty, damp air softens wooden fittings and keeps walls moist, which suits **termites**, **silverfish** and cockroaches. Around the Koliwada, fish drying and landing areas also attract flies and rats.",
+      "**Towers and shared shafts.** In high-rise buildings, cockroaches and rats travel through garbage chutes, plumbing shafts and basements. A flat on the 30th floor can have the same problem as one on the 3rd, and treating one flat alone rarely solves it for good.",
+      "**Old and new side by side.** Older chawls and buildings, including those under redevelopment, have open drains and shared toilets. When an old building is demolished, rats and cockroaches often move into the buildings next to it.",
+    ],
+    signsHeading: "Spot the problem early in Worli",
+    signs: [
+      "Cockroaches coming out of the kitchen or bathroom shaft at night",
+      "Small silver insects in wardrobes, books or stored papers",
+      "Rat droppings in the basement car park or near the garbage chute",
+      "More pests than usual after a nearby building is demolished",
+    ],
+    sections: [
+      {
+        heading: "Flats in Worli’s towers and sea-facing buildings",
+        body: "In a high-rise flat, the shafts and the kitchen are the main entry points. A visit usually covers:\n\n- **Kitchen and bathroom shafts,** where [cockroach gel](/services/cockroach-control) is placed in the gaps around pipes.\n- **Wardrobes and bookshelves,** which in damp sea-facing flats are prone to [silverfish](/services/silverfish-control).\n- **Wooden doors and fitted furniture,** checked for [termites](/services/termite-control).\n\nIf the building has a society or management office, ask them to treat the chutes and basement too. The result lasts much longer.",
+      },
+      {
+        heading: "Offices, restaurants and bars in Worli",
+        body: "Worli has many offices and restaurants, from old mill land complexes to sea-facing cafés. For an office, the pantry and the cable trays are the usual problem areas. For a restaurant or bar, it’s the gap behind the range, the dry store and the back entrance.\n\nWork is planned outside business hours where possible, with gel used in food areas and [rodent control](/services/rodent-control) bait stations outside. A written report is left after each visit. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes in Koliwada, BDD Chawls and older buildings",
+        body: "In smaller homes, start with the kitchen, the drain and the bathroom. Gel is placed where cockroaches hide, so you don’t have to empty the room or leave for long.\n\nIn chawls and older buildings, pests move along shared walls, drains and toilets. The best results come when the whole floor or building is treated together. Before the monsoon, ask for a [mosquito control](/services/mosquito-control) check too.",
+      },
+    ],
+    preventionHeading: "Keeping a Worli flat or office pest-free",
+    prevention: [
+      "Seal gaps around pipes where they enter the kitchen and bathroom shafts.",
+      "Use a dehumidifier or air out wardrobes in sea-facing flats.",
+      "Ask your building to keep garbage chute doors shut and cleaned.",
+      "Tell us if a nearby building is being demolished, so we can check entry points.",
+    ],
+    costHeading: "Pest control cost in Worli",
+    cost: [
+      "The cost depends on the pest, the size of the space and the building. **Flats** are priced by size. **Offices and restaurants** depend on the area, the kitchens or pantries and how often you want visits. **Whole buildings** are quoted together, which usually works out better than treating flats one by one.",
+      "A technician inspects first and then sends one written quote. You agree to the price before any work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Cockroaches keep coming back in my Worli high-rise flat. Why?", answer: "In towers, cockroaches usually come in through the kitchen and bathroom shafts from other floors. Treating your flat and sealing the pipe gaps helps, but the lasting fix is for the society to treat the shafts and chutes too." },
+      { question: "Can you work in a Worli tower with strict entry times?", answer: "Yes. Tell us the building’s rules for contractors when you book, and the visit is scheduled inside those hours. We can also coordinate with the building management office." },
+      { question: "Which parts of Worli do you cover?", answer: "We cover Worli Sea Face, Upper Worli, Worli Koliwada, the BDD Chawl area, Shastri Nagar, Shanti Nagar and Siddharth Nagar." },
+    ],
+  },
+
+  ghatkopar: {
+    metaTitle: "Pest Control in Ghatkopar East & West | Free Inspection",
+    metaDescription: "Pest control in Ghatkopar East and West, from Pant Nagar and Rajawadi to Asalpha, for flats, societies, shops and eateries. Free inspection and written quote.",
+    h1: "Pest Control in Ghatkopar East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Ghatkopar East, including Pant Nagar, Rajawadi, Garodia Nagar and Tilak Road, and in Ghatkopar West, including Asalpha, Sainath Nagar and the area along LBS Marg. We treat flats, housing societies, shops and eateries. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Ghatkopar is really two places. The East side is mostly settled housing societies, older buildings and busy shopping streets. The West side runs up into the hills around Asalpha, with dense settlements, the metro station and the shops and malls along LBS Marg.",
+      "Tell us which side you’re on and the type of building when you book. Pests on a hillside behave differently from pests in a busy market lane.",
+    ],
+    localHeading: "What drives pest problems in Ghatkopar",
+    localParagraphs: [
+      "**Busy food streets.** Ghatkopar East is known for its food lanes, including the Khau Galli, and has many sweet shops, snack shops and restaurants. Rats and cockroaches follow food waste, and buildings close to these lanes see more of them, especially on the ground floor.",
+      "**Older housing societies.** Pant Nagar, Garodia Nagar and Rajawadi have many older societies with wooden doors, ageing pipes and shared ducts. Termites in door frames and cockroaches in bathroom ducts are common complaints.",
+      "**Hillsides in Ghatkopar West.** Around Asalpha and Sainath Nagar, homes are built on slopes. In the monsoon, rainwater runs down the hill, drains overflow, and rats look for dry shelter. Mosquitoes breed in water collected on terraces and in open drains.",
+    ],
+    signsHeading: "Spot the problem early in Ghatkopar",
+    signs: [
+      "Termite mud lines on the wall behind the main door or kitchen",
+      "Cockroaches near the bathroom drain or the society’s shared duct",
+      "Rat activity near the shop shutter or the building’s rear drain",
+      "Water collecting on the terrace or in drums after rain",
+    ],
+    sections: [
+      {
+        heading: "Flats and housing societies in Ghatkopar East",
+        body: "In older societies, start with the woodwork and the ducts. A visit usually covers:\n\n- **Door frames, wardrobes and kitchen cabinets,** checked for [termites](/services/termite-control). Treatment is injected at the points where termites enter, without spraying the whole room.\n- **Kitchen and bathroom ducts,** where [cockroach gel](/services/cockroach-control) is placed.\n- **The building’s common areas,** if the society agrees, so pests don’t come back from neighbouring flats.\n\nIf your family prefers a gentler option, ask about [herbal pest control](/herbal-pest-control) for light problems.",
+      },
+      {
+        heading: "Shops, sweet shops and eateries in Ghatkopar",
+        body: "Food businesses need regular visits rather than a one-off spray. The gap behind the counter, the store room and the back drain are where problems usually start.\n\nGel is used in food areas and [rodent control](/services/rodent-control) bait stations are placed outside, near the shutter and the drain. Visits can be scheduled after closing, with a written report left each time. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes on the hillside in Ghatkopar West",
+        body: "Homes near the hills around Asalpha face rats, mosquitoes and damp in the monsoon. Before the rains, seal gaps under doors and around pipes, and get a rodent treatment done.\n\nAfter the rains, empty water collected on terraces, in drums and in pots, and ask for a [mosquito control](/services/mosquito-control) treatment if there are open drains nearby.",
+      },
+    ],
+    preventionHeading: "Keeping a Ghatkopar home pest-free",
+    prevention: [
+      "Have wooden door frames and cabinets checked for termites once a year.",
+      "Keep sweets and snacks in sealed boxes, not in open bags.",
+      "Close bathroom and kitchen drains at night.",
+      "Ask the society to treat common areas and ducts at least twice a year.",
+    ],
+    costHeading: "Pest control cost in Ghatkopar",
+    cost: [
+      "The cost depends on the pest and the size of the place. **Flats** are priced by size. **Termite treatment** depends on how much woodwork is affected. **Shops and eateries** depend on the area and how often you want visits. **Societies** can get one quote for the whole building.",
+      "We inspect first and send one written quote, so you know the full cost before any work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Do you treat termites in older Ghatkopar flats without breaking the walls?", answer: "Yes. Termite treatment is done by drilling small holes at the points where termites enter and injecting the treatment. The holes are sealed afterwards, and there’s no need to break walls." },
+      { question: "Can you do pest control for a sweet shop or snack shop in Ghatkopar?", answer: "Yes. Gel is used near food and bait stations are placed outside. Visits can be done after closing, and a written report is left for your records." },
+      { question: "Which parts of Ghatkopar do you serve?", answer: "We cover Ghatkopar East, including Pant Nagar, Rajawadi, Garodia Nagar and Tilak Road, and Ghatkopar West, including Asalpha, Sainath Nagar and the area around the metro station." },
+    ],
+  },
+
+  santacruz: {
+    metaTitle: "Pest Control in Santacruz East & West | Free Inspection",
+    metaDescription: "Pest control in Santacruz West and Santacruz East, including Kalina and Vakola, for flats, bungalows, offices and shops. Free inspection and a written quote.",
+    h1: "Pest Control in Santacruz East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Santacruz West, including the area around Linking Road, Saraswat Colony and the lanes near Juhu, and in Santacruz East, including Kalina, Vakola and the area near the domestic airport. We treat flats, bungalows, offices and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Santacruz sits between Bandra, Juhu and the airport, and its two sides feel very different. The West has quiet lanes with older bungalows and low-rise buildings, along with busy shopping streets. The East is denser, with Kalina, Vakola and the colonies near the airport.",
+      "When you book, tell us which side of the station you’re on and the age of the building. Older homes in Santacruz West often need a woodwork check as well as a kitchen treatment.",
+    ],
+    localHeading: "What drives pest problems in Santacruz",
+    localParagraphs: [
+      "**Older homes in Santacruz West.** Many lanes have old bungalows, cottages and low-rise buildings with wooden floors, beams and furniture. Gardens and trees close to the walls make it easier for **termites** and **wood borers** to reach the woodwork, and for rats to nest nearby.",
+      "**Vakola and the nallah.** Parts of Santacruz East around Vakola sit along the Vakola nallah, and nearby lanes are known to flood in heavy rain. Water pushes rats and cockroaches into homes and shops, and leaves pools where mosquitoes breed.",
+      "**Kalina and the airport side.** Kalina has the university campus, staff colonies and many hostels and paying-guest homes. Places where people move in and out often are where **bed bugs** spread most, through luggage, mattresses and second-hand furniture.",
+    ],
+    signsHeading: "Spot the problem early in Santacruz",
+    signs: [
+      "Small holes and fine powder in wooden furniture or floors",
+      "Rats near the garden, compound wall or garage",
+      "Bites at night, or small dark spots on mattress seams",
+      "Mosquitoes indoors in the evening after rain",
+    ],
+    sections: [
+      {
+        heading: "Bungalows and older buildings in Santacruz West",
+        body: "Older homes need a careful look before treatment. The technician checks:\n\n- **Floors, beams, doors and staircases** for [termites](/services/termite-control) and [wood borers](/services/wood-borer-control).\n- **The garden, compound wall and drains** for rat burrows and entry points.\n- **The kitchen and bathrooms** for cockroaches and ants.\n\nFor antique or polished wood, the treatment is injected only where it’s needed, so the surface isn’t damaged.",
+      },
+      {
+        heading: "Homes in Vakola and Santacruz East",
+        body: "In denser parts of Santacruz East, the kitchen, bathroom and drain matter most. [Cockroach gel](/services/cockroach-control) can be applied without emptying the room or leaving home for long.\n\nBefore the monsoon, get a [rodent control](/services/rodent-control) treatment and seal gaps under doors and around pipes. After the rain, empty any standing water and ask for a [mosquito control](/services/mosquito-control) treatment if the building is close to the nallah.",
+      },
+      {
+        heading: "Hostels, PGs and rented flats in Kalina",
+        body: "Bed bugs are the most common complaint where people move in and out. A treatment covers mattresses, beds, sofas, cupboards and the cracks in walls and floors, and a second visit is usually needed to catch bugs that hatch later.\n\nIf you run a hostel or PG, regular checks between tenants are easier than treating a full outbreak. See [bed bug control](/services/bed-bugs-control). For new tenants, check the seams of any used mattress or sofa before bringing it in.",
+      },
+    ],
+    preventionHeading: "Keeping a Santacruz home pest-free",
+    prevention: [
+      "Keep plants, firewood and debris away from the walls of the house.",
+      "Have old wooden furniture checked before and after the monsoon.",
+      "Check second-hand mattresses and furniture before bringing them home.",
+      "Cover water tanks and empty pots and trays after rain.",
+    ],
+    costHeading: "Pest control cost in Santacruz",
+    cost: [
+      "The cost depends on the pest and the size of the place. **Flats** are priced by size. **Bungalows** depend on the woodwork and garden to be treated. **Bed bug treatment** depends on the number of rooms and beds. **Shops, offices, hostels and PGs** depend on the area and how often you want visits.",
+      "We inspect first and then send one written quote. The price is agreed before the work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "How do you treat bed bugs in a Kalina hostel or PG?", answer: "All beds, mattresses, furniture and cracks in the rooms are treated, and a follow-up visit is usually done to catch bugs that hatch later. Regular checks between tenants help stop new outbreaks." },
+      { question: "Can you check an old Santacruz West bungalow for termites and wood borers?", answer: "Yes. The technician checks the floors, beams, doors and furniture, then explains what’s affected. Treatment is applied only where it’s needed, so polished wood isn’t damaged." },
+      { question: "Which parts of Santacruz do you serve?", answer: "We cover Santacruz West, including Saraswat Colony and the lanes near Juhu and Linking Road, and Santacruz East, including Kalina, Vakola and the area near the domestic airport." },
+    ],
+  },
 };
