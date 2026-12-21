@@ -1731,4 +1731,172 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Which parts of Santacruz do you serve?", answer: "We cover Santacruz West, including Saraswat Colony and the lanes near Juhu and Linking Road, and Santacruz East, including Kalina, Vakola and the area near the domestic airport." },
     ],
   },
+
+  dadar: {
+    metaTitle: "Pest Control in Dadar East & West | Free Inspection",
+    metaDescription: "Pest control in Dadar East and West, from Shivaji Park to Hindmata, for old buildings, flats, shops and eateries. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Dadar East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Dadar West, including Shivaji Park and the area around the flower and vegetable markets, and in Dadar East, including Hindmata, Hindu Colony and Parsi Colony. We treat flats in old and new buildings, shops and eateries. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Dadar is one of Mumbai’s oldest and busiest neighbourhoods. Its station joins the Central and Western lines, its markets open before sunrise, and many of its residential buildings are several decades old. All of this gives pests steady food and plenty of places to hide.",
+      "When you book, tell us the age of the building, the floor and how close it is to the station or a market. In Dadar, those three details usually decide the treatment.",
+    ],
+    localHeading: "What drives pest problems in Dadar",
+    localParagraphs: [
+      "**Markets and the station.** The flower and vegetable markets near Dadar station handle large amounts of produce every day. Leftover flowers, leaves and food waste draw rats, cockroaches and flies, and buildings in the lanes nearby feel it first.",
+      "**Old buildings.** Around Shivaji Park, Hindu Colony and Parsi Colony, many buildings have wooden staircases, beams, doors and old furniture. That makes **termites**, **wood borers** and **silverfish** common, and old pipes and ducts give cockroaches easy paths between flats.",
+      "**Hindmata and the monsoon.** The Hindmata area in Dadar East is known for flooding in heavy rain. Rising water pushes rats and cockroaches out of drains and into shops and ground-floor homes, and the water left behind gives mosquitoes a place to breed.",
+    ],
+    signsHeading: "Spot the problem early in Dadar",
+    signs: [
+      "Powder or small holes in old wooden furniture and staircases",
+      "Silverfish in books, papers or clothes in a closed cupboard",
+      "Rats near the building’s rear drain or ground-floor shops",
+      "Cockroaches coming from the old bathroom pipes or shaft",
+    ],
+    sections: [
+      {
+        heading: "Flats in Dadar’s older buildings",
+        body: "Older homes need more than a quick kitchen spray. A visit usually covers:\n\n- **Wooden doors, staircases and furniture,** checked for [termites](/services/termite-control) and [wood borers](/services/wood-borer-control). Treatment is injected where it’s needed, so polished surfaces aren’t damaged.\n- **Bookshelves, cupboards and stored papers,** where [silverfish](/services/silverfish-control) hide.\n- **Kitchen and bathroom pipes,** where [cockroach gel](/services/cockroach-control) is placed.\n\nIn buildings with many old flats, the results last longer if the society treats the staircases, ducts and common areas at the same time.",
+      },
+      {
+        heading: "Shops, eateries and market stalls in Dadar",
+        body: "Around the station, one shop’s rats are soon the next shop’s problem, because the lanes, drains and back walls are shared. A monthly or fortnightly visit keeps them down far better than a spray once a year. Flower sellers and grocers should clear leaves and spoiled produce before closing, since that’s what feeds rats overnight.\n\nInside, gel goes near food and stock. Outside, [rodent control](/services/rodent-control) boxes are fixed by the shutter and the drain. Early-morning markets can be treated in the afternoon lull, and each visit is written up. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Before and after the monsoon in Dadar East",
+        body: "If you live or work in a low-lying part of Dadar East, act before the rain starts. A rodent treatment and sealing gaps under doors and around pipes keep rats out when the drains overflow.\n\nAfter the rain, clear any standing water from terraces, pots and drums, and ask for a [mosquito control](/services/mosquito-control) treatment if water collects nearby.",
+      },
+    ],
+    preventionHeading: "Keeping a Dadar home pest-free",
+    prevention: [
+      "Have old wooden furniture and staircases checked once a year.",
+      "Air out cupboards and store books and papers in dry places.",
+      "Don’t keep flowers, leaves or food waste inside overnight.",
+      "Close drain covers in bathrooms and kitchens at night.",
+    ],
+    costHeading: "Pest control cost in Dadar",
+    cost: [
+      "In Dadar, the age of the building affects the price as much as its size. A newer **flat** with only cockroaches is a short job. An old flat with **termites or wood borers** in the doors, staircase or furniture takes longer, because each affected piece is treated separately. **Shops and stalls** near the markets are usually priced per visit, on a regular schedule.",
+      "After seeing the place, the technician tells you what needs treating and why, and the written quote follows. Nothing is charged for the visit itself.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat termites in an old Dadar building without damaging the wood?", answer: "Yes. The technician finds where the termites are entering, then injects the treatment at those points. Polished or old furniture isn’t sprayed, so the surface stays undamaged." },
+      { question: "Do you do pest control for shops near Dadar station or the flower market?", answer: "Yes. Gel is used near food and goods, and bait stations are placed near the shutter and the drain. Visits can be scheduled before opening or after closing." },
+      { question: "Which parts of Dadar do you serve?", answer: "We cover Dadar West, including Shivaji Park and the area near the markets, and Dadar East, including Hindmata, Hindu Colony and Parsi Colony." },
+    ],
+  },
+
+  vikhroli: {
+    metaTitle: "Pest Control in Vikhroli East & West | Free Inspection",
+    metaDescription: "Pest control in Vikhroli East and West, including Kannamwar Nagar, Tagore Nagar and Parksite, for flats, societies and offices. Free inspection and quote.",
+    h1: "Pest Control in Vikhroli East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Vikhroli East, including Kannamwar Nagar and Tagore Nagar, and in Vikhroli West, including Parksite and Surya Nagar. We treat flats, housing societies, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Vikhroli is a mix of large housing colonies, newer towers, offices and industrial land, with mangroves along Thane Creek on the eastern side and hills on the western side. Pest problems here depend a lot on which edge of Vikhroli you live on.",
+      "When you book, tell us your colony or building, which side of the station you’re on and the floor. It helps us plan the right treatment.",
+    ],
+    localHeading: "What drives pest problems in Vikhroli",
+    localParagraphs: [
+      "**Large colonies.** Kannamwar Nagar and Tagore Nagar in Vikhroli East are large colonies with many older buildings. Shared ducts, drains, staircases and garbage points let cockroaches and rats move between flats and buildings.",
+      "**Mangroves and the creek.** The eastern edge of Vikhroli lies close to the mangroves along Thane Creek. Damp ground and standing water mean more mosquitoes, especially after the monsoon, and rats come in from open land.",
+      "**Hillside homes in Vikhroli West.** Around Parksite and Surya Nagar, homes are built on and near the hills. In heavy rain, water runs down the slopes and drains overflow, so rats look for shelter in homes, and damp walls attract cockroaches and termites.",
+    ],
+    signsHeading: "Spot the problem early in Vikhroli",
+    signs: [
+      "Cockroaches coming from shared ducts or the building’s garbage area",
+      "Mosquitoes inside the flat in the evening, especially after rain",
+      "Rat droppings near the compound wall, parking or meter room",
+      "Termite mud lines on ground-floor walls or door frames",
+    ],
+    sections: [
+      {
+        heading: "Flats and societies in Kannamwar Nagar and Tagore Nagar",
+        body: "Colony buildings here were built to a common plan, so the same weak spots repeat in every block: the duct behind the toilet, the gap under the kitchen platform and the stairwell where garbage waits for collection. Those are treated first, with [cockroach gel](/services/cockroach-control) that leaves no smell in small kitchens.\n\nFor lasting results, ask your society to treat common areas, ducts and garbage points together with the flats. A society can get one quote for the whole building. See [general pest control](/services/general-pest-control).",
+      },
+      {
+        heading: "Homes near the creek and the hills",
+        body: "Homes near the mangroves or on the hillside face more mosquitoes and rats, especially in the monsoon. A visit usually covers:\n\n- **Terraces, tanks and drains,** for [mosquito control](/services/mosquito-control).\n- **The compound, parking and ground-floor entry points,** for [rodent control](/services/rodent-control).\n- **Damp walls and wooden frames,** checked for [termites](/services/termite-control).\n\nThe best time to act is just before the rain starts, and a follow-up check after the monsoon helps.",
+      },
+      {
+        heading: "Offices and shops in Vikhroli",
+        body: "Offices and business parks in Vikhroli usually need regular pantry treatment and rodent checks in basements and cable areas. Work can be planned outside office hours with the facility team, and a written report is left after each visit.\n\nShops and eateries along the main roads need gel in food areas and bait stations near the back entrance. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Vikhroli home pest-free",
+    prevention: [
+      "Ask your society to clean garbage points and ducts regularly.",
+      "Cover water tanks and empty pots, trays and drums after rain.",
+      "Seal gaps under the main door and around pipes before the monsoon.",
+      "Keep plants and debris away from ground-floor walls.",
+    ],
+    costHeading: "Pest control cost in Vikhroli",
+    cost: [
+      "For a single **flat** in Kannamwar Nagar or Parksite, the price mainly follows the number of rooms and the pest. A **colony building or society** treated as one job, flats plus staircases, ducts and the garbage point, is usually cheaper per flat. **Offices** in the business parks are priced on floor area and the number of visits a year.",
+      "The technician walks through the flat or building first, and the written price follows that visit. If the society wants it, the quote can be split per flat.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can my whole society in Kannamwar Nagar get pest control together?", answer: "Yes. A society can get one quote for all flats and common areas. Treating everything at the same time gives better results than flats being done one by one." },
+      { question: "There are many mosquitoes near my building in Vikhroli East. What can be done?", answer: "Start by removing standing water from tanks, pots and the terrace. A mosquito treatment around the building, especially after the monsoon, reduces the numbers. Buildings near the mangroves may need it more often." },
+      { question: "Which parts of Vikhroli do you serve?", answer: "We cover Vikhroli East, including Kannamwar Nagar and Tagore Nagar, and Vikhroli West, including Parksite and Surya Nagar." },
+    ],
+  },
+
+  bhandup: {
+    metaTitle: "Pest Control in Bhandup East & West | Free Inspection",
+    metaDescription: "Pest control in Bhandup East and West, including Sonapur and the hillside areas, for flats, towers, societies and shops. Free inspection and a written quote.",
+    h1: "Pest Control in Bhandup East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Bhandup West, including Sonapur, Subhash Nagar, Shivaji Nagar and the newer towers along LBS Marg, and in Bhandup East, near the creek. We treat flats, housing societies, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Bhandup sits between green hills on the west and the mangroves of Thane Creek on the east. In between are busy markets, older buildings, hillside homes and newer residential towers along LBS Marg.",
+      "When you book, tell us whether you’re in a tower, an older building or a hillside home, and which side of the station you’re on. Each needs a different plan.",
+    ],
+    localHeading: "What drives pest problems in Bhandup",
+    localParagraphs: [
+      "**Hills on the western side.** Bhandup West runs up towards forested hills. Homes on and near the slopes face rats, damp and termites, and heavy rain sends water and pests down into the lower lanes.",
+      "**The creek on the eastern side.** Bhandup East is close to the mangroves and wetlands along Thane Creek. Standing water and damp ground mean more mosquitoes, especially in and after the monsoon.",
+      "**Towers and markets.** Newer towers along LBS Marg have shared shafts, basements and garbage chutes that cockroaches and rats use to move between floors. Near the station and the markets, shops and food stalls attract rats and cockroaches to the buildings next to them.",
+    ],
+    signsHeading: "Spot the problem early in Bhandup",
+    signs: [
+      "Cockroaches coming from the bathroom shaft in a high-rise flat",
+      "Rats in the basement parking or near the garbage room",
+      "Mosquitoes indoors after rain, especially near the creek",
+      "Damp, mud-lined walls in hillside or ground-floor homes",
+    ],
+    sections: [
+      {
+        heading: "Flats in Bhandup’s towers along LBS Marg",
+        body: "In towers, cockroaches and rats often come from other floors through shafts and chutes. A visit usually covers:\n\n- **Kitchen and bathroom shafts,** with [cockroach gel](/services/cockroach-control) in the gaps around pipes.\n- **The balcony and drains,** for ants and small flies.\n- **Wooden doors and wardrobes,** checked for [termites](/services/termite-control).\n\nFor lasting results, ask the society to treat the basement, garbage chutes and shafts too.",
+      },
+      {
+        heading: "Hillside homes and older buildings in Bhandup West",
+        body: "Homes near the hills need rodent and termite protection before the monsoon. Seal gaps under doors and around pipes, and keep the area around the house free of debris.\n\nA [rodent control](/services/rodent-control) treatment outside the home, with bait stations along the walls, stops rats before they get in. Damp walls and wooden frames should be checked for termites at the same time.",
+      },
+      {
+        heading: "Homes near the creek in Bhandup East",
+        body: "Mosquitoes are the main concern near the creek and wetlands. Remove standing water from tanks, pots, trays and the terrace, and ask for a [mosquito control](/services/mosquito-control) treatment around the building after the rain.\n\nFor shops and eateries in Bhandup, regular visits with gel near food and bait stations near the back entrance work better than a one-off spray. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Bhandup home pest-free",
+    prevention: [
+      "Seal gaps around pipes in kitchen and bathroom shafts.",
+      "Keep the garbage chute door shut and the garbage room clean.",
+      "Clear debris and plants away from walls in hillside homes.",
+      "Empty standing water every few days after the monsoon.",
+    ],
+    costHeading: "Pest control cost in Bhandup",
+    cost: [
+      "A **tower flat** is priced on rooms and pest, but treating the shafts with the whole society makes each flat’s share smaller and the result last longer. **Hillside homes** may need outdoor rodent work as well as indoor treatment, which adds to the visit. **Shops near the station** are best on a monthly plan.",
+      "You get the price in writing once the place has been seen, and the work is done only after you say yes.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why do cockroaches keep coming back in my Bhandup tower flat?", answer: "Along LBS Marg, most new towers share one plumbing shaft per stack of flats, so cockroaches climb between floors behind the walls. Sealing the pipe openings in your kitchen and bathroom and treating the whole stack at once works far better than treating one flat again and again." },
+      { question: "Rats come into my hillside home in Bhandup West during the monsoon. What can I do?", answer: "Get a rodent treatment done before the rain, seal gaps under doors and around pipes, and keep debris away from the walls. Bait stations outside the house stop rats before they get in." },
+      { question: "Which parts of Bhandup do you serve?", answer: "We cover Bhandup West, including Sonapur, Subhash Nagar, Shivaji Nagar, Sadan Wadi and the towers along LBS Marg, and Bhandup East, near the creek." },
+    ],
+  },
 };
