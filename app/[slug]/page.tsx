@@ -105,6 +105,7 @@ export default async function LegacyPage({ params }: Props) {
       breadcrumb: { "@id": `${url}#breadcrumb` },
       primaryImageOfPage: { "@type": "ImageObject", url: absoluteUrl(model.image) },
       speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "#quick-answer", ".faq-answer"] },
+      ...(model.dateModified ? { dateModified: model.dateModified } : {}),
     },
     {
       "@type": "BreadcrumbList",
@@ -174,6 +175,14 @@ export default async function LegacyPage({ params }: Props) {
             </p>
             <h1 className="text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">{model.h1}</h1>
             <p id="quick-answer" className="mt-5 max-w-2xl text-base leading-relaxed text-green-50 sm:text-lg">{model.quickAnswer}</p>
+            {model.dateModified && (
+              <p className="mt-3 text-sm text-green-100">
+                Last updated{" "}
+                <time dateTime={model.dateModified}>
+                  {new Date(`${model.dateModified}T00:00:00+05:30`).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })}
+                </time>
+              </p>
+            )}
             {reviewData.stats.count > 0 && (
               <a href="#reviews" className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-sm ring-1 ring-white/20 hover:bg-white/15">
                 <Stars rating={reviewData.stats.average} size={15} />
