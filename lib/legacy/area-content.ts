@@ -31,6 +31,398 @@ export type AreaContent = {
 export const AREA_CONTENT_UPDATED = "2026-12-19";
 
 export const AREA_CONTENT: Record<string, AreaContent> = {
+  govandi: {
+    metaTitle: "Pest Control in Govandi & Mankhurd | Free Inspection",
+    metaDescription: "Pest control in Govandi and Mankhurd for homes, buildings, shops and godowns. Rat, fly, cockroach and mosquito treatment with a fixed written quote.",
+    h1: "Pest Control in Govandi & Mankhurd",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Govandi and Mankhurd, including Shivaji Nagar, Baiganwadi, the area near the station and the lanes along the Sion–Panvel highway. We treat homes, buildings, shops and godowns. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Govandi and Mankhurd sit on the eastern edge of Mumbai, close to the creek, the Deonar dumping ground and the highway towards Navi Mumbai. Homes here are closely packed, and many families share walls, drains and toilets.",
+      "Rats, flies and mosquitoes are the main concerns here. When you book, tell us your lane or building, the floor and how close you are to the dumping ground or the creek.",
+    ],
+    localHeading: "What drives pest problems in Govandi and Mankhurd",
+    localParagraphs: [
+      "**The dumping ground.** The Deonar dumping ground is one of the oldest and largest in the city. Waste on that scale supports huge numbers of rats and flies, and homes on its edges see both coming in, especially in hot weather and the monsoon.",
+      "**The creek and open drains.** Mankhurd lies close to the creek and the mangroves, and many lanes have open drains. Standing water breeds mosquitoes for much of the year.",
+      "**Closely packed homes.** Where homes share walls, roofs and drains, cockroaches, rats and bed bugs move from one to the next. One home treated alone helps for a while, but results last longer when neighbours act together.",
+    ],
+    signsHeading: "Spot the problem early in Govandi",
+    signs: [
+      "Rat holes along the base of walls or near drains",
+      "Flies indoors, especially near food and water",
+      "Mosquito bites in the evening and at night",
+      "Rats running along the lane or the roof edge at night",
+    ],
+    sections: [
+      {
+        heading: "Homes near the dumping ground",
+        body: "Rats and flies are the first priority. [Rodent control](/services/rodent-control) bait boxes are fixed outside the home, rat holes and gaps under doors are sealed, and food is kept in closed containers. [Fly control](/services/fly-control) near drains and entry points reduces the numbers indoors.\n\nAsk neighbours in the same lane to treat at the same time. Rats move along a whole row of homes, not one house.",
+      },
+      {
+        heading: "Mosquitoes near the creek and drains",
+        body: "Cover water drums and change stored water every few days, since that’s where most mosquitoes breed indoors. Use nets or mesh on windows, and ask for a [mosquito control](/services/mosquito-control) treatment around the building, especially after the rains.",
+      },
+      {
+        heading: "Buildings, shops and godowns",
+        body: "In buildings, [cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks without emptying the home, and common areas are treated with the flats. Shops and godowns along the highway need bait boxes along walls, stock on pallets and regular visits. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Govandi home pest-free",
+    prevention: [
+      "Cover water drums and change stored water every few days.",
+      "Keep food in closed steel or plastic containers.",
+      "Seal rat holes and gaps under doors with cement or mesh.",
+      "Treat homes in the same lane together.",
+    ],
+    costHeading: "Pest control cost in Govandi and Mankhurd",
+    cost: [
+      "**Homes and rooms** are priced on size and pests, and a whole lane or building done together costs less per home. **Shops and godowns** depend on area and stock, usually on a monthly plan.",
+      "You are told the price in writing after the visit. If neighbours join in, it can be split per home.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "We live near the Deonar dumping ground and rats keep coming in. What helps most?", answer: "Bait boxes outside the home, sealed rat holes and gaps, and food in closed containers. It works far better when neighbouring homes are treated at the same time." },
+      { question: "How can I reduce mosquitoes at home in Mankhurd?", answer: "Cover and regularly change stored water, use nets or window mesh, and get a mosquito treatment around the building after the rains." },
+      { question: "Which parts of Govandi and Mankhurd do you serve?", answer: "We cover Govandi, including Shivaji Nagar and Baiganwadi, and Mankhurd, including the area near the station and along the Sion–Panvel highway." },
+    ],
+  },
+
+  kanjurmarg: {
+    metaTitle: "Pest Control in Kanjurmarg East & West | Free Inspection",
+    metaDescription: "Pest control in Kanjurmarg East and West for towers, housing societies, offices and shops near LBS Marg and the creek. Free inspection and written quote.",
+    h1: "Pest Control in Kanjurmarg East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Kanjurmarg West, including the towers and societies along LBS Marg, and in Kanjurmarg East, including the area near the station, the offices and the creek side. We treat flats, housing societies, offices and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kanjurmarg sits between Vikhroli and Bhandup. Its western side has newer towers and housing societies along LBS Marg, while the eastern side has offices, industrial land, the landfill site and the mangroves along the creek.",
+      "Many residents here work long office hours, so flats stay shut most of the day. Mention the times you’re home when you book, and whether the building is west of the station near LBS Marg or east towards the highway.",
+    ],
+    localHeading: "What drives pest problems in Kanjurmarg",
+    localParagraphs: [
+      "**The landfill and the creek.** Kanjurmarg East has a large landfill site near the creek and mangroves. Waste and wetland together support rats, flies and mosquitoes, which reach homes and offices on that side.",
+      "**Towers along LBS Marg.** Newer high-rise societies have shafts, garbage chutes and basement car parks that cockroaches and rats use to move between floors.",
+      "**Offices and industrial units.** Offices and units on the eastern side need pantry treatment and rodent control in basements, cable trays and storage areas.",
+    ],
+    signsHeading: "Spot the problem early in Kanjurmarg",
+    signs: [
+      "More flies than usual on the east side in hot weather",
+      "Whining mosquitoes in bedrooms facing the mangroves",
+      "Cockroaches in the kitchen or bathroom shaft",
+      "Rats in the basement parking or office storage",
+    ],
+    sections: [
+      {
+        heading: "Towers and societies in Kanjurmarg West",
+        body: "Seal pipe gaps in your kitchen and bathroom, and ask the society to treat shafts, garbage chutes and basements together. [Cockroach gel](/services/cockroach-control) is placed in the gaps in your flat without spraying the whole home.",
+      },
+      {
+        heading: "Homes and offices on the east side",
+        body: "Buildings near the landfill and creek need [fly control](/services/fly-control), [mosquito control](/services/mosquito-control) and [rodent control](/services/rodent-control) together. Keep windows closed or meshed, empty standing water and keep bins sealed.\n\nOffices are treated after hours with the facility team, with a written report each visit. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Shops, tiffin services and eateries near the station",
+        body: "Tiffin services and small eateries near the station cook early in the morning for office-goers, so they are treated in the afternoon once the dabbas have gone out. Gel goes near food, bait boxes outside, and clearing waste before closing makes each treatment last longer.",
+      },
+    ],
+    preventionHeading: "Keeping a Kanjurmarg home pest-free",
+    prevention: [
+      "Fit fine mesh on windows on the creek side.",
+      "Keep garbage chute doors shut and garbage rooms clean.",
+      "Run kitchen drains with hot water after a week away, when cockroaches settle in dry traps.",
+      "Empty standing water from balconies every few days.",
+    ],
+    costHeading: "Pest control cost in Kanjurmarg",
+    cost: [
+      "In a **west-side tower**, your share of a society-wide treatment is often less than a one-off visit for a single flat. **East-side offices** near the landfill usually need fly and rodent work as well as pantry gel, so their plans include more visits in hot months. **Tiffin kitchens and shops** are best on a monthly plan.",
+      "The price is confirmed in writing once the technician has seen the place. You only pay for what you agreed to.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why are there so many flies and mosquitoes in Kanjurmarg East?", answer: "The landfill site and the creek nearby support large numbers of both. Window mesh, sealed bins, removing standing water and regular fly and mosquito treatment reduce them." },
+      { question: "Cockroaches come into my Kanjurmarg tower flat from other floors. What can I do?", answer: "Seal pipe gaps in your kitchen and bathroom, and ask your society to treat the shafts and chutes. Treating the whole building is what stops it for good." },
+      { question: "Which parts of Kanjurmarg do you serve?", answer: "We cover Kanjurmarg West, including the towers along LBS Marg, and Kanjurmarg East, including the station area, offices and the creek side." },
+    ],
+  },
+
+  vidyavihar: {
+    metaTitle: "Pest Control in Vidyavihar East & West | Free Inspection",
+    metaDescription: "Pest control in Vidyavihar East and West for flats, townships, student hostels near the campus, shops and offices. Free inspection and a written quote.",
+    h1: "Pest Control in Vidyavihar East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Vidyavihar East, including the area around the college campus and student housing, and in Vidyavihar West, including the townships and towers near LBS Marg. We treat flats, hostels, PGs, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Vidyavihar is named after its large education campus, which brings thousands of students to the area every day. Around it are student hostels and rented rooms, while the western side has large residential townships and towers that replaced old industrial land.",
+      "The station sits between Ghatkopar and Kurla, so many people here commute through it daily. Let us know if it’s a family flat, a hostel or PG, or an office, and whether the building is on the campus side.",
+    ],
+    localHeading: "What drives pest problems in Vidyavihar",
+    localParagraphs: [
+      "**Students and hostels.** Hostels, PGs and rented flats near the campus see tenants change every year. Bags, mattresses and second-hand furniture moving between rooms are how **bed bugs** spread.",
+      "**Canteens and food stalls.** College canteens and the snack stalls serving students produce food waste through the day, attracting cockroaches and rats to nearby buildings.",
+      "**Townships on former industrial land.** Large towers in Vidyavihar West share basements, shafts and garbage areas. Pests travel through them from floor to floor.",
+    ],
+    signsHeading: "Spot the problem early in Vidyavihar",
+    signs: [
+      "Red, itchy bites in a row after the first week in a new PG",
+      "Small dark spots on mattress seams or bed frames",
+      "Cockroaches in the kitchen or bathroom shaft",
+      "Rats near canteens or garbage areas",
+    ],
+    sections: [
+      {
+        heading: "Hostels, PGs and rented rooms near the campus",
+        body: "Exam weeks are a bad time to discover bed bugs, and the start of term is when most new ones arrive in luggage. A [bed bug](/services/bed-bugs-control) treatment here covers the bed frame, the mattress, the study table drawers and the cracks in the wall, with a repeat visit roughly a fortnight later. Owners can plan treatments during vacations, when rooms are empty. Students should check mattress seams before unpacking.",
+      },
+      {
+        heading: "Flats in Vidyavihar West’s townships",
+        body: "Townships here often have several towers sharing one basement, so rats can cross from building to building under the podium. The society’s plan should cover the whole basement, not one tower’s share of it. [Cockroach gel](/services/cockroach-control) is used in your flat, and [rodent control](/services/rodent-control) covers the basement and compound.",
+      },
+      {
+        heading: "Canteens, shops and offices",
+        body: "Canteens are treated after hours or during vacations, with gel near food and bait boxes outside. Offices are treated after working hours. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Vidyavihar home or hostel pest-free",
+    prevention: [
+      "Buy a mattress cover for a used PG mattress before sleeping on it.",
+      "Keep bags off beds and floors in hostel rooms.",
+      "Ask the township management to include the shared podium basement in pest plans.",
+      "Don’t store snacks in hostel cupboards next to clothes.",
+    ],
+    costHeading: "Pest control cost in Vidyavihar",
+    cost: [
+      "**Hostels and PGs** are priced by rooms and beds. **Flats** depend on rooms and pests. **Societies** can get one quote for common areas. **Canteens and offices** usually go on a regular plan.",
+      "You receive a written quote after the inspection. Work starts once you agree.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "When is the best time to treat a Vidyavihar hostel for bed bugs?", answer: "During vacations, when rooms are empty, so every bed and cupboard can be treated fully. A second visit about two weeks later catches bugs that hatch afterwards." },
+      { question: "Can you treat a college canteen in Vidyavihar?", answer: "Yes. Treatment is done after hours or during vacations, with gel near food and bait boxes outside." },
+      { question: "Which parts of Vidyavihar do you serve?", answer: "We cover Vidyavihar East, including the area around the campus, and Vidyavihar West, including the townships and towers near LBS Marg." },
+    ],
+  },
+
+  ambernath: {
+    metaTitle: "Pest Control in Ambernath East & West | Free Inspection",
+    metaDescription: "Pest control in Ambernath East and West for flats, societies, bungalows, factories in MIDC and shops. Termite, rat and cockroach treatment. Free quote.",
+    h1: "Pest Control in Ambernath East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Ambernath East, including the MIDC area and Shivaji Nagar, and in Ambernath West, including the areas near the station and the new townships. We treat flats, housing societies, bungalows, factories and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Ambernath is known for its ancient Shiva temple, its industrial estates and a fast-growing number of new housing townships. Hills and open land surround much of it, and the Waldhuni river runs through the town.",
+      "When you book, tell us whether it’s a flat, a bungalow or a factory, and how close it is to open land or the river.",
+    ],
+    localHeading: "What drives pest problems in Ambernath",
+    localParagraphs: [
+      "**New townships on open land.** Many new societies are built on land that was open ground or farmland. **Termites** already in the soil reach new buildings quickly, and rats move in from surrounding fields.",
+      "**Industrial estates and old quarters.** Factories and warehouses in the MIDC areas store raw materials, packaging and goods that attract rats and insects, and canteens and workers’ housing add food waste. Older staff quarters and colonies, built decades ago, have wooden frames that termites reach easily.",
+      "**The river and the monsoon.** Low-lying areas near the Waldhuni river can flood in heavy rain, pushing rats into homes and leaving water where mosquitoes breed.",
+    ],
+    signsHeading: "Spot the problem early in Ambernath",
+    signs: [
+      "Termite mud lines on walls or door frames in a new flat",
+      "Rats in the compound or parking near open land",
+      "Gnawed packaging or droppings in a factory store",
+      "Mosquitoes indoors after rain near the river",
+    ],
+    sections: [
+      {
+        heading: "New flats and townships",
+        body: "Termites are a common problem in new buildings on former open land. [Termite](/services/termite-control) treatment is injected at entry points, and wooden doors, wardrobes and kitchen cabinets are checked. [Rodent control](/services/rodent-control) boxes in the compound stop rats coming in from the fields.",
+      },
+      {
+        heading: "Factories, warehouses and canteens in MIDC",
+        body: "Factories need a regular plan: bait boxes along walls and near loading bays, stock on pallets away from walls, and canteen treatment after shifts. A written report is left each visit for audits. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes near the river",
+        body: "Lanes close to the Waldhuni can see water rise quickly. Raise stored goods, close drain openings at night, and book a [mosquito control](/services/mosquito-control) visit once the water recedes.\n\nNear the old Shiva temple, flower and puja stalls and the crowds at Mahashivratri leave plenty of waste behind. Homes and shops in those lanes benefit from a rodent check after the fair.",
+      },
+    ],
+    preventionHeading: "Keeping an Ambernath home pest-free",
+    prevention: [
+      "Check new wooden furniture and cabinets for termite signs in the first year.",
+      "Keep the compound free of debris and long grass.",
+      "Seal gaps around pipes before the monsoon.",
+      "Keep factory stock on pallets, away from walls.",
+    ],
+    costHeading: "Pest control cost in Ambernath",
+    cost: [
+      "**Flats** are priced on rooms and pests, and **termite treatment** on how much woodwork is affected. **Societies** can get one quote for all flats. **Factories and warehouses** are priced on area and visits, usually as a yearly plan.",
+      "After the inspection, you get a written quote. Work begins only after you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why does my new flat in Ambernath have termites?", answer: "Many new buildings stand on former open land where termites already live in the soil. Treatment is injected at entry points, and woodwork is checked and treated where needed." },
+      { question: "Do you provide pest control for factories in Ambernath MIDC?", answer: "Yes. Factories get a regular plan with bait boxes, canteen treatment and a written report after each visit." },
+      { question: "Which parts of Ambernath do you serve?", answer: "We cover Ambernath East, including the MIDC areas and Shivaji Nagar, and Ambernath West, including the station area and new townships." },
+    ],
+  },
+
+  bhiwandi: {
+    metaTitle: "Pest Control in Bhiwandi | Warehouses, Factories & Homes",
+    metaDescription: "Pest control in Bhiwandi for warehouses, logistics parks, powerloom units and homes. Rodent and stored-product pest control with a written quote.",
+    h1: "Pest Control in Bhiwandi",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Bhiwandi for warehouses, logistics parks, powerloom and textile units, shops and homes, including the Saravali area. Rodent control and protection of stored goods are our main focus here. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Bhiwandi is one of India’s biggest warehousing and logistics hubs, and it has long been a major centre for powerloom textile production. Huge warehouses, looms and workers’ housing stand side by side.",
+      "For most businesses here, pest control is about protecting stock. When you book, tell us what’s stored, the size of the space and whether you need reports for clients or audits.",
+    ],
+    localHeading: "What drives pest problems in Bhiwandi",
+    localParagraphs: [
+      "**Warehouses full of goods.** Warehouses store food, consumer goods, packaging and cartons. Rats chew through packaging and wiring, and **stored-product insects** such as beetles and moths can spread through food stock.",
+      "**Powerloom and textile units.** Yarn, cloth and cotton waste give rats nesting material, and the warmth of running machines attracts cockroaches.",
+      "**Dense workers’ housing.** Workers often live in closely packed rooms near the units, where cockroaches, bed bugs and rats move easily between homes.",
+    ],
+    signsHeading: "Spot the problem early in Bhiwandi",
+    signs: [
+      "Gnawed cartons, sacks or wiring in a warehouse",
+      "Small beetles or moths in stored food goods",
+      "Rat nests in yarn, cloth or cotton waste",
+      "Bites at night in workers’ rooms",
+    ],
+    sections: [
+      {
+        heading: "Warehouses and logistics parks",
+        body: "A warehouse plan usually includes:\n\n- **Bait boxes around the outside wall and near every loading bay,** marked on a site map for audits.\n- **Stock on pallets, away from walls,** with gaps for inspection.\n- **Regular checks of food stock** for beetles and moths, using only products suitable for food storage.\n- **Written reports after each visit,** which many clients and auditors ask for.\n\nSee [rodent control](/services/rodent-control) and [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Powerloom and textile units",
+        body: "Clear cotton waste and yarn scraps regularly, and keep finished cloth off the floor. Bait boxes go along walls and near doors, and [cockroach gel](/services/cockroach-control) is placed near machines instead of spraying fabric.",
+      },
+      {
+        heading: "Homes and workers’ rooms",
+        body: "In shared rooms, [bed bug](/services/bed-bugs-control) treatment covers beds, bedding and cracks, with a follow-up visit. Treating neighbouring rooms together gives the best results.",
+      },
+    ],
+    preventionHeading: "Keeping a Bhiwandi warehouse or unit pest-free",
+    prevention: [
+      "Keep loading bay doors closed when not in use.",
+      "Stack goods on pallets with space along the walls.",
+      "Rotate food stock so old goods don’t sit for months.",
+      "Clear cotton waste and scraps at the end of each shift.",
+    ],
+    costHeading: "Pest control cost in Bhiwandi",
+    cost: [
+      "**Warehouses** are priced on floor area, the number of loading bays and how often you want visits, usually as an annual contract. **Textile units** depend on size and stock. **Homes and rooms** are priced on size and pests.",
+      "After a site inspection, you receive a written proposal with the number of visits and reports. Nothing starts until you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Do you provide pest control reports for Bhiwandi warehouses?", answer: "Yes. Each visit is recorded in a written report, and bait points are marked on a site map. Many clients and auditors ask for both." },
+      { question: "How do you protect stored food goods from insects?", answer: "Stock is checked regularly for beetles and moths, kept on pallets away from walls and rotated. Only products suitable for food storage areas are used near it." },
+      { question: "Which parts of Bhiwandi do you serve?", answer: "We cover Bhiwandi, including the warehousing and logistics areas, the textile units and Saravali." },
+    ],
+  },
+
+  kalwa: {
+    metaTitle: "Pest Control in Kalwa | Free Inspection",
+    metaDescription: "Pest control in Kalwa for flats, housing societies, hillside homes, shops and clinics near the hospital. Rat, cockroach and mosquito treatment. Free quote.",
+    h1: "Pest Control in Kalwa",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Kalwa, including Kharegaon, the area near the station and Kalwa hospital, the hillside towards Parsik, and Sanghavi Valley. We treat flats, housing societies, homes, shops and clinics. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kalwa sits just across the creek from Thane, between the water and the Parsik hills. It has busy markets near the station, older buildings, newer housing societies and dense settlements on the hillside.",
+      "When you book, tell us whether you’re near the creek, the station or the hill, and the type of building.",
+    ],
+    localHeading: "What drives pest problems in Kalwa",
+    localParagraphs: [
+      "**The creek and mangroves.** Kalwa’s creek side has mangroves and wetland. Standing water breeds mosquitoes, and rats live along the banks.",
+      "**The Parsik hillside.** Homes built on the slopes face water running downhill in the monsoon, overflowing drains and damp walls. Rats look for dry shelter in homes, and termites thrive in damp wood.",
+      "**Markets and older buildings.** The station area and markets bring food waste, and older buildings have shared ducts and drains that cockroaches use to move between homes.",
+    ],
+    signsHeading: "Spot the problem early in Kalwa",
+    signs: [
+      "Mosquito bites at night in flats looking over the Thane creek",
+      "Rats in homes on the hillside during heavy rain",
+      "Rat droppings in the stairwell or meter room after heavy rain",
+      "Damp walls with termite mud lines",
+    ],
+    sections: [
+      {
+        heading: "Homes near the creek",
+        body: "Flats facing the creek get mosquitoes from the mangroves through much of the year, not only in the monsoon. Window mesh is the single most useful step, followed by a [mosquito control](/services/mosquito-control) treatment around the building after the rains. On lower floors, [rodent control](/services/rodent-control) boxes outside stop rats from the creek bank.",
+      },
+      {
+        heading: "Homes on the Parsik hillside",
+        body: "Before the rains, seal gaps under doors and around pipes, and keep debris away from walls. A rodent treatment outside the home stops rats seeking shelter, and [termite](/services/termite-control) checks of damp walls and frames help catch problems early.",
+      },
+      {
+        heading: "Flats, shops and clinics",
+        body: "Kalwa’s hospital serves a large part of the region, and families of patients often stay nearby. Clinics, chemists and lodges near it are treated outside working hours, with gel and bait in place of spray. In flats, [cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks, and the busy market lanes near the station need regular visits for shops. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Kalwa home pest-free",
+    prevention: [
+      "Fit window mesh if you live near the creek.",
+      "Keep debris away from walls on the hillside.",
+      "Seal gaps under doors before the monsoon.",
+      "Cover stored water and change it every few days.",
+    ],
+    costHeading: "Pest control cost in Kalwa",
+    cost: [
+      "For a **flat near the station**, the price follows rooms and pests. **Hillside homes** may need outdoor rodent work as well. **Societies** often treat flats and common areas together, and **clinics** near the hospital usually choose a monthly visit.",
+      "A written quote follows the inspection. Work starts after your approval.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Rats come into my home on the Kalwa hillside in the monsoon. What can I do?", answer: "Seal gaps under doors and around pipes before the rain, keep debris away from walls, and get a rodent treatment with bait boxes outside the home." },
+      { question: "Do you provide pest control for housing societies in Kalwa?", answer: "Yes. A society can book a whole-building treatment, covering flats, shafts and the garbage area on one day, with the cost shared per flat." },
+      { question: "Which parts of Kalwa do you serve?", answer: "We cover Kalwa, including Kharegaon, the area near the station and hospital, the Parsik hillside and Sanghavi Valley." },
+    ],
+  },
+
+  ulhasnagar: {
+    metaTitle: "Pest Control in Ulhasnagar | Free Inspection",
+    metaDescription: "Pest control in Ulhasnagar for homes, shops, garment units, furniture markets and godowns. Rat, cockroach, termite and bed bug treatment. Free quote.",
+    h1: "Pest Control in Ulhasnagar",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Ulhasnagar, including Shahad, Vithalwadi, Shanti Nagar and Santosh Colony. We treat homes, shops, garment units, furniture stores and godowns. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Ulhasnagar grew from a settlement for families who arrived after Partition, and today it is a busy trading town. It is known for its garment and jeans units, wholesale markets and furniture shops, with homes, shops and workshops packed closely together.",
+      "When you book, tell us whether it’s a home, a shop, a garment unit or a godown, and what’s stored there.",
+    ],
+    localHeading: "What drives pest problems in Ulhasnagar",
+    localParagraphs: [
+      "**Garment and fabric units.** Cloth, thread and cutting waste give rats nesting material, and cardboard packaging attracts cockroaches. Stock damage is the biggest worry.",
+      "**Furniture markets.** Ulhasnagar’s furniture shops sell new and used pieces. **Wood borers** and **termites** can travel in furniture, and used beds and sofas can carry **bed bugs**.",
+      "**Closely packed buildings.** Many homes and shops share walls, drains and lanes. Low-lying areas near the Waldhuni river can flood in the monsoon, pushing rats into ground-floor rooms.",
+    ],
+    signsHeading: "Spot the problem early in Ulhasnagar",
+    signs: [
+      "Gnawed cloth, thread or cartons in a garment unit",
+      "Fine powder under a newly bought sofa or bed",
+      "Rats in ground-floor rooms after heavy rain",
+      "Cockroaches in cartons of finished garments",
+    ],
+    sections: [
+      {
+        heading: "Garment units and fabric shops",
+        body: "Bait boxes go along walls and near doors, cutting waste is cleared daily, and fabric stock is kept on racks off the floor. [Cockroach gel](/services/cockroach-control) is used near machines instead of spraying fabric. See [rodent control](/services/rodent-control) and [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Furniture shops and used furniture",
+        body: "Furniture stock should be checked for wood borer holes and dust before display. [Wood borer](/services/wood-borer-control) and [termite](/services/termite-control) treatment is injected into affected pieces. For used beds and sofas, check seams and joints for [bed bugs](/services/bed-bugs-control) before they come home.",
+      },
+      {
+        heading: "Homes in Shahad, Vithalwadi and nearby",
+        body: "The town is laid out in numbered camps, and many of the oldest homes in the original camps still have old roofs and timber. These are checked for termites as well as cockroaches. In homes, the kitchen, bathroom and drains are treated with gel. Before the monsoon, seal gaps under doors and get a rodent treatment if you’re in a low-lying lane. Neighbours treating together gives better results.",
+      },
+    ],
+    preventionHeading: "Keeping an Ulhasnagar home or unit pest-free",
+    prevention: [
+      "Clear cloth cuttings and thread waste every day.",
+      "Keep fabric and cartons on racks off the floor.",
+      "Check furniture for holes and dust before buying.",
+      "Raise ground-floor stock before the monsoon.",
+    ],
+    costHeading: "Pest control cost in Ulhasnagar",
+    cost: [
+      "**Garment units and godowns** are priced on area and stock, usually on a monthly plan. **Furniture treatment** depends on the number of pieces. **Homes** are priced on rooms and pests.",
+      "After the inspection, the price is given in writing. You decide before work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Rats are damaging fabric in my Ulhasnagar garment unit. What can you do?", answer: "Rats are drawn to the soft cutting waste for nests. Clearing it daily, fixing bait boxes near doors and keeping finished stock in sealed cartons on racks stops most of the damage." },
+      { question: "Can you treat furniture from the Ulhasnagar market for wood borers?", answer: "Yes. Affected pieces are treated by injection. It’s best done before the furniture goes next to your other pieces." },
+      { question: "Which parts of Ulhasnagar do you serve?", answer: "We cover Ulhasnagar, including Shahad, Vithalwadi, Shanti Nagar and Santosh Colony." },
+    ],
+  },
+
   mahim: {
     metaTitle: "Pest Control in Mahim | Free Inspection",
     metaDescription: "Pest control in Mahim for old buildings, flats near the church and dargah, Mahim Koliwada, sweet shops, clinics and offices. Free inspection and quote.",
