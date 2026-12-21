@@ -1899,4 +1899,60 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Which parts of Bhandup do you serve?", answer: "We cover Bhandup West, including Sonapur, Subhash Nagar, Shivaji Nagar, Sadan Wadi and the towers along LBS Marg, and Bhandup East, near the creek." },
     ],
   },
+
+  sion: {
+    metaTitle: "Pest Control in Sion East & West | Free Inspection",
+    metaDescription: "Pest control in Sion East and West, including Pratiksha Nagar, Sion Koliwada and the railway colony, for flats, shops, eateries and clinics. Written quote.",
+    h1: "Pest Control in Sion East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Sion East, including Pratiksha Nagar and Sion Koliwada, and in Sion West, including the area around Sion Hospital, along with Sion Circle and the railway colony. We treat flats, shops, eateries, clinics and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Sion is a crossing point. The Sion–Panvel highway starts here, the Eastern Express Highway runs past, and the station sits on the busy Central line. Around these roads are old housing colonies, a large public hospital, small eateries, workshops and a fishing village.",
+      "Pests follow that traffic. When you book, tell us whether you’re near the station, the highway, the hospital or the Koliwada, and the type of building. Those details shape the treatment.",
+    ],
+    localHeading: "What drives pest problems in Sion",
+    localParagraphs: [
+      "**Low ground and the monsoon.** Parts of Sion, around the station tracks and towards Gandhi Market and King’s Circle, are known for flooding in heavy rain. When drains back up, rats and cockroaches move into ground-floor flats, shops and storage rooms, and standing water breeds mosquitoes for weeks afterwards.",
+      "**Colonies and old buildings.** Pratiksha Nagar, the railway colony and the older buildings near Sion Circle have shared staircases, ducts and garbage points. A pest problem in one flat quickly reaches the flats beside, above and below it.",
+      "**Sion Koliwada and the Dharavi side.** Fish drying and landing in the Koliwada bring flies and rats. On the western edge, near Dharavi, small workshops and storage units with cloth, leather and cardboard give rats and cockroaches food and nesting material.",
+    ],
+    signsHeading: "Spot the problem early in Sion",
+    signs: [
+      "Rats in the storage room or under the shop counter after heavy rain",
+      "Cockroaches on the common staircase or near the garbage point",
+      "Flies collecting around drains and food areas in the morning",
+      "Gnawed cartons, cloth rolls or packing material",
+    ],
+    sections: [
+      {
+        heading: "Flats in Pratiksha Nagar, the railway colony and older buildings",
+        body: "In colony flats, problems usually come back from the shared parts of the building. A visit covers:\n\n- **The kitchen platform and sink cupboard,** with [cockroach gel](/services/cockroach-control) placed in cracks rather than sprayed.\n- **The bathroom duct and drain,** where cockroaches and small flies come up.\n- **The main door and window gaps,** checked for rat entry on lower floors.\n\nIf several flats in one wing have the same problem, treating the staircase, duct and garbage point together is the only way to stop it returning. See [general pest control](/services/general-pest-control).",
+      },
+      {
+        heading: "Clinics, labs and offices near Sion Hospital",
+        body: "Around the hospital, many buildings have clinics, diagnostic labs, chemists and small offices. These need treatment that’s quiet, low-odour and done outside consulting hours.\n\nGel and bait are preferred over spray in patient areas. [Rodent control](/services/rodent-control) boxes go in storage rooms and near the back entrance, and every visit gets a written record you can show an inspector. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Eateries, workshops and the Koliwada",
+        body: "For eateries along the main roads, the kitchen is treated after closing, with gel near the range and the dry store, and bait outside the back door. For workshops and godowns with cloth, leather or cardboard, stock should be kept on racks, off the floor and away from the walls, so rats have nowhere to nest.\n\nIn and around Sion Koliwada, flies and rats are the main concern. [Fly control](/services/fly-control) near drains and drying areas and rodent bait along the lanes work best together, especially just before the monsoon.",
+      },
+    ],
+    preventionHeading: "Keeping a Sion home or shop pest-free",
+    prevention: [
+      "Before the monsoon, raise stored goods off the floor in ground-floor rooms.",
+      "Clear wet cardboard and packing material as soon as deliveries are unpacked.",
+      "Ask your building to keep the garbage point covered and cleared daily.",
+      "After any flooding, check the kitchen and store room for droppings.",
+    ],
+    costHeading: "Pest control cost in Sion",
+    cost: [
+      "For a **colony flat**, the price depends mostly on the number of rooms and which pest you have. A **wing or whole building** treated together costs less per flat and holds up better. **Clinics and eateries** are usually on a monthly or quarterly plan, priced on floor area and the number of visits. **Workshops and godowns** depend on the size of the space and what’s stored.",
+      "You’ll get the price in writing once the technician has seen the place. Work starts only after you accept it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Rats come into my ground-floor shop in Sion every time it floods. What helps?", answer: "Seal the gaps under the shutter and around pipes before the monsoon, keep stock on racks off the floor, and have bait boxes fixed outside the shop. After any flooding, a quick check of the store room catches new activity early." },
+      { question: "Can you treat a clinic or lab near Sion Hospital?", answer: "Yes. Visits are scheduled outside consulting hours, gel and bait are used instead of spray in patient areas, and a written record is left after each visit." },
+      { question: "Which parts of Sion do you serve?", answer: "We cover Sion East, including Pratiksha Nagar and Sion Koliwada, and Sion West, including the area around Sion Hospital, as well as Sion Circle, the railway colony, Samarth Nagar, Sardar Nagar and Siddharth Nagar." },
+    ],
+  },
 };
