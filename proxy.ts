@@ -8,6 +8,7 @@ import { areaPageFor, legacyTarget } from "@/lib/legacy/engine";
 const publicAdminApiPaths = new Set([
   "/api/admin/login",
   "/api/admin/setup",
+  "/api/admin/reset",
   "/api/admin/logout",
 ]);
 
