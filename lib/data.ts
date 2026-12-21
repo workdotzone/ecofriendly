@@ -436,9 +436,14 @@ export async function getClients(): Promise<ClientLogo[]> {
   return (await readClients()) ?? [];
 }
 
+/** Always answered on the homepage: people search "pest control mumbai price list". */
+const HOME_PRICE_FAQS = GENERAL_FAQS.filter((faq) => faq.question === "How much does pest control cost in Mumbai?");
+
 export async function getHomeFaqs(): Promise<FaqItem[]> {
   const faqs = await readGeneralFaqs();
-  return faqs && faqs.length ? buildFaqList([faqs], Math.max(faqs.length, 6)) : GENERAL_FAQS;
+  return faqs && faqs.length
+    ? buildFaqList([faqs, HOME_PRICE_FAQS], Math.max(faqs.length + HOME_PRICE_FAQS.length, 6))
+    : GENERAL_FAQS;
 }
 
 export async function getMenu(): Promise<MenuItem[]> {
