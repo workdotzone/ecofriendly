@@ -31,6 +31,174 @@ export type AreaContent = {
 export const AREA_CONTENT_UPDATED = "2026-12-19";
 
 export const AREA_CONTENT: Record<string, AreaContent> = {
+  juhu: {
+    metaTitle: "Pest Control in Juhu & JVPD | Free Inspection",
+    metaDescription: "Pest control in Juhu, JVPD and along Juhu Tara Road for bungalows, sea-facing flats, hotels and restaurants. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Juhu & JVPD",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Juhu, including the JVPD Scheme, Juhu Tara Road, Gulmohar Road, the beach side and Juhu Koliwada. We treat bungalows, sea-facing flats, hotels, restaurants and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Juhu is built around the beach. Large bungalows with gardens line the JVPD lanes, apartment buildings face the sea along Juhu Tara Road, and hotels, restaurants and the Koliwada sit close to the sand.",
+      "Sea air, big gardens and busy kitchens decide most pest problems here. When you book, tell us whether it’s a bungalow, a flat or a business, and how close it is to the beach.",
+    ],
+    localHeading: "What drives pest problems in Juhu",
+    localParagraphs: [
+      "**Bungalows and big gardens.** In the JVPD Scheme and the lanes off Gulmohar Road, many homes are bungalows with lawns, mature trees and outhouses. Soil around the house lets **termites** reach the woodwork, and trees, hedges and garden sheds give rats cover close to the walls.",
+      "**Salt air from the sea.** Sea-facing buildings along Juhu Tara Road live with damp, salty air. Wood swells, wardrobes stay humid, and that suits **silverfish**, mould-loving insects and cockroaches. Fittings and doors near the sea need checking more often than inland.",
+      "**Hotels, restaurants and the beach.** Food stalls on the beach, restaurants and the hotels along the shore produce a lot of food waste. Rats and crows follow it, and flies gather around bins and drains, especially in the evening rush and at weekends.",
+    ],
+    signsHeading: "Spot the problem early in Juhu",
+    signs: [
+      "Mud tubes on a garden wall, outhouse or garage door",
+      "Burrows in the lawn or under hedges close to the house",
+      "Silverfish or damp spots inside sea-facing wardrobes",
+      "Rat droppings near the kitchen yard or the bins at the back",
+    ],
+    sections: [
+      {
+        heading: "Bungalows in the JVPD Scheme and Gulmohar Road",
+        body: "A bungalow is inspected inside and out. The technician checks:\n\n- **The garden, compound wall, outhouse and garage** for rat burrows and [termite](/services/termite-control) mud tubes.\n- **Wooden doors, panelling, staircases and furniture** for termites and [wood borers](/services/wood-borer-control).\n- **The kitchen yard and servants’ quarters,** where food waste and storage attract rats and cockroaches.\n\nA soil treatment around the foundation stops termites before they reach the house. Outside, [rodent control](/services/rodent-control) boxes go along the compound wall, away from children and pets.",
+      },
+      {
+        heading: "Sea-facing flats on Juhu Tara Road",
+        body: "Close to the sea, damp is the main enemy. Keep wardrobes slightly open on dry days, use moisture absorbers, and store clothes and papers in sealed bags. [Silverfish control](/services/silverfish-control) targets cupboards, bookshelves and the backs of drawers.\n\nIn the kitchen, [cockroach gel](/services/cockroach-control) is placed in cracks without spraying, so you don’t need to empty your shelves.",
+      },
+      {
+        heading: "Hotels, restaurants and cafés near the beach",
+        body: "Beach-side kitchens are busiest in the evening and at weekends, so treatment is planned for quieter hours. Gel goes near food, bait boxes outside, and fly control near bins and drains. Hotels should also check mattresses and headboards between guests for bed bugs.\n\nA written report is left after every visit, which helps with food safety audits. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Juhu home pest-free",
+    prevention: [
+      "Keep hedges trimmed and leaf litter cleared away from the house walls.",
+      "Move firewood, old furniture and boxes out of the garage and outhouse.",
+      "Use moisture absorbers in sea-facing wardrobes.",
+      "Keep kitchen-yard bins closed and emptied every day.",
+    ],
+    costHeading: "Pest control cost in Juhu",
+    cost: [
+      "For a **bungalow**, the garden, the outhouses and the amount of woodwork decide the price, along with whether you want a soil treatment for termites. A **sea-facing flat** is priced on rooms and pests. **Hotels and restaurants** are usually on a monthly plan, priced on kitchen size and the number of rooms.",
+      "Once the technician has walked through the property, you receive a written price. Nothing starts until you agree to it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you protect a Juhu bungalow from termites coming in from the garden?", answer: "Yes. A soil treatment around the foundation creates a barrier, and any termites already in the woodwork are treated by injection. The garden, compound wall and outhouses are checked as well." },
+      { question: "Do you treat hotels and restaurants on Juhu Tara Road?", answer: "Yes. Visits are planned for quieter hours, with gel near food, bait boxes outside and bed bug checks in rooms. A written report is left after each visit." },
+      { question: "Which parts of Juhu do you serve?", answer: "We cover the JVPD Scheme, Juhu Tara Road, Gulmohar Road, the beach side, Juhu Koliwada and Shivaji Nagar." },
+    ],
+  },
+
+  "vile-parle": {
+    metaTitle: "Pest Control in Vile Parle East & West | Free Inspection",
+    metaDescription: "Pest control in Vile Parle East and West for older buildings, flats, student PGs, shops and offices near the airport. Free inspection and a written quote.",
+    h1: "Pest Control in Vile Parle East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Vile Parle East, including the older lanes near the station and the area towards the domestic airport, and in Vile Parle West, including Irla and the college area. We treat flats, housing societies, student PGs, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Vile Parle is a settled, family neighbourhood. Many residential buildings in Parle East are several decades old, while the West side has the big colleges, Irla market and newer buildings, and the domestic airport is just to the east.",
+      "When you book, tell us which side of the station you’re on, the age of the building, and whether it’s a family flat, a PG or a business.",
+    ],
+    localHeading: "What drives pest problems in Vile Parle",
+    localParagraphs: [
+      "**Older buildings in Vile Parle East.** Many housing societies in Parle East were built decades ago. They have wooden doors, built-in cupboards and ageing pipes and ducts, so **termites** in door frames and cockroaches in bathroom ducts are the most common complaints.",
+      "**Colleges and PG rooms in Vile Parle West.** The college area brings thousands of students, along with paying-guest rooms, hostels and flats that change tenants every year. Mattresses, bags and second-hand furniture moving between rooms spread **bed bugs**.",
+      "**Markets, eateries and the airport side.** Irla market, the snack shops near the station and the eateries along the main roads draw rats and cockroaches. Near the airport, hotels, offices and staff accommodation need regular, scheduled pest control.",
+    ],
+    signsHeading: "Spot the problem early in Vile Parle",
+    signs: [
+      "Mud lines on door frames or the back of a built-in cupboard",
+      "Bites at night in a PG room or after moving in",
+      "Cockroaches coming from the bathroom duct in an older building",
+      "Rats near shops and eateries close to the station",
+    ],
+    sections: [
+      {
+        heading: "Flats in Vile Parle East’s older societies",
+        body: "In older societies, the woodwork and the ducts usually need attention together. [Termite](/services/termite-control) treatment is injected at the points where they enter, so doors and cupboards don’t need to be removed, and [cockroach gel](/services/cockroach-control) goes into duct and pipe gaps.\n\nIf several flats in the building have the same problem, ask the society to treat the ducts and common areas on the same day. It’s the most reliable way to stop pests coming back.",
+      },
+      {
+        heading: "Student PGs and rented rooms in Vile Parle West",
+        body: "Bed bugs are the biggest problem where tenants change often. A treatment covers every bed, mattress, cupboard and crack in the room, with a second visit about two weeks later to catch bugs that hatch after the first one. See [bed bug control](/services/bed-bugs-control).\n\nPG owners can plan treatments in the gap between academic years, when rooms are empty. Students should check mattress seams before unpacking.",
+      },
+      {
+        heading: "Shops, eateries, hotels and offices",
+        body: "Snack shops and eateries near the station and Irla market need regular visits, with gel near food and [rodent control](/services/rodent-control) boxes near the shutter and drain.\n\nHotels, offices and staff housing on the airport side usually choose a scheduled plan, with visits outside working hours and a written report each time. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Vile Parle home pest-free",
+    prevention: [
+      "Have old door frames and built-in cupboards checked once a year.",
+      "Check used mattresses and furniture before bringing them home.",
+      "Seal gaps around pipes in bathroom ducts.",
+      "Ask the society to treat ducts and staircases together.",
+    ],
+    costHeading: "Pest control cost in Vile Parle",
+    cost: [
+      "For a **family flat**, the price follows the number of rooms and the pest, with **termite** work depending on how much woodwork is affected. **PGs and hostels** are priced by rooms and beds. **Shops, eateries, hotels and offices** usually go on a regular plan, priced on area and visits.",
+      "The technician inspects, explains what needs treating and sends one written quote. You decide before any work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "How do you treat bed bugs in a Vile Parle PG?", answer: "Every bed, mattress, cupboard and crack in the room is treated, and a follow-up visit about two weeks later catches bugs that hatch afterwards. Treating between academic years, when rooms are empty, works especially well." },
+      { question: "Can you treat termites in my old Vile Parle East flat without removing the doors?", answer: "Yes. The technician finds the entry points and injects the treatment there through small holes, which are sealed afterwards. Doors and cupboards stay in place." },
+      { question: "Which parts of Vile Parle do you serve?", answer: "We cover Vile Parle East, including the area near the station and towards the domestic airport, and Vile Parle West, including Irla and the college area." },
+    ],
+  },
+
+  "lower-parel": {
+    metaTitle: "Pest Control in Lower Parel & Currey Road | Free Inspection",
+    metaDescription: "Pest control in Lower Parel and Currey Road for offices, restaurants and bars in the mill compounds, towers and chawls. Free inspection and written quote.",
+    h1: "Pest Control in Lower Parel & Currey Road",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Lower Parel and Currey Road, including the old mill compounds now used for offices, restaurants and malls, the residential towers, and the chawls along the main roads. We treat offices, restaurants, bars, flats and rooms. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Lower Parel changed from a mill district into one of Mumbai’s busiest business and dining areas. Old mill compounds now hold offices, restaurants, bars and malls, surrounded by new towers and the chawls that were here long before them.",
+      "Pests follow the food and the old infrastructure. When you book, tell us whether it’s an office, a restaurant, a tower flat or a chawl room, and the building’s rules for entry times.",
+    ],
+    localHeading: "What drives pest problems in Lower Parel",
+    localParagraphs: [
+      "**Restaurants and bars in the mill compounds.** Many kitchens sit close together, open late and get deliveries all day. Grease, food waste and shared drains attract cockroaches and rats, and a problem in one kitchen easily spreads to the next unit.",
+      "**Old foundations under new buildings.** Offices and towers built on former mill land often share old drains, service tunnels and basements. Rats nest in cable trays, basements and car parks, and cockroaches travel through service shafts.",
+      "**Chawls along the main roads.** Lower Parel and Currey Road still have chawls with shared toilets, drains and corridors. Cockroaches, rats and bed bugs move along the shared walls, so treating the whole floor works far better than treating one room.",
+    ],
+    signsHeading: "Spot the problem early in Lower Parel",
+    signs: [
+      "Cockroaches near the bar counter, dishwashing area or grease trap",
+      "Chewed cables or droppings in office ceilings and cable trays",
+      "Rats in the basement car park or near the compound’s bins",
+      "Bites at night in a chawl room or a shared flat",
+    ],
+    sections: [
+      {
+        heading: "Restaurants, bars and cafés in the mill compounds",
+        body: "Kitchens here usually close late, so treatment is done after the last service, with time to clean before opening. The points that fail most often are the grease trap, the gap behind the cooking range, the bar’s ice and bottle storage and the back door used for deliveries.\n\nGel is used in food areas, bait boxes outside, and [fly control](/services/fly-control) near drains and bins. A written report is left after each visit for food safety audits. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Offices and towers",
+        body: "In offices, the pantry and the cable trays are the main problem areas. Treatment is planned outside working hours with the facility team, and [rodent control](/services/rodent-control) covers basements, service areas and ceilings.\n\nIn residential towers, cockroaches usually come in through kitchen and bathroom shafts. Sealing pipe gaps and asking the society to treat the shafts gives lasting results. See [cockroach control](/services/cockroach-control).",
+      },
+      {
+        heading: "Chawls and rooms in Lower Parel and Currey Road",
+        body: "In chawl rooms, the kitchen corner, drain and bed are the main targets. Gel is used instead of spray, so you don’t need to empty the room.\n\nBecause rooms share walls, toilets and corridors, the best results come when the whole floor is treated on the same day. For [bed bugs](/services/bed-bugs-control), a second visit about two weeks later is usually needed.",
+      },
+    ],
+    preventionHeading: "Keeping a Lower Parel kitchen or office pest-free",
+    prevention: [
+      "Clean grease traps and the area behind the range every week.",
+      "Unpack deliveries near the door and remove cardboard the same day.",
+      "Keep office pantries clean, with no food left on desks overnight.",
+      "Ask neighbours on the same floor to treat their rooms at the same time.",
+    ],
+    costHeading: "Pest control cost in Lower Parel",
+    cost: [
+      "**Restaurants and bars** are usually on a monthly or fortnightly plan, priced on kitchen size and the number of visits. **Offices** depend on floor area, pantries and how often you want visits. **Tower flats** are priced on rooms and pests. **Chawl rooms** are quick jobs, and a whole floor quoted together is better value.",
+      "After seeing the place, the technician sends a written quote. Work starts only after you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat a restaurant or bar in a Lower Parel mill compound after closing?", answer: "Yes. Kitchens and bars are treated after the last service, with time left for cleaning before opening. A written report is left after each visit for audits." },
+      { question: "Do you do pest control for offices in Lower Parel?", answer: "Yes. Pantries, cable trays, ceilings and basements are covered, and visits are planned outside office hours with your facility team." },
+      { question: "Which parts of Lower Parel do you serve?", answer: "We cover Lower Parel, including the mill compounds, offices and towers, and Currey Road, including the chawls and buildings near the station." },
+    ],
+  },
+
   nalasopara: {
     metaTitle: "Pest Control in Nalasopara East & West | Free Inspection",
     metaDescription: "Pest control in Nalasopara East and West for flats, chawls, shops and societies. Cockroach, termite, rat and bed bug treatment with a written quote.",
