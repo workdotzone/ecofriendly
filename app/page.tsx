@@ -10,9 +10,9 @@ import { JsonLd, faqPageSchema } from "@/components/faq/FaqAccordion";
 import { getClients, getHomeFaqs, getReviews, getServices } from "@/lib/data";
 import { BUSINESS_ID, SITE, SITE_URL, absoluteUrl } from "@/lib/site";
 
-const title = "Pest Control Services in Mumbai | Eco-Friendly Pests";
+const title = "Pest Control in Mumbai, Free Inspection | Eco-Friendly Pests";
 const description =
-  "Pest control services in Mumbai for homes & offices: cockroach, termite, bed bug, rodent & mosquito treatment. Free inspection, written quote & warranty.";
+  "Cockroach, termite, bed bug & rodent control in Mumbai. Free inspection, then a fixed written quote based on flat size and pest. Mon–Sat, 9am–9pm.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
