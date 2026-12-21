@@ -31,6 +31,342 @@ export type AreaContent = {
 export const AREA_CONTENT_UPDATED = "2026-12-19";
 
 export const AREA_CONTENT: Record<string, AreaContent> = {
+  aundh: {
+    metaTitle: "Pest Control in Aundh, Pune | Free Inspection",
+    metaDescription: "Pest control in Aundh, Pune, for bungalows, housing societies, flats near the university and shops on ITI Road. Termite, rat and cockroach treatment.",
+    h1: "Pest Control in Aundh, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Aundh, Pune, including the bungalow societies, the apartment buildings along ITI Road and DP Road, the area near the university and the homes close to the Mula river. We treat bungalows, flats, housing societies, shops and restaurants. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Aundh is one of Pune’s older planned neighbourhoods. Its quiet lanes have bungalows with big gardens, mature trees and long-established housing societies, while ITI Road and the roads around it are busy with shops, cafés and restaurants. The Mula river runs along its northern edge, and the university campus lies close by.",
+      "Pune’s soil and climate make termites a bigger concern here than in Mumbai. When you book, tell us whether it’s a bungalow, a flat or a business, and how old the building is.",
+    ],
+    localHeading: "What drives pest problems in Aundh",
+    localParagraphs: [
+      "**Gardens and old trees.** Bungalows and older societies are surrounded by trees, lawns and planted beds. Subterranean **termites** live in that soil and reach door frames, wardrobes and wooden floors from below, often without any sign outside.",
+      "**The Mula river.** Homes near the river see more mosquitoes, particularly after the monsoon, and rats along the banks and nullahs.",
+      "**Cafés and restaurants.** The food streets around ITI Road and DP Road have many kitchens close together. Rats and cockroaches move between them and into the flats above and behind.",
+    ],
+    signsHeading: "Spot the problem early in Aundh",
+    signs: [
+      "Mud tubes running up a compound wall or a tree near the house",
+      "Hollow-sounding skirting boards or door frames",
+      "Swarms of winged termites after the first monsoon rain",
+      "Mosquitoes indoors in the evening near the river",
+    ],
+    sections: [
+      {
+        heading: "Bungalows and older societies",
+        body: "In Aundh’s bungalows, termites usually come up through the soil under the plinth. A full [termite](/services/termite-control) treatment includes injecting along the foundation and at the points where they have entered the woodwork. Antique and teak furniture is treated by injection, not sprayed.\n\nThe winged swarms that appear after the first rains are a sign that a colony is nearby. If you see them indoors, book a check before the colony settles in the house.",
+      },
+      {
+        heading: "Homes near the Mula river",
+        body: "Mesh on windows and a [mosquito control](/services/mosquito-control) treatment around the building after the monsoon reduce mosquitoes. Ground-floor homes near the river benefit from [rodent control](/services/rodent-control) boxes outside and sealed gaps under doors.",
+      },
+      {
+        heading: "Cafés, restaurants and shops on ITI Road",
+        body: "Kitchens are treated after closing, with gel near food and bait boxes outside. A written report is left each visit. See [commercial pest control](/services/commercial-pest-control). Flats near the food streets should seal gaps around pipes and under doors.",
+      },
+    ],
+    preventionHeading: "Keeping an Aundh home pest-free",
+    prevention: [
+      "Keep firewood, old timber and garden waste away from house walls.",
+      "Don’t let creepers cover the plinth, where termite tubes would be hidden.",
+      "Check wooden frames after the first monsoon rain each year.",
+      "Fit mesh on windows facing the river.",
+    ],
+    costHeading: "Pest control cost in Aundh",
+    cost: [
+      "For a **bungalow**, the cost mostly depends on the length of the foundation to be treated and how much woodwork is affected. **Flats** are priced on rooms and pests, and **cafés and restaurants** usually choose a monthly plan.",
+      "After seeing the property, the technician sends a written quote. Nothing starts until you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why are termites so common in Aundh bungalows?", answer: "Termites live in the garden soil and reach woodwork from below the plinth. Old trees, lawns and wooden furniture give them plenty to feed on. A foundation treatment and injection of affected woodwork deals with them." },
+      { question: "I saw winged insects swarming after the first rain. Are they termites?", answer: "Often, yes. Winged termites swarm after the first monsoon rain to start new colonies. If they appear indoors, it’s worth getting the house checked." },
+      { question: "Which parts of Aundh do you serve?", answer: "We cover Aundh, including the bungalow societies, ITI Road, DP Road, the area near the university and the homes along the Mula river." },
+    ],
+  },
+
+  baner: {
+    metaTitle: "Pest Control in Baner & Balewadi, Pune | Free Inspection",
+    metaDescription: "Pest control in Baner and Balewadi, Pune, for new apartments, gated societies, restaurants and offices. Termite, cockroach and rat treatment. Free quote.",
+    h1: "Pest Control in Baner & Balewadi, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Baner and Balewadi, Pune, including the gated societies and new apartment towers, the homes near Baner hill, the restaurant streets and the offices near the highway. We treat flats, societies, restaurants and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Baner has grown from farmland into one of Pune’s busiest residential and commercial areas in a short time. New towers and gated societies stand beside open plots and construction sites, Baner hill rises on one side, and the restaurant and café streets around Balewadi are busy every evening.",
+      "When you book, tell us how new the building is, whether there’s construction nearby, and whether it’s a flat, a restaurant or an office.",
+    ],
+    localHeading: "What drives pest problems in Baner",
+    localParagraphs: [
+      "**New buildings on former farmland.** Most towers here stand on land that was farmed until recently. Termites already living in the soil reach new woodwork quickly, and wardrobes and kitchen cabinets in a new flat can show damage within the first couple of years.",
+      "**Construction all around.** When plots are dug up, rats and cockroaches lose their homes and move into finished buildings nearby, especially basements and ground floors.",
+      "**Restaurants and the hill.** The busy food streets attract rats and cockroaches, and homes near Baner hill and its scrub see more rats, termites and, in the monsoon, insects coming indoors.",
+    ],
+    signsHeading: "Spot the problem early in Baner",
+    signs: [
+      "Mud lines inside a new wardrobe or behind kitchen cabinets",
+      "Rats in the basement after work starts on a nearby plot",
+      "Cockroaches in the shaft of a new tower flat",
+      "Droppings near restaurant bins at night",
+    ],
+    sections: [
+      {
+        heading: "New flats and gated societies",
+        body: "If you’ve just moved in, a [termite](/services/termite-control) check in the first year catches problems early, before they spread through modular wardrobes and kitchen cabinets. Treatment is injected at entry points without damaging the finish.\n\nSocieties should treat basements, garbage rooms and shafts together, especially while construction continues on nearby plots. See [rodent control](/services/rodent-control).",
+      },
+      {
+        heading: "Restaurants and cafés near Balewadi",
+        body: "Kitchens are treated after the last service, with gel near food, bait boxes outside and fly control near drains. Weekend rush means midweek visits often suit best. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes near Baner hill and offices near the highway",
+        body: "Homes near the hill need rodent boxes outside, sealed gaps and termite checks. Offices near the highway get pantry treatment and rodent checks in basements and cable trays, planned after hours.",
+      },
+    ],
+    preventionHeading: "Keeping a Baner home pest-free",
+    prevention: [
+      "Get a termite check in the first year of moving into a new flat.",
+      "Ask the society to keep the basement clean while nearby construction continues.",
+      "Keep balcony and kitchen doors shut at night near the hill.",
+      "Don’t store cardboard boxes from the move in the utility area.",
+    ],
+    costHeading: "Pest control cost in Baner",
+    cost: [
+      "For a **new flat**, the cost depends on rooms, the pest and whether modular woodwork needs termite treatment. **Gated societies** can get one quote for basements, shafts and common areas. **Restaurants and offices** usually choose a regular plan.",
+      "We inspect first and send one written quote. Work starts once you agree.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why does my new Baner flat already have termites?", answer: "Most new buildings here stand on former farmland, where termites already live in the soil. They reach new wardrobes and cabinets quickly. Injection treatment at the entry points deals with them." },
+      { question: "Construction started next to our society and now we have rats. What can be done?", answer: "Rats move out of dug-up plots into nearby buildings. Bait boxes around the basement and compound, sealed gaps and a regular visit until the work finishes help most." },
+      { question: "Which parts of Baner do you serve?", answer: "We cover Baner and Balewadi, including the gated societies, the area near Baner hill, the restaurant streets and the offices near the highway." },
+    ],
+  },
+
+  hadapsar: {
+    metaTitle: "Pest Control in Hadapsar & Magarpatta, Pune | Free Inspection",
+    metaDescription: "Pest control in Hadapsar and Magarpatta, Pune, for flats, townships, IT offices, factories and shops. Termite, cockroach and rat treatment. Free quote.",
+    h1: "Pest Control in Hadapsar & Magarpatta, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Hadapsar, Pune, including Magarpatta and the townships nearby, the older parts of Hadapsar around the market and Solapur Road, Bhosale Nagar, Shewalwadi and the industrial area. We treat flats, townships, offices, factories and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Hadapsar is one of Pune’s largest suburbs. It includes planned IT townships with offices and housing, an older centre with markets along Solapur Road, an industrial area, and newer societies spreading out towards the edges.",
+      "When you book, tell us whether it’s a township flat, an older home, an office or a factory.",
+    ],
+    localHeading: "What drives pest problems in Hadapsar",
+    localParagraphs: [
+      "**IT townships.** The townships have offices, food courts, housing and landscaped gardens in one place. Gardens bring termites close to buildings, and food courts and pantries attract cockroaches and rats.",
+      "**The old centre and markets.** Around the market and Solapur Road, older buildings, shops and eateries sit close together, and pests move easily between them.",
+      "**The industrial area and the city’s waste.** Factories, warehouses and canteens store materials and food that attract rats, and need a regular, documented plan. Towards Fursungi, the city’s garbage depot draws flies and rats, which reach homes on that side in hot weather. Traffic on Solapur Road brings roadside eateries and truck stops with their own waste.",
+    ],
+    signsHeading: "Spot the problem early in Hadapsar",
+    signs: [
+      "Termite mud lines near landscaped gardens or planters",
+      "Flies around homes on the Fursungi side in hot weather",
+      "Rats near market shops or factory loading areas",
+      "Ants trailing into kitchens from the garden",
+    ],
+    sections: [
+      {
+        heading: "Flats and offices in the townships",
+        body: "Township flats near gardens are checked for [termites](/services/termite-control) in door frames and wardrobes, and treated by injection. Offices and food courts get a regular plan covering pantries, kitchens and basements, after hours with the facility team. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes and shops in old Hadapsar",
+        body: "[Cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks, and shops near the market get gel near food and [rodent control](/services/rodent-control) boxes outside. Neighbouring shops treating together gives better results.",
+      },
+      {
+        heading: "Factories and warehouses",
+        body: "Bait boxes around the walls and loading bays, canteen treatment after shifts, stock on pallets and a written report after each visit for audits.",
+      },
+    ],
+    preventionHeading: "Keeping a Hadapsar home pest-free",
+    prevention: [
+      "Keep planters and garden beds a little away from walls.",
+      "Seal gaps where pipes enter the kitchen.",
+      "Store food in sealed containers to stop ant trails.",
+      "Clear factory canteen waste at the end of every shift.",
+    ],
+    costHeading: "Pest control cost in Hadapsar",
+    cost: [
+      "**Township flats** are priced on rooms and pests, with termite work depending on the woodwork. **Offices and factories** are priced on area and visits, usually as a yearly plan. **Shops** usually choose a monthly plan.",
+      "Township offices usually need the quote addressed to their facility team, and homes get a straightforward written price. Work starts only after approval.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you work inside a gated IT township with security checks?", answer: "Yes. The technician’s details are shared in advance for the gate pass, visits are planned with the facility team after hours, and each visit is written up." },
+      { question: "There are ants coming into my Hadapsar flat from the garden. What helps?", answer: "Ant trails are followed back to the nest, and gel bait is placed at the source. Keeping food sealed and planters away from walls stops them returning." },
+      { question: "Which parts of Hadapsar do you serve?", answer: "We cover Hadapsar, including Magarpatta and nearby townships, the market area and Solapur Road, Bhosale Nagar, Shewalwadi and the industrial area." },
+    ],
+  },
+
+  hinjewadi: {
+    metaTitle: "Pest Control in Hinjewadi, Pune | Flats, PGs & Offices",
+    metaDescription: "Pest control in Hinjewadi, Pune, for flats, PGs and shared rooms, new societies and IT offices in all phases. Bed bug, cockroach and termite treatment.",
+    h1: "Pest Control in Hinjewadi, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Hinjewadi, Pune, including the IT park phases, the villages and new societies around them, and the PGs and shared flats used by IT employees. We treat flats, PGs, societies, offices and eateries. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Hinjewadi is Pune’s biggest IT hub. Its technology park is spread over several phases, surrounded by fast-growing housing societies, old villages, PGs and shared flats for the thousands of people who work there, and eateries that feed them.",
+      "When you book, tell us which phase or village you’re near, and whether it’s a family flat, a PG or shared flat, or an office.",
+    ],
+    localHeading: "What drives pest problems in Hinjewadi",
+    localParagraphs: [
+      "**PGs and shared flats.** Many IT employees live in PGs and shared flats, where people move in and out often. Luggage and second-hand mattresses spread **bed bugs** from flat to flat.",
+      "**New buildings on open land.** Societies in Maan, Marunji and along the roads to Wakad are built on former farmland and rocky open ground. **Termites** reach new woodwork, and rats move in from the open plots and construction sites. Western Pune gets heavier monsoon rain than the city centre, and damp lower floors attract cockroaches and silverfish.",
+      "**Office campuses and eateries.** The IT park has large cafeterias and pantries, and food stalls and eateries line the roads outside. Both attract cockroaches and rats.",
+    ],
+    signsHeading: "Spot the problem early in Hinjewadi",
+    signs: [
+      "Bites at night after a new flatmate moves in",
+      "A sweetish, musty smell in a room with heavy bed bug activity",
+      "Rats in the parking after a new phase of construction starts nearby",
+      "Cockroaches in office pantries or cafeterias",
+    ],
+    sections: [
+      {
+        heading: "PGs and shared flats",
+        body: "A [bed bug](/services/bed-bugs-control) treatment covers every bed, mattress, cupboard and crack in the flat, with a second visit about two weeks later. PG owners can schedule treatments between tenants. If you’re moving in, check mattress seams before unpacking, and don’t bring home used mattresses without checking them.",
+      },
+      {
+        heading: "Flats in new societies",
+        body: "New flats are checked for [termites](/services/termite-control) in wardrobes and kitchen cabinets, and treated by injection. Ask the society to treat basements and garbage rooms, especially while nearby plots are being built on.",
+      },
+      {
+        heading: "IT offices and eateries",
+        body: "The IT park is spread over several phases, and each campus has its own facility team, security rules and audit requirements. Offices get a regular plan covering cafeterias, pantries and basements, after hours, with written reports. The food stalls and tiffin services that feed the phases at lunch get gel near food and bait outside. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Hinjewadi flat pest-free",
+    prevention: [
+      "Check mattress seams before moving into a PG or shared flat.",
+      "Keep luggage off beds and floors after travel.",
+      "Get a termite check in the first year in a new flat.",
+      "Check your suitcase seams after every business trip.",
+    ],
+    costHeading: "Pest control cost in Hinjewadi",
+    cost: [
+      "**PGs and shared flats** are priced on rooms and beds. **Family flats** depend on rooms and pests. **Offices** are priced on area and visits, usually as a yearly contract.",
+      "Shared flats can split the quote between flatmates. Whatever you choose, the price is in writing before work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "How do I get rid of bed bugs in a Hinjewadi PG?", answer: "The whole flat needs treating, including every bed, mattress, cupboard and crack, with a follow-up visit two weeks later. Treating one room alone usually doesn’t work in a shared flat." },
+      { question: "Do you provide pest control for IT offices in Hinjewadi?", answer: "Yes. Cafeterias, pantries and basements are covered on a regular plan, after hours, with a written report after each visit." },
+      { question: "Which parts of Hinjewadi do you serve?", answer: "We cover all the IT park phases, the villages and new societies around them, and the PGs and shared flats in the area." },
+    ],
+  },
+
+  kharadi: {
+    metaTitle: "Pest Control in Kharadi, Pune | Free Inspection",
+    metaDescription: "Pest control in Kharadi, Pune, for new towers, gated societies, IT offices and homes near the river. Termite, mosquito and cockroach treatment. Free quote.",
+    h1: "Pest Control in Kharadi, Pune",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Kharadi, Pune, including the IT parks and offices, the gated societies and new towers, Yashwant Nagar and the homes near the Mula–Mutha river. We treat flats, societies, offices and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kharadi has become one of Pune’s main IT and residential areas, with large office parks, tall residential towers and gated societies along Nagar Road and beyond. The Mula–Mutha river runs along its edge.",
+      "When you book, tell us whether it’s a flat, an office or a shop, and how close it is to the river or to ongoing construction.",
+    ],
+    localHeading: "What drives pest problems in Kharadi",
+    localParagraphs: [
+      "**The river.** Homes near the Mula–Mutha river see more mosquitoes, especially after the monsoon, and rats along the riverbank. In places the river is slow and choked with weed, which suits mosquito larvae.",
+      "**Construction and new towers.** New towers rise next to plots still under construction, and the area keeps expanding towards Wagholi. Rats and termites move from dug-up land into finished buildings. Pune’s hot, dry months also drive ants and cockroaches indoors towards kitchens and bathrooms in search of water.",
+      "**Office parks and the airport side.** Large IT parks, including a world trade centre tower, have food courts, pantries and basements that need regular pest control. Many residents travel often for work, and bed bugs picked up in hotels come home in suitcases.",
+    ],
+    signsHeading: "Spot the problem early in Kharadi",
+    signs: [
+      "Ants marching to the kitchen sink in April and May",
+      "Rats in the basement after nearby construction starts",
+      "Termite mud lines in new wardrobes or cabinets",
+      "Cockroaches in office food courts or pantries",
+    ],
+    sections: [
+      {
+        heading: "Flats near the river",
+        body: "Fit mesh on windows and balcony doors, remove standing water and book a [mosquito control](/services/mosquito-control) treatment around the building after the monsoon. Ground floors benefit from [rodent control](/services/rodent-control) outside.",
+      },
+      {
+        heading: "New towers and gated societies",
+        body: "New woodwork is checked for [termites](/services/termite-control) and treated by injection. Societies should treat basements, shafts and garbage rooms, especially while construction continues nearby.",
+      },
+      {
+        heading: "IT offices and shops on Nagar Road",
+        body: "Office parks usually work through a facility management team, which needs a schedule, a list of areas covered and a report after each visit. Shops and eateries along Nagar Road and the Kharadi bypass get gel near food and bait outside. If you travel for work, unpack straight into the washing machine and check your suitcase seams before storing it, so hotel bed bugs don’t settle in. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Kharadi home pest-free",
+    prevention: [
+      "Fit mesh on windows facing the river.",
+      "Close balcony doors at dusk.",
+      "Get a termite check in the first year in a new flat.",
+      "Ask the society to keep basements clean during nearby construction.",
+    ],
+    costHeading: "Pest control cost in Kharadi",
+    cost: [
+      "**Flats** are priced on rooms and pests, with termite or mosquito treatment added where needed. **Societies** can get one quote for common areas. **Offices** are priced on area and visits.",
+      "The written price follows the inspection. Work starts once you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "My Kharadi flat near the river has a lot of mosquitoes. What helps?", answer: "Mosquitoes breed in the slow, weedy stretches of the river. Mesh on bedroom windows and a treatment around the building after the rains do more than anything you can buy for indoors." },
+      { question: "Can you treat our Kharadi office floor without disturbing work?", answer: "Yes. Visits are booked after office hours or at weekends with the building’s facility team, covering pantries, food courts and basements, and each one is written up." },
+      { question: "Which parts of Kharadi do you serve?", answer: "We cover Kharadi, including the IT parks, the gated societies, Yashwant Nagar, Nagar Road and the homes near the river." },
+    ],
+  },
+
+  "pimpri-chinchwad": {
+    metaTitle: "Pest Control in Pimpri-Chinchwad | Free Inspection",
+    metaDescription: "Pest control in Pimpri, Chinchwad, Nigdi, Akurdi and Bhosari for homes, societies, factories in MIDC and shops. Termite, rat and cockroach treatment.",
+    h1: "Pest Control in Pimpri-Chinchwad",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Pimpri-Chinchwad, including Pimpri, Chinchwad, Nigdi, Akurdi, Bhosari and the newer areas such as Wakad and Ravet. We treat flats, housing societies, bungalows, factories, warehouses and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Pimpri-Chinchwad is Pune’s twin industrial city. It grew around large automobile and engineering factories, and today it combines industrial areas like Bhosari MIDC with planned sectors in Nigdi, busy markets in Pimpri, and fast-growing new societies in Wakad and Ravet. The Pawana river runs through it.",
+      "When you book, tell us your area and whether it’s a home, a factory or a shop.",
+    ],
+    localHeading: "What drives pest problems in Pimpri-Chinchwad",
+    localParagraphs: [
+      "**Factories and warehouses.** Industrial areas store materials, packaging and goods, with canteens feeding large workforces. Rats thrive there, and factories often need documented pest control for audits.",
+      "**The Pawana river.** Homes near the river see more mosquitoes and rats, especially in and after the monsoon.",
+      "**Markets and new societies.** Pimpri’s busy market area, which grew from a settlement of families who arrived after Partition, is packed with cloth, grocery and household shops that attract rats and cockroaches. Nigdi’s planned sectors are older and calmer, with bungalows and gardens where termites are the bigger worry. New societies in Wakad, Ravet and Moshi face termites from former farmland and rats from nearby construction.",
+    ],
+    signsHeading: "Spot the problem early in Pimpri-Chinchwad",
+    signs: [
+      "Rats near factory loading areas or canteens",
+      "Mosquitoes in the evening near the river",
+      "Winged termites swarming at lights after the first monsoon shower",
+      "Cockroaches near market shops and eateries",
+    ],
+    sections: [
+      {
+        heading: "Factories and warehouses in MIDC",
+        body: "A factory plan usually includes bait boxes around the walls and loading bays, marked on a site map, canteen treatment after shifts and a written report each visit for audits. See [rodent control](/services/rodent-control) and [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes in Nigdi, Akurdi and Chinchwad",
+        body: "Older homes and bungalows, especially in Nigdi’s Pradhikaran sectors and around the Chinchwad temple area, are checked for [termites](/services/termite-control) in door frames, furniture and along the foundation. Homes near the river benefit from window mesh and [mosquito control](/services/mosquito-control).",
+      },
+      {
+        heading: "New societies in Wakad and Ravet, and Pimpri’s markets",
+        body: "New flats get a termite check in the first year, and societies treat basements and garbage rooms together. Market shops in Pimpri get gel near food, bait outside and regular visits.",
+      },
+    ],
+    preventionHeading: "Keeping a Pimpri-Chinchwad home or factory pest-free",
+    prevention: [
+      "Ask contractors to remove packing waste from the factory floor the same day.",
+      "Clear canteen waste after every shift.",
+      "Fit window mesh near the river.",
+      "Get a termite check in the first year in a new flat.",
+    ],
+    costHeading: "Pest control cost in Pimpri-Chinchwad",
+    cost: [
+      "**Factories and warehouses** are priced on area, loading bays and visits, usually as an annual contract. **Flats and bungalows** depend on rooms, pests and woodwork. **Shops** usually choose a monthly plan.",
+      "Factories get a proposal with the bait map, the visit schedule and the reporting format. Homes get a simple written price. You approve before work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you give us the pest control records our factory auditors ask for?", answer: "Yes. Every visit is written up, bait stations are numbered on a site map, and the canteen treatment is recorded separately. Bhosari, Chinchwad and Talawade units commonly need this for customer and safety audits." },
+      { question: "Why does my new flat in Wakad have termites?", answer: "Many new societies stand on former farmland where termites live in the soil. They reach new woodwork quickly. Injection treatment at entry points deals with them." },
+      { question: "Which parts of Pimpri-Chinchwad do you serve?", answer: "We cover Pimpri, Chinchwad, Nigdi, Akurdi, Bhosari, Wakad, Ravet and the areas around them." },
+    ],
+  },
+
   "navi-mumbai": {
     metaTitle: "Pest Control in Navi Mumbai | All Nodes | Free Inspection",
     metaDescription: "Pest control across Navi Mumbai, from Airoli and Vashi to Belapur, Kharghar, Panvel and Ulwe. Homes, societies, offices and godowns. Free inspection.",
