@@ -1,7 +1,7 @@
 import { cacheLife, cacheTag } from "next/cache";
 import { TAGS, getBlogs, getLocations, getServiceDetail, getServiceSlugs } from "@/lib/data";
 import { SITE_URL, absoluteUrl } from "@/lib/site";
-import { classify, legacyHref, publishedSources } from "@/lib/legacy/engine";
+import { classify, legacyHref, legacyLastModified, publishedSources } from "@/lib/legacy/engine";
 
 /**
  * /sitemap.xml is a sitemap index pointing at one sitemap per page type, so Search Console reports
@@ -147,7 +147,7 @@ export function legacyUrls(kind: "pages" | "services" | "areas"): SitemapUrl[] {
     .filter((c) =>
       kind === "areas" ? c.kind === "local" : kind === "services" ? c.kind === "service" || c.kind === "keyword" : !["local", "service", "keyword"].includes(c.kind),
     )
-    .map((c) => ({ loc: absoluteUrl(legacyHref(c.sourcePath)), changefreq: "monthly" as const, priority: kind === "areas" ? 0.7 : 0.6, raw: true }));
+    .map((c) => ({ loc: absoluteUrl(legacyHref(c.sourcePath)), lastmod: legacyLastModified(c), changefreq: "monthly" as const, priority: kind === "areas" ? 0.7 : 0.6, raw: true }));
 }
 
 const dedupe = (urls: SitemapUrl[]) => {

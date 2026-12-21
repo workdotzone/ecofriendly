@@ -23,7 +23,12 @@ export type AreaContent = {
   cost: string[];
   /** Shown before the general FAQs. */
   faqs: FaqItem[];
+  /** Date (YYYY-MM-DD) this page's text was last really changed. Defaults to AREA_CONTENT_UPDATED. */
+  updated?: string;
 };
+
+/** The day the hand-written area pages went live. Change an area's own `updated` when you edit its text. */
+export const AREA_CONTENT_UPDATED = "2026-12-19";
 
 export const AREA_CONTENT: Record<string, AreaContent> = {
   nalasopara: {

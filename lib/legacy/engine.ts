@@ -13,7 +13,7 @@
 import legacySlugs from "@/app/legacy-pages.json";
 import { SERVICE_CONTENT } from "@/lib/content/services";
 import type { FaqItem, ServiceContent, ServiceFact, ServiceSection, ServiceStep } from "@/lib/content/types";
-import { AREA_CONTENT } from "./area-content";
+import { AREA_CONTENT, AREA_CONTENT_UPDATED } from "./area-content";
 import { EXTRA_FAMILIES } from "./families-extra";
 import { GUIDE_BY_SLUG, GUIDES, type GuideConfig } from "./guides";
 import { REGIONS, TYPE_COPY, findLocalityType, findRegion, type LocalityType, type Region } from "./regions";
@@ -521,6 +521,13 @@ export function siteIndex() {
 }
 
 /** Link to a legacy page at its public URL (follows consolidation, so links never point at a redirect). */
+/** Real last-modified date of a published legacy page, or undefined when we don't know it. */
+export function legacyLastModified(c: Classified): string | undefined {
+  if (c.kind !== "local" || c.family !== "pest-control" || !c.localitySlug) return undefined;
+  const custom = AREA_CONTENT[cleanSlug(c.localitySlug)];
+  return custom ? (custom.updated ?? AREA_CONTENT_UPDATED) : undefined;
+}
+
 export const legacyHref = (sourcePath: string) => `/${legacyTarget(sourcePath) ?? cleanSlug(sourcePath)}`;
 
 // ------------------------------------------------------------------ output model
@@ -565,6 +572,8 @@ export type LegacyModel = {
   bigList?: { heading: string; groups: LinkGroup[] };
   schemaType: "Service" | "Article" | "CollectionPage" | "FAQPage";
   reviewService?: { slug: string; title: string; pest?: string };
+  /** Real date the page text last changed (YYYY-MM-DD). Only set when we know it. */
+  dateModified?: string;
 };
 
 // ------------------------------------------------------------------ text pools
@@ -830,12 +839,13 @@ function buildLocal(c: Classified): LegacyModel {
   // Priority areas have hand-written text that replaces the shared template.
   const custom = c.family === "pest-control" ? AREA_CONTENT[cleanSlug(locSlug)] : undefined;
   if (!custom) return model;
-  const { faqs: areaFaqs, ...text } = custom;
+  const { faqs: areaFaqs, updated, ...text } = custom;
   const asked = new Set(areaFaqs.map((f) => faqTopic(f.question)).filter(Boolean));
   return {
     ...model,
     ...text,
     localParagraphs: [...text.localParagraphs, ...coverageText(locSlug, loc)],
+    dateModified: updated ?? AREA_CONTENT_UPDATED,
     faqs: dedupe([...areaFaqs, ...faqs.filter((f) => !asked.has(faqTopic(f.question)))]).slice(0, 12),
   };
 }
