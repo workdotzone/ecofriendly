@@ -1395,4 +1395,172 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Is eco-friendly pest control strong enough for a Pune flat?", answer: "For most cockroach and ant problems, yes, because gel and bait reach the nest with very little product. Termites, bed bugs and rats need specialised treatment, which can still be done in a targeted way." },
     ],
   },
+
+  bandra: {
+    metaTitle: "Pest Control in Bandra East & West | Free Inspection",
+    metaDescription: "Pest control in Bandra West and Bandra East for flats, bungalows, cafés and BKC offices. Termite, cockroach, rat and bed bug treatment with a written quote.",
+    h1: "Pest Control in Bandra East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Bandra West, including Pali Hill, Carter Road, Hill Road and Lands End, and in Bandra East, including Kherwadi, Kalanagar and the Bandra Kurla Complex. We treat flats, bungalows, cafés, shops and offices. The inspection is free, and nothing starts until you approve a written quote.",
+    intro: [
+      "Bandra mixes almost every kind of building Mumbai has. Old bungalows and village houses with wooden staircases sit a lane away from new towers, busy cafés and some of the city’s largest offices. Each of these gives pests a different way in, so a single standard treatment rarely fits.",
+      "When you book, tell us whether it’s a flat, a bungalow, a café or an office, and how old the building is. In Bandra, the age of the building often matters more than its size.",
+    ],
+    localHeading: "What makes pest control in Bandra different",
+    localParagraphs: [
+      "**Old wood and sea air.** Many homes in Bandra West, around Pali Hill, Ranwar, Chimbai and the lanes off Hill Road, have wooden beams, staircases, doors and heirloom furniture. Damp air from the sea keeps that wood soft, which suits **termites** and **wood borers**. Damage often stays hidden until a door frame sounds hollow or fine powder appears under a cupboard.",
+      "**Food streets.** Linking Road, Hill Road, Carter Road and the area around Bandstand are packed with restaurants, bakeries and street food. Rats and cockroaches follow the waste, and buildings next to these streets feel it first, especially on the ground floor.",
+      "**Bandra East** is a different place again. The Bandra Kurla Complex is mostly offices, while Kherwadi, Kalanagar and the government colonies are housing. The Mithi River and Mahim Creek are close by, so rats and mosquitoes are a regular concern after the monsoon.",
+    ],
+    signsHeading: "Spot the problem early in Bandra",
+    signs: [
+      "Mud lines on walls or fine powder below wooden furniture",
+      "A hollow sound when you tap a door frame or skirting board",
+      "Cockroaches near the restaurant-facing side of the building",
+      "Rat droppings in parking areas, meter rooms or the lift pit",
+    ],
+    sections: [
+      {
+        heading: "Bungalows and older buildings in Bandra West",
+        body: "Older homes need a careful inspection before any treatment. We look at:\n\n- **The base of the walls and the wooden floors,** where [termites](/services/termite-control) usually come in from the soil.\n- **Staircases, doors and old furniture,** for the small holes and powder left by [wood borers](/services/wood-borer-control).\n- **The garden, the drain and the space under the stairs,** where rats nest.\n\nFor valuable or antique wood, tell us beforehand. The treatment can be applied by injection into the affected spots instead of a wide spray, which protects polished surfaces.",
+      },
+      {
+        heading: "Cafés, restaurants and shops on Bandra’s food streets",
+        body: "On Linking Road, Hill Road and Carter Road, kitchens work late and close to each other, so pests move between them. A visit should cover the gap behind the cooking range, the dry store, the grease trap and the back door used for deliveries.\n\nKitchens are usually treated after closing, with time for cleaning before the morning prep starts. [Cockroach control](/services/cockroach-control) uses gel in food areas instead of spray, and [rodent control](/services/rodent-control) uses tamper-proof bait stations outside. A written service report is left for your records. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Offices in BKC and homes in Bandra East",
+        body: "**For offices in the Bandra Kurla Complex,** the usual issues are cockroaches in pantries and rats in cable trays and basements. Work can be planned with the building management, outside office hours where possible.\n\n**For homes in Kherwadi, Kalanagar and nearby colonies,** start with the kitchen and the drains. After the monsoon, ask for a [mosquito control](/services/mosquito-control) check of the balcony, the overhead tank and any water collecting on the terrace.",
+      },
+    ],
+    preventionHeading: "Keeping a Bandra home or café pest-free",
+    prevention: [
+      "Have old wooden furniture checked once a year, before the monsoon.",
+      "Keep the gap under the main door closed if the building faces a food street.",
+      "Empty pots, trays and terrace corners where rainwater collects.",
+      "Don’t let cardboard and delivery boxes pile up in the store room.",
+    ],
+    costHeading: "Pest control cost in Bandra",
+    cost: [
+      "The cost depends on the pest, the size of the space and the building. **Flats** are priced by size. **Bungalows and older homes** depend on how much wood has to be treated. **Cafés, shops and offices** depend on the area, the number of kitchens or pantries, and how often you want visits.",
+      "A technician inspects first, then you get one written quote. There are no extra charges added after the work begins.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat termites in an old Bandra bungalow without damaging the furniture?", answer: "Yes. The technician first finds where the termites are entering and which pieces are affected. Treatment is then applied by drilling and injecting at those points, so polished and antique surfaces are not sprayed." },
+      { question: "Do you do pest control for restaurants on Linking Road or Carter Road?", answer: "Yes. Restaurant kitchens are usually treated after closing, using gel in food areas and bait stations outside, with a written report left on site." },
+      { question: "Which parts of Bandra do you cover?", answer: "We take bookings across Bandra West, including Pali Hill, Carter Road, Hill Road, Bandstand and Lands End, and across Bandra East, including Kherwadi, Kalanagar and the Bandra Kurla Complex." },
+    ],
+  },
+
+  malad: {
+    metaTitle: "Pest Control in Malad East & West | Free Inspection",
+    metaDescription: "Pest control in Malad East, Malad West, Malvani, Madh Island and Manori for flats, bungalows, shops and offices. Free inspection and a written quote.",
+    h1: "Pest Control in Malad East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Malad West, including Orlem, Malvani and Marve, in Malad East, including Kurar and Dindoshi, and on Madh Island and Manori. We treat flats, bungalows, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Malad is spread out. Near the station, it’s crowded buildings, markets and shops. Further west, towards Marve, Madh and Manori, it turns into fishing villages, beach bungalows, creeks and mangroves. Malad East has large housing complexes and the offices around the highway.",
+      "Because of that, pest problems in Malad depend a lot on where you are. Tell us your locality when you book, and whether the building is near the creek, the market or the highway.",
+    ],
+    localHeading: "What drives pest problems in Malad",
+    localParagraphs: [
+      "**Near the creek and the coast.** Malvani, Marve, Madh Island and Manori sit close to mangroves, creeks and the sea. That means mosquitoes after the rains, damp walls, and rats coming in from open ground. Bungalows here are often shut for weeks at a time, so a problem can grow without anyone noticing.",
+      "**Around the station and the markets.** Malad West near the station and Somwari Bazar is busy with shops, food stalls and old buildings sharing walls. Cockroaches and rats move easily from one property to the next, so a treatment works best when neighbours do theirs around the same time.",
+      "**Malad East** has big complexes near Kurar, Dindoshi and the Western Express Highway, along with offices nearby. Here, pests mostly travel through shared ducts, garbage rooms and basements.",
+    ],
+    signsHeading: "Spot the problem early in Malad",
+    signs: [
+      "Mosquitoes indoors in the evening, even with the windows shut",
+      "Droppings or a musty smell in a bungalow that’s been closed",
+      "Cockroaches in the bathroom ducts of a high-rise flat",
+      "Termite mud lines on a ground-floor wall after the monsoon",
+    ],
+    sections: [
+      {
+        heading: "Bungalows and homes on Madh Island, Manori and Marve",
+        body: "A bungalow by the sea needs more than a kitchen treatment. A visit usually covers:\n\n- **The garden, compound wall and drains,** where rats live and enter.\n- **The wooden doors, windows and furniture,** which the damp air leaves open to [termites](/services/termite-control) and [wood borers](/services/wood-borer-control).\n- **Water tanks, pots and the terrace,** for [mosquito control](/services/mosquito-control).\n\nIf the bungalow is used only on weekends or rented out for events, a treatment before each busy season is easier than clearing an infestation later. Tell us if access is by ferry or road, so the visit can be timed properly.",
+      },
+      {
+        heading: "Flats and housing societies in Malad West and Malad East",
+        body: "In a flat, start with the kitchen and bathrooms. [Cockroach gel](/services/cockroach-control) works well in kitchens because there’s no strong smell and no need to empty the whole room.\n\nIn a large society, problems in one flat often come back through the shared ducts and garbage areas. A treatment of the common areas, with residents told in advance, gives better results than flats being treated one at a time. See [general pest control](/services/general-pest-control).",
+      },
+      {
+        heading: "Shops, eateries and offices in Malad",
+        body: "For shops and eateries near the station and the markets, a regular visit is better than a one-off. Gel is used in food areas, and [rodent control](/services/rodent-control) bait stations go near the back entrance and the drain.\n\nFor offices near the highway and the business parks, treatment can be planned outside working hours with your building’s facility team, with a written report after each visit. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Malad home pest-free",
+    prevention: [
+      "Before you close a bungalow for a while, clear all food and empty the bins.",
+      "Cover water tanks and turn over pots and buckets after rain.",
+      "Seal gaps around pipes in bathroom and kitchen ducts.",
+      "Ask your society to keep the garbage room closed and cleaned daily.",
+    ],
+    costHeading: "Pest control cost in Malad",
+    cost: [
+      "The cost depends on the pest, the size of the property and where it is. **Flats** are priced by size. **Bungalows** depend on the garden, the woodwork and how many rooms are treated. **Shops and offices** depend on the area and how often you want visits.",
+      "We inspect first and then send one written quote, so you know the full cost before any work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Do you provide pest control on Madh Island and Manori?", answer: "Yes. We take bookings for bungalows and homes on Madh Island and Manori. Let us know whether the place is reached by ferry or by road, so the visit can be planned." },
+      { question: "My bungalow in Malad is closed most of the month. How do I keep pests out?", answer: "Clear all food, empty the bins and close the drains before you leave. A treatment before the monsoon and a check after it keeps rats, termites and mosquitoes under control." },
+      { question: "Which areas of Malad do you serve?", answer: "We cover Malad West, including Orlem, Malvani, Marve and Somwari Bazar, Malad East, including Kurar and Dindoshi, and Madh Island and Manori." },
+    ],
+  },
+
+  kurla: {
+    metaTitle: "Pest Control in Kurla East & West | Free Inspection",
+    metaDescription: "Pest control in Kurla East and Kurla West for flats, chawls, shops, eateries and godowns. Rat, cockroach, bed bug and mosquito treatment with a written quote.",
+    h1: "Pest Control in Kurla East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Kurla West, including LBS Marg and the area around the station, and in Kurla East, including Nehru Nagar and the area near the Kurla depot. We treat flats, chawls, shops, eateries and godowns. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kurla is one of Mumbai’s busiest junctions. Trains, buses and goods move through it all day, and old chawls, new towers, markets, workshops and godowns sit close together. For pests, that means a lot of food, a lot of shelter and a lot of ways to travel.",
+      "When you book, tell us which side of the station you’re on and whether it’s a home, a shop or a godown. The plan for each is quite different.",
+    ],
+    localHeading: "What drives pest problems in Kurla",
+    localParagraphs: [
+      "**The Mithi River and the monsoon.** Parts of Kurla close to the Mithi River are known to flood in heavy rain. Water pushes rats and cockroaches out of drains and into ground-floor homes and shops, and leaves puddles where mosquitoes breed.",
+      "**Markets, workshops and godowns.** Around the station and along LBS Marg, there are markets, small factories, garment units and storage spaces. Stored grain, cloth and cardboard attract rats and cockroaches, and pests move easily between units that share walls.",
+      "**Older housing.** Many chawls and older buildings in Kurla have shared toilets, drains and open ducts. One family treating its room helps, but results last longer when the whole floor or building is done together.",
+    ],
+    signsHeading: "Spot the problem early in Kurla",
+    signs: [
+      "Rats running along the drain line or the base of the building after rain",
+      "Gnawed sacks, cartons or cloth in a shop or godown",
+      "Cockroaches coming up from the bathroom or the shared duct",
+      "Mosquito larvae in buckets, drums or water stored for daily use",
+    ],
+    sections: [
+      {
+        heading: "Homes and chawls in Kurla West and Kurla East",
+        body: "In a room or a small flat, the kitchen and the bathroom matter most. [Cockroach gel](/services/cockroach-control) is placed in cracks and corners, so you don’t have to move everything out or leave the house.\n\nFor [bed bugs](/services/bed-bugs-control), check mattresses, cots and the gaps in the walls. Bed bugs spread easily in shared buildings, so tell neighbours if you find them. The best results come when the whole floor is treated at the same time.",
+      },
+      {
+        heading: "Shops, godowns and workshops near the station and LBS Marg",
+        body: "Stored goods need protection from rats and insects. A visit for a shop or godown usually includes:\n\n- **Bait stations along the walls and near the shutter,** for [rodent control](/services/rodent-control).\n- **A check of stacked sacks and cartons,** which should be kept off the floor and away from the walls.\n- **Gel or spray in the corners and the drain,** depending on what’s stored.\n\nIf you store food grain or packed goods, tell us beforehand, so we choose products that are safe for those areas. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Before and after the monsoon in Kurla",
+        body: "The weeks before the rain are the best time to act. Rats and cockroaches settle in before flooding pushes them indoors.\n\nAfter the rains, empty any water left in drums, tyres, pots and on the terrace, and ask for a [mosquito control](/services/mosquito-control) treatment if the building is near open drains or the river.",
+      },
+    ],
+    preventionHeading: "Keeping a Kurla home or shop pest-free",
+    prevention: [
+      "Keep stored water covered and change it every few days.",
+      "Stack sacks and boxes on pallets, away from the walls.",
+      "Close drain covers in the bathroom and kitchen at night.",
+      "Get the building’s common areas treated together with the flats.",
+    ],
+    costHeading: "Pest control cost in Kurla",
+    cost: [
+      "The cost depends on the pest and the size of the place. **Homes and rooms** are priced by size. **Shops and godowns** depend on the floor area, what’s stored and how often you want visits. **A whole building or floor** is quoted together, which is usually better value than treating one home at a time.",
+      "We inspect first and then give you one written quote. You agree to the price before the work begins.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat a godown in Kurla that stores food grain?", answer: "Yes. Tell us what’s stored when you book. Bait stations are placed along the walls and near the shutter, and only products suitable for food storage areas are used near the stock." },
+      { question: "Rats come into my ground-floor flat in Kurla every monsoon. What can I do?", answer: "Get a rodent treatment done before the rains, and seal gaps around pipes, drains and under the main door. Bait stations outside the building stop rats before they reach your home." },
+      { question: "Which parts of Kurla do you serve?", answer: "We cover Kurla West, including LBS Marg and the area around the station, and Kurla East, including Nehru Nagar and the area near the Kurla depot, along with Shanti Nagar, Shiv Srushti and Shiv Shakti Nagar." },
+    ],
+  },
 };
