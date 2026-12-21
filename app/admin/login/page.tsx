@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Lock, Loader2, Mail, ShieldCheck, UserPlus } from "lucide-react";
+import { KeyRound, Lock, Loader2, Mail, ShieldCheck, UserPlus } from "lucide-react";
 
 type SetupStatus = {
   registrationOpen: boolean;
@@ -33,6 +33,7 @@ export default function AdminLogin() {
   const [loading, setLoading] = useState(false);
   const [checkingSetup, setCheckingSetup] = useState(true);
   const [setupStatus, setSetupStatus] = useState<SetupStatus | null>(null);
+  const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -69,6 +70,16 @@ export default function AdminLogin() {
   };
 
   const registering = setupStatus?.registrationOpen === true;
+  const resettingAccess = resetting && !registering;
+  const usesSetupKey = registering || resettingAccess;
+
+  const switchMode = (reset: boolean) => {
+    setResetting(reset);
+    setError("");
+    setNotice("");
+    setPassword("");
+    setSetupKey("");
+  };
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -77,17 +88,18 @@ export default function AdminLogin() {
     setNotice("");
 
     try {
-      const response = await fetch(registering ? "/api/admin/setup" : "/api/admin/login", {
+      const endpoint = registering ? "/api/admin/setup" : resettingAccess ? "/api/admin/reset" : "/api/admin/login";
+      const response = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(registering ? { email, password, setupKey } : { email, password }),
+        body: JSON.stringify(usesSetupKey ? { email, password, setupKey } : { email, password }),
       });
       const data = await response.json();
       if (!response.ok) {
-        if (registering && (response.status === 403 || response.status === 409)) {
+        if ((registering && (response.status === 403 || response.status === 409)) || (resettingAccess && response.status === 404)) {
           setSetupStatus(await fetchSetupStatus());
         }
-        throw new Error(data.message || (registering ? "Registration failed." : "Invalid email or password."));
+        throw new Error(data.message || (registering ? "Registration failed." : resettingAccess ? "Reset failed." : "Invalid email or password."));
       }
 
       if (registering) {
@@ -95,6 +107,11 @@ export default function AdminLogin() {
         setPassword("");
         setSetupKey("");
         setNotice("Admin account created. Sign in with your new email and password.");
+      } else if (resettingAccess) {
+        setResetting(false);
+        setPassword("");
+        setSetupKey("");
+        setNotice("Admin email and password updated. Sign in with your new details.");
       } else {
         router.replace("/admin");
         router.refresh();
@@ -110,20 +127,28 @@ export default function AdminLogin() {
     && !checkingSetup
     && setupStatus !== null
     && setupStatus.authConfigured
-    && (!registering || setupStatus.setupKeyConfigured);
+    && (!usesSetupKey || setupStatus.setupKeyConfigured);
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
       <section className="w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-2xl" aria-labelledby="admin-auth-heading">
         <div className="relative bg-gray-900 p-8 text-center">
           <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full border-4 border-gray-800 bg-green-600 shadow-lg">
-            {registering ? <UserPlus size={30} className="text-white" /> : <ShieldCheck size={32} className="text-white" />}
+            {registering
+              ? <UserPlus size={30} className="text-white" />
+              : resettingAccess
+                ? <KeyRound size={30} className="text-white" />
+                : <ShieldCheck size={32} className="text-white" />}
           </div>
           <h1 id="admin-auth-heading" className="text-2xl font-bold text-white">
-            {checkingSetup ? "Admin Panel" : registering ? "Create Admin Account" : "Admin Sign In"}
+            {checkingSetup ? "Admin Panel" : registering ? "Create Admin Account" : resettingAccess ? "Reset Admin Access" : "Admin Sign In"}
           </h1>
           <p className="mt-2 text-sm text-gray-300">
-            {registering ? "One-time setup for the first administrator" : "Secure access for authorized administrators"}
+            {registering
+              ? "One-time setup for the first administrator"
+              : resettingAccess
+                ? "Set a new admin email and password"
+                : "Secure access for authorized administrators"}
           </p>
         </div>
 
@@ -147,6 +172,33 @@ export default function AdminLogin() {
               >
                 I restarted the app — check setup again
               </button>
+            </div>
+          )}
+
+          {resettingAccess && setupStatus && (
+            <div
+              className={`mb-6 rounded-xl border p-4 text-sm leading-relaxed ${setupStatus.setupKeyConfigured ? "border-amber-200 bg-amber-50 text-amber-900" : "border-red-200 bg-red-50 text-red-800"}`}
+              role={setupStatus.setupKeyConfigured ? undefined : "alert"}
+            >
+              {setupStatus.setupKeyConfigured ? (
+                <p>
+                  Enter the server&apos;s <code>ADMIN_SETUP_KEY</code> (Vercel → Project → Settings → Environment Variables). This replaces the admin email and password.
+                </p>
+              ) : (
+                <>
+                  <p>
+                    Reset is locked. Add a random <code>ADMIN_SETUP_KEY</code> of at least 32 characters to the server environment and redeploy.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={retrySetupCheck}
+                    disabled={checkingSetup}
+                    className="mt-3 font-semibold underline disabled:opacity-60"
+                  >
+                    I redeployed — check again
+                  </button>
+                </>
+              )}
             </div>
           )}
 
@@ -183,10 +235,10 @@ export default function AdminLogin() {
             </button>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-5">
-              {registering && (
+              {usesSetupKey && (
                 <div>
                   <label htmlFor="admin-setup-key" className="mb-2 block text-sm font-semibold text-gray-700">
-                    One-time setup key
+                    {registering ? "One-time setup key" : "Setup key"}
                   </label>
                   <div className="relative">
                     <ShieldCheck className="absolute left-3 top-3.5 text-gray-400" size={18} aria-hidden="true" />
@@ -210,7 +262,7 @@ export default function AdminLogin() {
 
               <div>
                 <label htmlFor="admin-email" className="mb-2 block text-sm font-semibold text-gray-700">
-                  Email address
+                  {resettingAccess ? "New email address" : "Email address"}
                 </label>
                 <div className="relative">
                   <Mail className="absolute left-3 top-3.5 text-gray-400" size={18} aria-hidden="true" />
@@ -231,7 +283,7 @@ export default function AdminLogin() {
 
               <div>
                 <label htmlFor="admin-password" className="mb-2 block text-sm font-semibold text-gray-700">
-                  Password
+                  {resettingAccess ? "New password" : "Password"}
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-3.5 text-gray-400" size={18} aria-hidden="true" />
@@ -239,17 +291,17 @@ export default function AdminLogin() {
                     id="admin-password"
                     name="password"
                     type="password"
-                    autoComplete={registering ? "new-password" : "current-password"}
-                    minLength={registering ? 12 : 1}
+                    autoComplete={usesSetupKey ? "new-password" : "current-password"}
+                    minLength={usesSetupKey ? 12 : 1}
                     maxLength={72}
                     required
                     value={password}
                     onChange={(event) => setPassword(event.target.value)}
                     className="w-full rounded-xl border border-gray-200 bg-gray-50 py-3 pl-10 pr-4 text-gray-900 outline-none transition focus:bg-white focus:ring-2 focus:ring-green-500"
-                    placeholder={registering ? "At least 12 characters" : "Enter your password"}
+                    placeholder={usesSetupKey ? "At least 12 characters" : "Enter your password"}
                   />
                 </div>
-                {registering && <p className="mt-2 text-xs text-gray-500">Use at least 12 characters. A longer passphrase is recommended.</p>}
+                {usesSetupKey && <p className="mt-2 text-xs text-gray-500">Use at least 12 characters. A longer passphrase is recommended.</p>}
               </div>
 
               <button
@@ -259,12 +311,24 @@ export default function AdminLogin() {
               >
                 {loading
                   ? <Loader2 className="animate-spin" size={20} />
-                  : registering && !setupStatus?.setupKeyConfigured
+                  : usesSetupKey && !setupStatus?.setupKeyConfigured
                     ? "Setup Key Required"
                     : registering
                       ? "Create Admin Account"
-                      : "Sign In Securely"}
+                      : resettingAccess
+                        ? "Reset Admin Access"
+                        : "Sign In Securely"}
               </button>
+
+              {setupStatus && !registering && (
+                <button
+                  type="button"
+                  onClick={() => switchMode(!resettingAccess)}
+                  className="w-full text-center text-sm font-semibold text-green-700 underline-offset-2 hover:underline focus:outline-none focus:ring-2 focus:ring-green-500"
+                >
+                  {resettingAccess ? "Back to sign in" : "Forgot email or password?"}
+                </button>
+              )}
             </form>
           )}
         </div>
