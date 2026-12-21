@@ -1955,4 +1955,172 @@ export const AREA_CONTENT: Record<string, AreaContent> = {
       { question: "Which parts of Sion do you serve?", answer: "We cover Sion East, including Pratiksha Nagar and Sion Koliwada, and Sion West, including the area around Sion Hospital, as well as Sion Circle, the railway colony, Samarth Nagar, Sardar Nagar and Siddharth Nagar." },
     ],
   },
+
+  matunga: {
+    metaTitle: "Pest Control in Matunga East & West | Free Inspection",
+    metaDescription: "Pest control in Matunga East and West, around King’s Circle and the market, for old buildings, flats, cafés, hostels and shops. Written quote first.",
+    h1: "Pest Control in Matunga East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Matunga East, around King’s Circle, the market and the college campuses, and in Matunga West, near Matunga Road station. We treat flats in old and new buildings, cafés and eateries, hostels and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Matunga is one of the city’s older planned neighbourhoods. Its tree-lined streets have many buildings that are 60 years old or more, with wooden windows, long corridors and deep cupboards. Around them are small cafés, flower and vegetable stalls, colleges and student hostels.",
+      "Old wood, food and constant movement of people are what decide pest problems here. When you book, tell us the age of the building and whether there’s a café, market or hostel close by.",
+    ],
+    localHeading: "What drives pest problems in Matunga",
+    localParagraphs: [
+      "**Old buildings and old wood.** Many Matunga homes still have their original teak doors, window frames, built-in cupboards and family furniture. Over the years, **termites** come up through walls from the soil, and **wood borers** settle in furniture. Old books, papers and stored clothes in closed cupboards attract **silverfish**.",
+      "**Cafés and the market.** The streets around King’s Circle and the station are full of small cafés, sweet shops and grocers, and the market near Matunga station sells flowers, fruit and vegetables every morning. Kitchens work from early morning, and leftover produce draws rats and cockroaches into nearby lanes.",
+      "**Students and hostels.** The college campuses in Matunga East bring hostels, paying-guest rooms and frequent changes of tenant. That is how **bed bugs** spread: in bags, mattresses and second-hand furniture that moves from room to room.",
+    ],
+    signsHeading: "Spot the problem early in Matunga",
+    signs: [
+      "Fine wood dust below an old cupboard, bed or window frame",
+      "Small silver insects when you open a cupboard of old books or saris",
+      "Bites at night in a hostel or PG room",
+      "Cockroaches near the kitchen drain in the early morning",
+    ],
+    sections: [
+      {
+        heading: "Old flats and family homes in Matunga",
+        body: "Older homes are inspected room by room before anything is treated. The technician looks at:\n\n- **Door and window frames, built-in cupboards and the base of walls** for [termites](/services/termite-control). Treatment is injected into the affected points, without spraying furniture.\n- **Beds, chairs and heirloom pieces** for the pinholes and powder of [wood borers](/services/wood-borer-control).\n- **Cupboards with books, documents and clothes** for [silverfish](/services/silverfish-control).\n\nFamilies who prefer milder products can ask for [herbal pest control](/herbal-pest-control) for kitchens and light problems.",
+      },
+      {
+        heading: "Cafés, sweet shops and market stalls",
+        body: "Matunga’s cafés open early and run all day, so treatment is usually done after the last service, with time to clean before the next morning. The usual trouble spots are the gap behind the griddle and stoves, the batter and flour store, and the drain by the washing area.\n\nGel is used in food areas, and [rodent control](/services/rodent-control) boxes are fixed by the back door and the drain. For stalls and grocers near the market, clearing leftover produce before closing makes every treatment last longer. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Hostels, PGs and student rooms",
+        body: "Bed bugs are the most common hostel problem. Every bed, mattress, cupboard and crack in the room is treated, and a second visit about two weeks later catches the bugs that hatch afterwards.\n\nHostel and PG owners save money by checking rooms between tenants rather than waiting for complaints. See [bed bug control](/services/bed-bugs-control). Students moving in should check the seams of any used mattress before unpacking.",
+      },
+    ],
+    preventionHeading: "Keeping a Matunga home pest-free",
+    prevention: [
+      "Air out cupboards with books and clothes every few weeks.",
+      "Have old wooden furniture checked before every monsoon.",
+      "Don’t bring used mattresses or furniture home without checking the seams.",
+      "Keep flour, rice and batter in sealed containers.",
+    ],
+    costHeading: "Pest control cost in Matunga",
+    cost: [
+      "In an old Matunga flat, the woodwork usually decides the price. A cockroach treatment alone is quick, while **termite or wood borer** work depends on how many frames and pieces of furniture are affected. **Cafés** are normally on a monthly plan. **Hostels** are priced by the number of rooms and beds.",
+      "The technician explains what was found and what needs treating, then sends the written quote. Work begins only once you agree.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat termites in an old Matunga building without damaging the teak?", answer: "Yes. The technician finds the points where termites are entering, then drills small holes and injects the treatment there. Polished teak doors and furniture are not sprayed, and the holes are sealed afterwards." },
+      { question: "Do you do pest control for cafés near King’s Circle?", answer: "Yes. Kitchens are treated after the last service, with gel near food and bait boxes outside. Most cafés choose a monthly visit, with a written report each time." },
+      { question: "Which parts of Matunga do you serve?", answer: "We cover Matunga East, including King’s Circle, the market and the college area, and Matunga West, near Matunga Road station." },
+    ],
+  },
+
+  parel: {
+    metaTitle: "Pest Control in Parel & Lalbaug | Free Inspection",
+    metaDescription: "Pest control in Parel and Lalbaug for chawls, new towers, lodges near the hospitals, spice shops and offices. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Parel & Lalbaug",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Parel and Lalbaug, including the area around the hospitals, the old chawls, the new towers built on former mill land and the shops of Lalbaug market. We treat flats, rooms, lodges, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Parel and Lalbaug were once the heart of Mumbai’s textile mills. Today, old chawls stand next to new towers, and the large hospitals in Parel bring patients and families from all over India, many of whom stay in rooms and lodges nearby.",
+      "That mix shapes pest problems here. When you book, tell us whether it’s a chawl room, a tower flat, a lodge, a shop or an office.",
+    ],
+    localHeading: "What drives pest problems in Parel and Lalbaug",
+    localParagraphs: [
+      "**Lodges and rented rooms near the hospitals.** The hospital area in Parel has many lodges, guest rooms and rented flats used by visiting families. People arrive with luggage from different cities and stay for weeks, then leave. That steady turnover is how **bed bugs** move from room to room.",
+      "**Chawls and old buildings.** Lalbaug and Parel still have many chawls with shared toilets, corridors and drains. Cockroaches and rats move along the shared walls and pipes, so one room treated alone often gets them back from the next.",
+      "**Spice shops and food.** Lalbaug is known for its spice and masala shops, along with sweet shops and eateries. Stored spices, grains and flour attract **stored-product insects** such as beetles and moths, while food waste brings rats and cockroaches.",
+    ],
+    signsHeading: "Spot the problem early in Parel",
+    signs: [
+      "Bites at night, or small dark spots on mattress and sofa seams",
+      "Tiny beetles or moths in stored spices, flour or grains",
+      "Cockroaches along the chawl corridor or the shared toilet",
+      "Rats near the garbage area or the building’s drain line",
+    ],
+    sections: [
+      {
+        heading: "Lodges, guest rooms and rented flats near the hospitals",
+        body: "Rooms used by a new family every few weeks need regular checks, not just a treatment when someone complains. A [bed bug](/services/bed-bugs-control) treatment covers every bed, mattress, sofa, cupboard and crack in the room, with a follow-up visit to catch bugs that hatch later.\n\nLodge owners can plan treatments between bookings. Families staying near the hospitals can keep luggage off the floor and away from the bed, and check mattress seams on the first night.",
+      },
+      {
+        heading: "Chawls and old buildings in Lalbaug and Parel",
+        body: "In a chawl room, the kitchen corner and the drain matter most. [Cockroach gel](/services/cockroach-control) is placed in cracks, so you don’t need to empty the room or stay away for long.\n\nBecause rooms share corridors, toilets and pipes, the best results come when the whole floor is treated on the same day. [Rodent control](/services/rodent-control) bait boxes along the outside of the building stop rats before they reach the rooms.",
+      },
+      {
+        heading: "Spice shops, eateries and offices",
+        body: "For spice and grain shops, stock should be checked for small beetles and moths, kept in sealed containers and rotated so old stock doesn’t sit for months. Only products suitable for food storage areas are used near the stock, and bait is placed outside.\n\nNew towers and offices on former mill land usually need pantry treatment and rodent checks in basements and service areas, planned with the facility team. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Parel home or shop pest-free",
+    prevention: [
+      "Keep luggage off the floor and away from beds in rented rooms.",
+      "Store spices, flour and grain in sealed containers and use older stock first.",
+      "Ask neighbours on the same floor to treat their rooms on the same day.",
+      "Keep the garbage area covered and cleared every day.",
+    ],
+    costHeading: "Pest control cost in Parel and Lalbaug",
+    cost: [
+      "A **single room or chawl unit** is a small job, but a whole floor done together is better value and lasts longer. **Lodges and guest rooms** are priced by the number of rooms and beds, and many owners choose a regular schedule. **Shops** depend on the stock and space, and **tower flats and offices** on size and the number of visits.",
+      "The price is given in writing after the inspection, and the work is done only after you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "I run a lodge near the Parel hospitals. How often should rooms be treated for bed bugs?", answer: "Rooms with frequent guests should be checked regularly, ideally between bookings, rather than only after a complaint. A full treatment includes a follow-up visit about two weeks later." },
+      { question: "There are small beetles in my spice shop in Lalbaug. Can you help?", answer: "Yes. Affected stock is identified and separated first. Only products suitable for food storage areas are used near the stock, and good storage habits are explained to stop them returning." },
+      { question: "Which parts of Parel do you serve?", answer: "We cover Parel, Upper Parel and Lalbaug, including the hospital area, Saidham Nagar and Sindhu Nagar." },
+    ],
+  },
+
+  byculla: {
+    metaTitle: "Pest Control in Byculla East & West | Free Inspection",
+    metaDescription: "Pest control in Byculla East and West for old buildings, chawls, new towers, shops and the market area. Free inspection and a fixed written quote.",
+    h1: "Pest Control in Byculla East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Byculla East and Byculla West, including the area around the station, the market and the zoo garden, the old buildings and chawls, and the new towers. We treat flats, rooms, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Byculla is one of Mumbai’s oldest neighbourhoods. Century-old buildings, chawls, churches and mosques stand beside new residential towers, a busy market and the large green space of the zoo garden.",
+      "When you book, tell us the age of the building and how close it is to the market or the garden. In Byculla, both make a real difference to the pests you see.",
+    ],
+    localHeading: "What drives pest problems in Byculla",
+    localParagraphs: [
+      "**Very old buildings.** Many of Byculla’s residential buildings are decades old, some much older, with wooden floors, staircases, beams and doors. Damp walls and old wood are where **termites** and **wood borers** thrive, and old pipework lets cockroaches move between floors.",
+      "**The market area.** Byculla’s market and the shops around it handle large amounts of fruit and vegetables. Leftover produce and waste bring rats, cockroaches and flies into the lanes and buildings nearby.",
+      "**Green space and new towers.** The zoo garden is one of the city’s largest green spaces. Trees and damp ground near it mean more mosquitoes and rats in buildings on its edges. In the new towers, pests mostly travel through shafts, chutes and basement car parks.",
+    ],
+    signsHeading: "Spot the problem early in Byculla",
+    signs: [
+      "Hollow-sounding stairs or floorboards in an old building",
+      "Rats near ground-floor shops or the building’s rear lane",
+      "Flies and cockroaches in buildings close to the market",
+      "Mosquitoes indoors in the evening near the garden",
+    ],
+    sections: [
+      {
+        heading: "Old buildings and chawls in Byculla",
+        body: "In old buildings, the woodwork needs as much attention as the kitchen. A visit covers:\n\n- **Wooden floors, staircases, beams and doors** for [termites](/services/termite-control) and [wood borers](/services/wood-borer-control), treated by injection where needed.\n- **Kitchen and bathroom pipes** for cockroaches, with [cockroach gel](/services/cockroach-control) in the cracks.\n- **Shared corridors, staircases and toilets,** which should be treated with the rooms for lasting results.",
+      },
+      {
+        heading: "Shops and stalls near Byculla market",
+        body: "Near the market, rats and cockroaches travel easily from one shop to another. Regular visits work better than a spray once a year. Gel is used near food and goods, and [rodent control](/services/rodent-control) bait boxes are fixed near the shutter and the drain.\n\nClearing leftover produce and waste before closing makes every treatment last longer. Visits can be scheduled outside trading hours, with a written report each time. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "New towers and homes near the zoo garden",
+        body: "In towers, cockroaches and rats move through shafts, chutes and basements. Treating your flat helps, but the society treating shafts and common areas at the same time makes the result last.\n\nFor buildings near the garden, [mosquito control](/services/mosquito-control) and removing standing water from balconies, terraces and pots are especially important during and after the monsoon.",
+      },
+    ],
+    preventionHeading: "Keeping a Byculla home pest-free",
+    prevention: [
+      "Get old wooden floors and staircases checked once a year.",
+      "Close windows at dusk if you live near the garden.",
+      "Keep garbage covered, especially in buildings near the market.",
+      "Seal gaps around pipes in kitchens and bathrooms.",
+    ],
+    costHeading: "Pest control cost in Byculla",
+    cost: [
+      "In Byculla’s older buildings, the amount of woodwork to be treated is usually the biggest factor in the price. A **flat in a new tower** is quicker, and is priced on rooms and pest. **Shops near the market** are usually best on a monthly plan. **Whole buildings or floors** can be quoted together.",
+      "After the inspection, you get the price in writing and decide whether to go ahead. There are no charges added once work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat termites in an old Byculla building with wooden floors?", answer: "Yes. The technician finds where the termites are and how they’re entering, then injects the treatment at those points. Floors and staircases don’t need to be removed." },
+      { question: "My shop is near Byculla market and rats keep coming back. What should I do?", answer: "A regular plan works best near the market. Bait boxes are fixed outside, entry gaps are sealed, and clearing waste before closing stops rats from being drawn back." },
+      { question: "Which parts of Byculla do you serve?", answer: "We cover Byculla East and Byculla West, including the area around the station, the market and the zoo garden." },
+    ],
+  },
 };
