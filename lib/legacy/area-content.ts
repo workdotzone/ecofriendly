@@ -31,6 +31,510 @@ export type AreaContent = {
 export const AREA_CONTENT_UPDATED = "2026-12-19";
 
 export const AREA_CONTENT: Record<string, AreaContent> = {
+  "navi-mumbai": {
+    metaTitle: "Pest Control in Navi Mumbai | All Nodes | Free Inspection",
+    metaDescription: "Pest control across Navi Mumbai, from Airoli and Vashi to Belapur, Kharghar, Panvel and Ulwe. Homes, societies, offices and godowns. Free inspection.",
+    h1: "Pest Control in Navi Mumbai",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Navi Mumbai, from Airoli, Ghansoli and Kopar Khairane in the north, through Vashi, Sanpada and Nerul, to Seawoods, Belapur, Kharghar, Kalamboli, Panvel and Ulwe in the south. We treat flats, housing societies, bungalows, offices, shops and godowns. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Navi Mumbai was planned as a city of separate nodes, each with its own sectors, station and market. Some nodes, like Vashi, are now decades old, while others, like Ulwe, are still filling up with new towers. Almost all of them sit between the creek and its mangroves on one side and the Parsik hills on the other.",
+      "That means pest problems in Navi Mumbai depend a lot on the node and the age of your building. On this page you’ll find the general picture, and each node has its own page with local detail.",
+    ],
+    localHeading: "What drives pest problems across Navi Mumbai",
+    localParagraphs: [
+      "**Mangroves and the creek.** Most western sectors, from Airoli to Belapur, face the creek and its mangroves. They bring mosquitoes for much of the year and rats along the edges of the wetland.",
+      "**Older CIDCO buildings.** The first nodes, such as Vashi, Nerul and parts of Kopar Khairane, have buildings from the city’s early years. Cracked slabs, patched plumbing and open pipe sleeves let cockroaches and ants move between floors.",
+      "**Markets, industry and new construction.** The wholesale market in Vashi and Turbhe, the industrial belt along the Thane–Belapur road and the warehouses around Kalamboli all support large rat populations. In newer nodes like Ulwe and Kharghar’s outer sectors, construction sites push rats and termites into finished buildings.",
+    ],
+    signsHeading: "Spot the problem early in Navi Mumbai",
+    signs: [
+      "Evening mosquitoes in sectors that face the mangroves",
+      "Cockroaches coming up through cracks in an older building’s floors",
+      "Rats in the basement or compound of a new tower near construction",
+      "Small beetles in rice, flour or dal bought in bulk",
+    ],
+    sections: [
+      {
+        heading: "Pest control in each Navi Mumbai node",
+        body: "Each node has its own page with local advice:\n\n- **North:** [Airoli](/pest-control-airoli), [Ghansoli](/pest-control-ghansoli) and [Kopar Khairane](/pest-control-kopar-khairane).\n- **Central:** [Vashi](/pest-control-vashi), [Sanpada and Juinagar](/pest-control-sanpada), [Nerul](/pest-control-nerul) and [Seawoods](/pest-control-seawoods).\n- **South:** [CBD Belapur](/pest-control-belapur), [Kharghar](/pest-control-kharghar), [Kamothe](/pest-control-kamothe), [Kalamboli](/pest-control-kalamboli), [Panvel](/pest-control-panvel) and [Ulwe](/pest-control-ulwe).",
+      },
+      {
+        heading: "Housing societies in older and newer nodes",
+        body: "In older CIDCO buildings, treatment focuses on cracks, ducts and pipe sleeves, and on getting neighbouring flats done together. In newer towers, it’s about shafts, garbage chutes, basements and termites in fresh woodwork.\n\nMost societies get better results, and a lower cost per flat, by booking a whole-building treatment. See [cockroach control](/services/cockroach-control) and [termite control](/services/termite-control).",
+      },
+      {
+        heading: "Offices, shops and godowns",
+        body: "Offices along the Thane–Belapur road and in Belapur, shops in the sector markets and godowns near the wholesale market and Kalamboli need a regular plan. That usually means bait boxes outside, gel in pantries and food areas, and a written report after each visit. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Navi Mumbai home pest-free",
+    prevention: [
+      "Fit window mesh in flats that face the mangroves.",
+      "Seal open pipe sleeves and floor cracks in older buildings.",
+      "Store bulk rice, flour and dal in sealed containers.",
+      "Ask your society to treat basements and garbage areas regularly.",
+    ],
+    costHeading: "Pest control cost in Navi Mumbai",
+    cost: [
+      "The price depends on the node only as much as it affects the work: an older Vashi flat with cracks and ducts takes longer than a new Ulwe flat, while a new tower may need termite treatment. **Flats** are priced on rooms and pests, **societies** on the whole building, and **offices and godowns** on area and visits.",
+      "Wherever you are in Navi Mumbai, we inspect first and send one written quote. Work starts only once you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Which parts of Navi Mumbai do you cover?", answer: "We cover all the main nodes, including Airoli, Ghansoli, Kopar Khairane, Vashi, Sanpada, Juinagar, Nerul, Seawoods, CBD Belapur, Kharghar, Kamothe, Kalamboli, Panvel and Ulwe." },
+      { question: "Why are mosquitoes worse in some Navi Mumbai sectors?", answer: "Sectors facing the creek and mangroves have standing water and wetland nearby. Window mesh, removing standing water and a mosquito treatment around the building help most." },
+      { question: "Can our whole Navi Mumbai society be treated together?", answer: "Yes. A society can book a whole-building treatment covering flats, shafts, basements and garbage areas, usually at a lower cost per flat." },
+    ],
+  },
+
+  belapur: {
+    metaTitle: "Pest Control in CBD Belapur | Free Inspection",
+    metaDescription: "Pest control in CBD Belapur for flats, hillside bungalows, government and corporate offices, and homes near the creek. Free inspection and written quote.",
+    h1: "Pest Control in CBD Belapur",
+    quickAnswer: "Eco-Friendly Pests provides pest control across CBD Belapur, from the office sectors near the station to the bungalows on the hill, the residential sectors and Shahbaz village. We treat flats, bungalows, offices and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "CBD Belapur was planned as Navi Mumbai’s business district. Government offices, corporate buildings and the station complex sit in the centre, bungalows and housing climb the green hill behind them, and the creek and mangroves lie to the west.",
+      "When you book, tell us your sector and whether it’s an office, a flat or a bungalow on the hill.",
+    ],
+    localHeading: "What drives pest problems in Belapur",
+    localParagraphs: [
+      "**Offices and canteens.** Large government and corporate buildings have canteens, pantries and record rooms. Rats nest in basements and among stored files, and cockroaches live in pantry cabinets and cable trays.",
+      "**The hill.** Homes and bungalows on the hillside are surrounded by trees and open land. That brings termites, rats and, in the monsoon, damp walls and more insects.",
+      "**The creek and the old village.** Sectors near the creek and the jetty, where water taxis now run to Mumbai, face mosquitoes from the mangroves. Shahbaz village, with older homes and narrow lanes, sees rats and cockroaches move between houses. The ruins of the old fort on the hill are surrounded by scrub that shelters rats close to nearby homes.",
+    ],
+    signsHeading: "Spot the problem early in Belapur",
+    signs: [
+      "Gnawed files or droppings in an office record room",
+      "Termite mud tubes on a hillside bungalow’s walls",
+      "Mosquitoes indoors in the evening in creek-side sectors",
+      "Cockroaches in an office pantry or canteen",
+    ],
+    sections: [
+      {
+        heading: "Government and corporate offices",
+        body: "Belapur’s office blocks include large government buildings where paper records are kept for years. Rats and silverfish both damage files, so record rooms get extra attention. Offices need a regular plan, usually after hours, covering pantries, canteens, washrooms, record rooms, ceilings and basements. [Rodent control](/services/rodent-control) protects files and cables, and a written report is left after each visit. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Bungalows and homes on the hill",
+        body: "Bungalows are checked inside and out: the compound, garden, foundation and all woodwork. [Termite](/services/termite-control) treatment is injected where they’re found, and a soil treatment around the foundation helps keep them out. Rodent boxes go along the compound wall.",
+      },
+      {
+        heading: "Flats in the residential sectors and Shahbaz village",
+        body: "In flats, [cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks, and sectors near the creek benefit from window mesh and [mosquito control](/services/mosquito-control). In the village lanes, treating neighbouring homes together works best.",
+      },
+    ],
+    preventionHeading: "Keeping a Belapur home or office pest-free",
+    prevention: [
+      "Store office files in closed cabinets, off the floor.",
+      "Keep hillside gardens trimmed back from the walls.",
+      "Fit window mesh in sectors facing the creek.",
+      "Clear canteen waste at the end of every day.",
+    ],
+    costHeading: "Pest control cost in Belapur",
+    cost: [
+      "A Belapur **office** quote lists the floors, canteens and record rooms covered and the number of visits a year, which is what most admin departments need for approval. A **hillside bungalow** is priced on its garden, compound and woodwork, while a **sector flat** is priced on its rooms and the pest.",
+      "For government and corporate clients, the quote can be addressed to the department or company, and work is booked once it is approved.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you treat a government office in CBD Belapur after hours?", answer: "Yes. Visits are planned after hours or at weekends, covering pantries, canteens, record rooms and basements, with a written report each time." },
+      { question: "Do you treat bungalows on the Belapur hill for termites?", answer: "Yes. The house, garden and foundation are inspected, termites are treated by injection, and a soil treatment can help keep them out." },
+      { question: "Which parts of Belapur do you serve?", answer: "We cover CBD Belapur’s office and residential sectors, the hillside, the creek-side sectors and Shahbaz village." },
+    ],
+  },
+
+  ghansoli: {
+    metaTitle: "Pest Control in Ghansoli | Free Inspection",
+    metaDescription: "Pest control in Ghansoli for CIDCO flats, new towers, village homes and offices on the Thane–Belapur road. Rat, cockroach and mosquito treatment. Free quote.",
+    h1: "Pest Control in Ghansoli",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Ghansoli, including the CIDCO sectors, the newer towers, Ghansoli and Savli villages, and the offices along the Thane–Belapur road. We treat flats, housing societies, homes, offices and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Ghansoli lies between Airoli and Kopar Khairane. Its sectors mix CIDCO housing, newer towers and old villages, with the creek and mangroves to the west and large corporate campuses and industrial units along the Thane–Belapur road to the east.",
+      "When you book, tell us your sector and whether you’re near the creek, the village or the road.",
+    ],
+    localHeading: "What drives pest problems in Ghansoli",
+    localParagraphs: [
+      "**The creek side.** Western sectors face the mangroves and the creek bunds, which bring mosquitoes and rats close to homes. In the monsoon, low corners of these sectors can hold water for days.",
+      "**Villages and new sectors side by side.** Ghansoli and Savli villages have older homes with shared walls and lanes, while new towers stand on recently opened land. Rats and termites move from open plots into new buildings.",
+      "**Offices and industry.** The corporate campuses and units along the Thane–Belapur road have canteens, pantries and stores that need regular pest control, and food waste from them attracts rats.",
+    ],
+    signsHeading: "Spot the problem early in Ghansoli",
+    signs: [
+      "Mosquitoes in flats facing the mangroves",
+      "Termite mud lines in a new flat’s cupboards",
+      "Rats in the society compound near an open plot",
+      "Cockroaches in office pantries or canteens",
+    ],
+    sections: [
+      {
+        heading: "Flats and towers in the Ghansoli sectors",
+        body: "In newer towers, ask the society to treat shafts, basements and garbage rooms, and check new woodwork for [termites](/services/termite-control). In older CIDCO buildings, [cockroach gel](/services/cockroach-control) goes into cracks and ducts. Window mesh and [mosquito control](/services/mosquito-control) help in creek-side sectors.",
+      },
+      {
+        heading: "Homes in Ghansoli and Savli villages",
+        body: "Ghansoli village and Savli grew long before the CIDCO sectors, and many homes have been extended floor by floor over the years, with shared staircases and drains. Treating neighbours together gives the best results. Bait boxes outside and sealed gaps under doors keep rats out. See [rodent control](/services/rodent-control).",
+      },
+      {
+        heading: "Offices and units on the Thane–Belapur road",
+        body: "Corporate campuses and industrial units need a regular plan covering canteens, pantries, stores and basements, with written reports for audits. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Ghansoli home pest-free",
+    prevention: [
+      "Fit window mesh if your flat faces the creek.",
+      "Check new cupboards and doors for termite signs in the first year.",
+      "Keep the society compound clear of debris near open plots.",
+      "Treat village homes in the same lane together.",
+    ],
+    costHeading: "Pest control cost in Ghansoli",
+    cost: [
+      "A **new tower flat** with termites in fresh woodwork costs more than a simple cockroach visit. In **Ghansoli and Savli villages**, a few neighbouring homes booking together share the travel and get better results. **Offices and units** on the Thane–Belapur road usually take an annual contract.",
+      "The technician explains what was found in your sector and sends the figure in writing. Work is scheduled after your yes.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "My new flat in Ghansoli has termites. Is that common?", answer: "Yes, in newer sectors built on open land, termites in the soil can reach new buildings quickly. Treatment is injected at entry points, and woodwork is checked." },
+      { question: "Do you provide pest control for offices on the Thane–Belapur road?", answer: "Yes. Canteens, pantries, stores and basements are covered on a regular plan, with a written report after each visit." },
+      { question: "Which parts of Ghansoli do you serve?", answer: "We cover the Ghansoli sectors, the newer towers, Ghansoli and Savli villages, and the offices and units along the Thane–Belapur road." },
+    ],
+  },
+
+  kalamboli: {
+    metaTitle: "Pest Control in Kalamboli | Free Inspection",
+    metaDescription: "Pest control in Kalamboli for CIDCO flats, societies, warehouses, the steel market area and shops near the highway junction. Free inspection and quote.",
+    h1: "Pest Control in Kalamboli",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Kalamboli, including the residential sectors, Roadpali, the steel market and warehouse area, and the shops near the highway junction. We treat flats, housing societies, warehouses, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kalamboli sits at one of the busiest road junctions in the region, where the Mumbai–Pune Expressway and the highways meet. It is known for its large iron and steel market, and for warehouses and transport yards, alongside CIDCO residential sectors and Roadpali.",
+      "If you call about a warehouse, have the floor area and the goods stored ready. For a home, your sector number and floor are enough to start.",
+    ],
+    localHeading: "What drives pest problems in Kalamboli",
+    localParagraphs: [
+      "**Warehouses and transport yards.** Warehouses store goods, packaging and sometimes food, and transport yards bring trucks and roadside eateries. Rats thrive on both.",
+      "**Waterlogging.** Some Kalamboli sectors are known for waterlogging in heavy rain, when the drains can’t keep up. Ground-floor flats and shops take in rats looking for dry ground, and the pools left behind feed mosquitoes for weeks.",
+      "**Residential sectors.** CIDCO buildings and newer societies have shafts, ducts and garbage areas where cockroaches and rats move between flats. Because the sectors sit so close to the junction and the yards, rats that live around the warehouses often forage into the nearest housing at night.",
+    ],
+    signsHeading: "Spot the problem early in Kalamboli",
+    signs: [
+      "Droppings among wooden pallets that haven’t been moved for weeks",
+      "Gnawed packaging in a warehouse",
+      "Mosquitoes indoors after the monsoon",
+      "Cockroaches in kitchen or bathroom ducts",
+    ],
+    sections: [
+      {
+        heading: "Warehouses and businesses near the junction",
+        body: "Steel itself doesn’t feed pests, but the yards around it do: wooden pallets and dunnage, cardboard wrapping, workers’ tiffins and the dhabas where truck crews eat. Rats nest under stacked pallets that sit untouched for weeks, so moving and checking them regularly matters as much as the bait.\n\nWarehouses need bait boxes around the outside wall and near loading bays, stock on pallets away from walls, and regular visits with written reports. Roadside eateries and the lodges and rest rooms used by drivers need gel near food, bait outside and [bed bug](/services/bed-bugs-control) checks of the beds. See [rodent control](/services/rodent-control) and [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes in low-lying sectors",
+        body: "Before the monsoon, seal gaps under doors and around pipes, raise stored goods and get a rodent treatment. After flooding, check for droppings and remove standing water, then book a [mosquito control](/services/mosquito-control) treatment.",
+      },
+      {
+        heading: "Flats and societies in Kalamboli and Roadpali",
+        body: "[Cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks without spraying, and the society can treat ducts and garbage areas together for lasting results.",
+      },
+    ],
+    preventionHeading: "Keeping a Kalamboli home or warehouse pest-free",
+    prevention: [
+      "Raise ground-floor storage before the monsoon.",
+      "Keep warehouse loading doors closed when not in use.",
+      "Empty standing water quickly after rain.",
+      "Ask the society to clean garbage areas daily.",
+    ],
+    costHeading: "Pest control cost in Kalamboli",
+    cost: [
+      "For a **yard or warehouse**, the number of loading bays and the perimeter length decide how many bait points are needed, and that sets the price. A **sector flat** is a short visit priced on rooms and pest.",
+      "Business clients receive a written proposal with the bait map and visit schedule; homes get a simple written price. Either way, you approve before work starts.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Can you provide pest control for a warehouse in Kalamboli?", answer: "Yes. Bait boxes are placed around the walls and loading bays, stock is checked, and a written report is left after each visit." },
+      { question: "Our Kalamboli sector floods every monsoon and rats come in. What helps?", answer: "Seal gaps before the rain, raise stored goods and get a rodent treatment with bait boxes outside. Check for droppings after any flooding." },
+      { question: "Which parts of Kalamboli do you serve?", answer: "We cover the Kalamboli residential sectors, Roadpali, the steel market and warehouse area, and the area near the highway junction." },
+    ],
+  },
+
+  "kopar-khairane": {
+    metaTitle: "Pest Control in Kopar Khairane | Free Inspection",
+    metaDescription: "Pest control in Kopar Khairane for older CIDCO flats, societies, village homes, shops and offices. Cockroach, rat and termite treatment. Free inspection.",
+    h1: "Pest Control in Kopar Khairane",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Kopar Khairane, from the older CIDCO sectors near the station to the newer sectors, Khairane village and the offices on the Thane–Belapur road. We treat flats, housing societies, homes, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Kopar Khairane is one of Navi Mumbai’s older residential nodes, with many CIDCO buildings from the 1990s, sector markets, the old village and the busy Thane–Belapur road with its offices and industry.",
+      "Older buildings are the main story here. When you book, tell us your sector and roughly how old the building is.",
+    ],
+    localHeading: "What drives pest problems in Kopar Khairane",
+    localParagraphs: [
+      "**Older CIDCO buildings.** Many buildings here are a few decades old. Cracks in slabs, leaking ducts and open pipe sleeves let cockroaches and ants move between flats, and damp walls attract silverfish.",
+      "**Sector markets.** Each sector has its own market with grocers, vegetable stalls and eateries. Food waste draws rats and cockroaches to nearby buildings.",
+      "**The village and the road.** Khairane village’s older homes share walls and lanes. Offices and industrial units along the Thane–Belapur road need regular pest control for canteens and stores.",
+    ],
+    signsHeading: "Spot the problem early in Kopar Khairane",
+    signs: [
+      "Cockroaches coming through floor or wall cracks",
+      "Ants trailing in from a duct or pipe sleeve",
+      "Silverfish in damp cupboards",
+      "Rats near the sector market or garbage point",
+    ],
+    sections: [
+      {
+        heading: "Flats in older CIDCO buildings",
+        body: "Many of these buildings were among the first CIDCO housing in the node, and their terraces, ducts and plumbing have been repaired many times. Leaks from the terrace keep top-floor walls damp, and ground-floor shops added later share walls with the flats above. Cracks, ducts and pipe sleeves are sealed or treated first. [Cockroach gel](/services/cockroach-control) and [ant control](/services/ant-control) target where they enter, and damp cupboards are checked for [silverfish](/services/silverfish-control). Neighbouring flats treated together give longer-lasting results.",
+      },
+      {
+        heading: "Shops and eateries in the sector markets",
+        body: "Gel near food, bait boxes outside and waste cleared before closing. Regular visits work better than a single spray. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Village homes and offices",
+        body: "In Khairane village, treating neighbours together and sealing gaps under doors keeps rats out. Offices on the Thane–Belapur road are treated after hours, with canteens, pantries and stores covered and a written report left each visit.",
+      },
+    ],
+    preventionHeading: "Keeping a Kopar Khairane home pest-free",
+    prevention: [
+      "Seal cracks and open pipe sleeves with filler.",
+      "Fix leaking ducts quickly to keep walls dry.",
+      "Air out damp cupboards in the monsoon.",
+      "Keep food in sealed containers.",
+    ],
+    costHeading: "Pest control cost in Kopar Khairane",
+    cost: [
+      "**Older flats** may take a little longer because of cracks and ducts, and are priced on rooms and pests. **Societies** can get one quote for all flats. **Shops and offices** usually choose a regular plan.",
+      "Older buildings sometimes need crack sealing as well as treatment, and the quote will say so clearly. Nothing is added later without asking you.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Cockroaches come through the floor cracks in my Kopar Khairane flat. What can be done?", answer: "Cracks and pipe sleeves are sealed, gel is placed where cockroaches enter, and neighbouring flats are ideally treated at the same time." },
+      { question: "Do you treat shops in the Kopar Khairane sector markets?", answer: "Yes. Gel is used near food, bait boxes outside, and visits are planned outside trading hours." },
+      { question: "Which parts of Kopar Khairane do you serve?", answer: "We cover all the Kopar Khairane sectors, Khairane village and the offices along the Thane–Belapur road." },
+    ],
+  },
+
+  sanpada: {
+    metaTitle: "Pest Control in Sanpada & Juinagar | Free Inspection",
+    metaDescription: "Pest control in Sanpada and Juinagar for flats, societies, shops near the station and homes close to the wholesale market. Free inspection and quote.",
+    h1: "Pest Control in Sanpada & Juinagar",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Sanpada and Juinagar, including the residential sectors, the station area and the buildings along Palm Beach Road. We treat flats, housing societies, shops and offices. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Sanpada lies between Vashi and Juinagar, close to the wholesale market and Palm Beach Road. Its sectors are mostly residential, with shops and offices around the station complex, while Juinagar is a quieter residential node next door.",
+      "Being close to the wholesale market is the biggest factor here. When you book, tell us your sector and how near you are to the market side.",
+    ],
+    localHeading: "What drives pest problems in Sanpada and Juinagar",
+    localParagraphs: [
+      "**Near the wholesale market.** The market handles grain, fruit and vegetables on a huge scale. Rats from there travel into nearby sectors, and stored-product insects can come home in bulk rice, dal and flour.",
+      "**The creek and Palm Beach Road.** Sectors along Palm Beach Road face the creek and mangroves, which bring mosquitoes.",
+      "**Residential sectors.** CIDCO buildings and newer societies have shared ducts and garbage areas where cockroaches move between flats.",
+    ],
+    signsHeading: "Spot the problem early in Sanpada",
+    signs: [
+      "Small beetles or moths in bulk grain or flour",
+      "Rats in the compound of buildings near the market",
+      "Mosquitoes in the evening along Palm Beach Road",
+      "Cockroaches in kitchen ducts",
+    ],
+    sections: [
+      {
+        heading: "Homes near the market",
+        body: "The market is busiest in the mango season, roughly from spring into early summer, when fruit arrives by the truckload. Rats and fruit flies peak then, and buildings on the market side feel it most. [Rodent control](/services/rodent-control) boxes in the compound and sealed gaps keep rats out. Store bulk grain, flour and dal in sealed containers, and check them for beetles and moths.",
+      },
+      {
+        heading: "Flats along Palm Beach Road",
+        body: "Flats facing Palm Beach Road look straight over the mangroves, so mesh on bedroom windows and a [mosquito control](/services/mosquito-control) treatment around the building after the rains are worth it. [Cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks.",
+      },
+      {
+        heading: "Shops and offices near the station",
+        body: "The station complex has offices, shops and food counters under one roof, and the railway car shed nearby adds more open ground. Shops get gel near food, bait outside and visits outside trading hours, while offices are treated after hours with a written report. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Sanpada home pest-free",
+    prevention: [
+      "Store bulk grain and flour in sealed containers.",
+      "Fit window mesh in creek-facing flats.",
+      "Keep the compound free of waste near the market side.",
+      "Treat neighbouring flats together for lasting results.",
+    ],
+    costHeading: "Pest control cost in Sanpada and Juinagar",
+    cost: [
+      "A flat on the **market side** may need rodent work in the compound as well as kitchen gel, which adds to the cost. Flats in **quieter Juinagar sectors** are usually simpler visits. **Shops in the station complex** tend to choose a monthly plan.",
+      "The figure you see in writing after the visit is the figure you pay.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "There are small beetles in my rice and flour in Sanpada. What should I do?", answer: "Throw away badly affected food, clean the shelves and store grain and flour in sealed containers. If they keep coming back, the kitchen can be treated." },
+      { question: "Do rats from the wholesale market reach Sanpada homes?", answer: "Buildings near the market side can see more rats. Bait boxes in the compound and sealed gaps help keep them out." },
+      { question: "Which parts of Sanpada and Juinagar do you serve?", answer: "We cover all the Sanpada and Juinagar sectors, the station area and the buildings along Palm Beach Road." },
+    ],
+  },
+
+  seawoods: {
+    metaTitle: "Pest Control in Seawoods | Free Inspection",
+    metaDescription: "Pest control in Seawoods for flats, NRI complex homes, societies near the wetlands, Karave village and shops. Mosquito, cockroach and rat treatment.",
+    h1: "Pest Control in Seawoods",
+    quickAnswer: "Eco-Friendly Pests provides pest control across Seawoods, including the sectors on both sides of the station, the NRI complex area, the buildings near the wetlands and Karave village. We treat flats, housing societies, homes and shops. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Seawoods sits between Nerul and Belapur. It has large housing complexes, a station with a mall above it, and, on its western edge, wetlands and lakes where flamingos gather in winter.",
+      "Those wetlands are lovely to look at, but they also explain most of the mosquitoes here. When you book, tell us your sector and how close you are to the water.",
+    ],
+    localHeading: "What drives pest problems in Seawoods",
+    localParagraphs: [
+      "**Wetlands and lakes.** The wetlands and lakes near the NRI complex and Palm Beach Road hold water for much of the year. Mosquitoes breed there, and buildings nearby see more of them in the evenings.",
+      "**Large complexes.** Big housing complexes share basements, shafts and garbage areas. Cockroaches and rats travel through them from building to building.",
+      "**Karave village.** The older village has homes with shared walls and lanes, where rats and cockroaches move easily between houses.",
+    ],
+    signsHeading: "Spot the problem early in Seawoods",
+    signs: [
+      "Mosquitoes in the evening in flats near the wetlands",
+      "Cockroaches in kitchen or bathroom shafts",
+      "Rats in the shared basement or garbage area",
+      "Mosquito larvae in the flower-pot trays on a balcony facing the lake",
+    ],
+    sections: [
+      {
+        heading: "Flats near the wetlands and NRI complex",
+        body: "Flamingos usually arrive in the cooler months and stay into early summer, and the same shallow water that feeds them breeds mosquitoes after the monsoon. Window mesh and closing balcony doors at dusk make the biggest difference. A [mosquito control](/services/mosquito-control) treatment around the building, especially after the monsoon, reduces numbers further. Pest control near the wetlands is done carefully, without spraying into the water.",
+      },
+      {
+        heading: "Large housing complexes",
+        body: "Ask the society to treat shared basements, shafts and garbage rooms together. [Cockroach gel](/services/cockroach-control) is placed in your flat’s kitchen and bathroom cracks, and wooden doors and cupboards are checked for [termites](/services/termite-control).",
+      },
+      {
+        heading: "Karave village and shops",
+        body: "Karave was a fishing village long before the sectors were built, and parts of it still have narrow lanes and older homes. Bait boxes outside and sealed gaps under doors keep rats out, and neighbours treating together gives the best results. The station and the mall above it have food courts and shops that need their own regular plan. Shops near the station are treated outside trading hours. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Seawoods home pest-free",
+    prevention: [
+      "Close balcony doors at dusk if you’re near the wetlands.",
+      "Fit fine mesh on windows and balcony doors.",
+      "Ask the society to treat shared basements regularly.",
+      "Empty pots and trays on balconies after rain.",
+    ],
+    costHeading: "Pest control cost in Seawoods",
+    cost: [
+      "**Flats** are priced on rooms and pests, with mosquito treatment added where needed. **Societies and complexes** can get one quote for common areas and shafts. **Shops** usually choose a regular plan.",
+      "In large complexes, the quote can be prepared for the managing committee as well as for individual flats. You approve before anything is booked.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why are there so many mosquitoes near the Seawoods wetlands?", answer: "The wetlands and lakes hold water for much of the year. Window mesh, closing doors at dusk and a mosquito treatment around the building help most." },
+      { question: "Is pest control near the wetlands safe for the birds?", answer: "Treatment is done around buildings, not into the water, and gel and bait are used indoors instead of spraying wherever possible." },
+      { question: "Which parts of Seawoods do you serve?", answer: "We cover the Seawoods sectors on both sides of the station, the NRI complex area and Karave village." },
+    ],
+  },
+
+  bhayandar: {
+    metaTitle: "Pest Control in Bhayandar East & West | Free Inspection",
+    metaDescription: "Pest control in Bhayandar East and West for flats, societies, shops and homes near the salt pans and creek. Mosquito, rat and cockroach treatment.",
+    h1: "Pest Control in Bhayandar East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Bhayandar East, including Navghar, Sai Baba Nagar and the area near the salt pans, and in Bhayandar West, including the station area, Shanti Nagar and the roads towards Uttan. We treat flats, housing societies, shops and homes. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Bhayandar is the northern end of the Mira–Bhayandar area, just before the creek that separates it from Vasai. Large salt pans and wetlands lie around it, and the western side leads towards the fishing villages of Uttan.",
+      "East and West Bhayandar face different problems, so mention which side you live on, and whether your building looks out over salt pans, the creek or a busy market road.",
+    ],
+    localHeading: "What drives pest problems in Bhayandar",
+    localParagraphs: [
+      "**Salt pans and the creek.** The salt pans, wetlands and creek around Bhayandar hold water for much of the year. Mosquitoes breed there, and buildings on the edges see them every evening.",
+      "**Dense buildings near the station.** Around the station, buildings are packed close together with shops below. Cockroaches and rats move between shops and flats through shared ducts and walls.",
+      "**The coast towards Uttan.** Homes on the western side towards Uttan are closer to the sea and fishing villages, which bring damp, flies and rats.",
+    ],
+    signsHeading: "Spot the problem early in Bhayandar",
+    signs: [
+      "A cloud of mosquitoes on the stairs at dusk in buildings beside the salt pans",
+      "Cockroaches coming from the shop below or shared ducts",
+      "Rats near the station market or garbage points",
+      "Damp walls and flies in homes towards Uttan",
+    ],
+    sections: [
+      {
+        heading: "Homes near the salt pans and creek",
+        body: "Window mesh, closing doors at dusk and removing standing water make the most difference. A [mosquito control](/services/mosquito-control) treatment around the building, especially after the monsoon, helps further.",
+      },
+      {
+        heading: "Flats above shops near the station",
+        body: "The market around the station serves a large area and stays busy well into the night, with grocers, sweet shops and eateries on the ground floor of most buildings. Gaps around pipes and under doors are sealed, and [cockroach gel](/services/cockroach-control) goes into kitchen and bathroom cracks. If the shop below is on a regular treatment plan too, results last much longer. See [commercial pest control](/services/commercial-pest-control).",
+      },
+      {
+        heading: "Homes towards Uttan",
+        body: "The road west towards Uttan and Gorai passes salt pans, mangroves and fishing hamlets, and weekend visitors to the beaches add food waste along the way. Near the coast, [fly control](/services/fly-control) around drains and [rodent control](/services/rodent-control) outside the home help. Damp cupboards should be aired and checked for silverfish.",
+      },
+    ],
+    preventionHeading: "Keeping a Bhayandar home pest-free",
+    prevention: [
+      "Keep the main door shut in the evening if the staircase faces open land.",
+      "Close balcony doors at dusk.",
+      "Seal gaps between your flat and the shop below.",
+      "Tell the shop below if you see cockroaches coming up, so you can treat together.",
+    ],
+    costHeading: "Pest control cost in Bhayandar",
+    cost: [
+      "For a **flat above a market shop**, treating the flat and sealing the gaps is usually enough if the shop is also on a plan. Buildings beside the **salt pans** often add a mosquito treatment around the stairs and compound. **Market shops** are best on a monthly plan.",
+      "After the inspection, you receive the price in writing. Work starts after you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why are mosquitoes so bad near the Bhayandar salt pans?", answer: "The salt pans and wetlands hold water for much of the year. Window mesh, closing doors at dusk and a mosquito treatment around the building help most." },
+      { question: "Cockroaches come up from the shop below my flat. What can I do?", answer: "Seal the gaps around pipes and under doors, and get gel placed in your kitchen and bathroom. It helps a lot if the shop is treated too." },
+      { question: "Which parts of Bhayandar do you serve?", answer: "We cover Bhayandar East, including Navghar and Sai Baba Nagar, and Bhayandar West, including the station area, Shanti Nagar and the roads towards Uttan." },
+    ],
+  },
+
+  naigaon: {
+    metaTitle: "Pest Control in Naigaon East & West | Free Inspection",
+    metaDescription: "Pest control in Naigaon East and West for new townships, flats, village homes, warehouses and units. Termite, rat and mosquito treatment. Free quote.",
+    h1: "Pest Control in Naigaon East & West",
+    quickAnswer: "Eco-Friendly Pests provides pest control in Naigaon East, including the new townships, the warehouses and units, and Sarjamori, and in Naigaon West, including the village areas and the newer buildings. We treat flats, housing societies, village homes, warehouses and units. The inspection is free, and work starts only after you approve a written quote.",
+    intro: [
+      "Naigaon lies between Bhayandar and Vasai, just across the creek. Large new townships have come up on open land here, next to old villages, salt pans, wetlands and warehouses.",
+      "Naigaon changes a lot from one side of the station to the other, from big new townships to old village lanes and warehouses. A quick description of your building helps the technician bring the right products.",
+    ],
+    localHeading: "What drives pest problems in Naigaon",
+    localParagraphs: [
+      "**New townships on open land.** Many new buildings stand on former open land and farmland. **Termites** in the soil reach new woodwork quickly, and rats move in from the surrounding fields.",
+      "**Wetlands and salt pans.** Open water around Naigaon means mosquitoes, especially after the monsoon.",
+      "**Villages and warehouses.** Older village homes have wooden roofs and doors, and warehouses and units store goods that attract rats.",
+    ],
+    signsHeading: "Spot the problem early in Naigaon",
+    signs: [
+      "Termite mud lines in a new flat’s cupboards or door frames",
+      "Rats in the township compound near open land",
+      "Mosquitoes indoors in the evening",
+      "Gnawed packaging in a warehouse",
+    ],
+    sections: [
+      {
+        heading: "Flats in new townships",
+        body: "Many families moving into Naigaon’s new towers come from Mumbai and spend their first monsoon here discovering seepage, damp cupboards and the first termite mud lines. The first year is the best time for a check. New woodwork is inspected for [termites](/services/termite-control), and treatment is injected at entry points. Ask the society to keep the compound clear and to treat basements and garbage rooms. [Rodent control](/services/rodent-control) boxes in the compound stop rats from open land.",
+      },
+      {
+        heading: "Village homes",
+        body: "Villages such as Juchandra and Sarjamori still have homes with tiled roofs, wooden rafters and old doors, often with a yard, a well or a cattle shed nearby. Roofs, doors and furniture are checked for termites and [wood borers](/services/wood-borer-control), and bait outside with sealed gaps keeps rats out. Where homes share a lane, treating neighbours together works far better.",
+      },
+      {
+        heading: "Warehouses and units",
+        body: "Warehouses and small units here often store packaging, building materials or consumer goods. Bait boxes go around walls and loading bays, stock is kept on pallets, and regular visits come with written reports. See [commercial pest control](/services/commercial-pest-control).",
+      },
+    ],
+    preventionHeading: "Keeping a Naigaon home pest-free",
+    prevention: [
+      "Check new furniture and cupboards for termite signs in the first year.",
+      "Fit window mesh to keep mosquitoes out.",
+      "Keep the compound clear of debris and long grass.",
+      "Keep warehouse stock on pallets, away from walls.",
+    ],
+    costHeading: "Pest control cost in Naigaon",
+    cost: [
+      "**Flats** are priced on rooms and pests, and **termite treatment** on the woodwork affected. **Village homes** depend on size, and **warehouses** on area and visits.",
+      "We inspect first and send a written quote. Nothing starts until you approve it.",
+    ],
+    updated: "2026-12-21",
+    faqs: [
+      { question: "Why does my new Naigaon flat have termites?", answer: "Naigaon’s townships were built on land that was fields and open ground until recently, and termites living in that soil find new woodwork quickly. Entry points are treated by injection, and doors, wardrobes and kitchen cabinets are checked." },
+      { question: "Do you treat warehouses in Naigaon East?", answer: "Yes. Bait boxes are placed around walls and loading bays, stock is checked and a written report is left each visit." },
+      { question: "Which parts of Naigaon do you serve?", answer: "We cover Naigaon East, including the new townships, warehouses and Sarjamori, and Naigaon West, including the village areas." },
+    ],
+  },
+
   govandi: {
     metaTitle: "Pest Control in Govandi & Mankhurd | Free Inspection",
     metaDescription: "Pest control in Govandi and Mankhurd for homes, buildings, shops and godowns. Rat, fly, cockroach and mosquito treatment with a fixed written quote.",
